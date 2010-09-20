@@ -54,6 +54,10 @@ This function opens a url in a new tab.
 
 This function will add a menu item to the Scriptish statusbar menu which runs a provided command when clicked.
 
+### GM_worker
+
+This function will provide a user script with a Worker, which is a separate thread where code is run in a safe and simple environment.
+
 ### GM_xmlhttpRequest
 
 This function is a cross-origin version of XMLHttpRequest. The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, which allows user scripts to create powerful mashups.
