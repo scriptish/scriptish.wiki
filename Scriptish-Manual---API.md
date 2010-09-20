@@ -36,25 +36,15 @@ This function will return the plain text content of a @resource.
 
 This function will return the contents of the @resource as a data: URL.
 
-## Common Taks
-
-### GM_addStyle
-
-This function takes a string of CSS and adds it the page.
-
-### GM_xmlhttpRequest
-
-This function is a cross-origin version of XMLHttpRequest. The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, which allows user scripts to create powerful mashups.
-
-### unsafeWindow
-
-This object provides access to the raw `window`, which is usually used to access functions defined on a page.
-
-## Other
+## Chrome
 
 ### GM_log
 
 This function sends messages to the Error Console.
+
+### GM_notification
+
+This function sends a Growl style notification/message to the user.
 
 ### GM_openInTab
 
@@ -63,3 +53,17 @@ This function opens a url in a new tab.
 ### GM_registerMenuCommand
 
 This function will add a menu item to the Scriptish statusbar menu which runs a provided command when clicked.
+
+### GM_xmlhttpRequest
+
+This function is a cross-origin version of XMLHttpRequest. The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, which allows user scripts to create powerful mashups.
+
+## Common Taks
+
+### GM_addStyle
+
+This function takes a string of CSS and adds it the page.
+
+### unsafeWindow
+
+This object provides access to the raw `window`, which is usually used to access functions defined on a page.
