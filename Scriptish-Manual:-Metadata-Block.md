@@ -1,4 +1,3 @@
-
 ## Syntax
 
 The metadata block of a user script must have the following format:
@@ -18,34 +17,152 @@ In addition to the @keys that other user script engines support, Scriptish suppo
 
 ### @id
 
+The id, a unique identifier, for the user script. This is only displayed to the user on [about:config](about:config), where it's used for user script preferences.
+
+Example:
+```javascript
+// @id its-a-wonderful-userscript@someplace.com
+```
+
 ### @name
+
+The name of a user script, this is displayed to users in the Scriptish statusbar menu and on [about:addons](about:addons).
+
+Example:
+```javascript
+// @name A Wonderful Script
+```
 
 ### @namespace
 
+This is used by other user script engines with @name to create a unique identifier, but because Scriptish uses @id this is not currently used, but it is still suggested as a possible way to group user scripts.
+
+Example:
+```javascript
+// @namespace http://someplace.com
+```
+
 ### @author
+
+The original author of the user script, preferably with an e-mail.
+
+Example:
+```javascript
+// @author Erik Vergobbi Vold <erikvvold@gmail.com>
+```
 
 ### @contributor
 
+A contributor to the user script.
+
+Example:
+```javascript
+// @contributor Mary Jane <admin@420.com>
+```
+
 ### @version
+
+The user script's version, this will be displayed the users in [about:addons](about:addons).
+
+Example:
+```javascript
+// @version 2.0
+```
 
 ### @description
 
+A description for the user script, which is displayed to the user in [about:addons](about:addons).
+
+Example:
+```javascript
+// @description This user script kicks ass by applying boot to booty.
+```
+
 ### @homepageURL
+
+A homepage url for the the user script.
+
+```javascript
+// @homepageURL http://someplace.com/userscripts/something-wonderful.html
+```
 
 ### @icon or @iconURL
 
+A icon url for the user script, displayed in [about:addons](about:addons) and notifications made from the GM_notification. The value can be a url to an image, or a data: url for an image.
+
+Example:
+```javascript
+// @icon http://someplace.com/img/kickass.png
+```
+
 ### @include
+
+Describes the url range on which the user script should run.
+
+Example:
+```javascript
+// @include http://www.example.com/*
+// @include http://*
+// @include *
+```
 
 ### @match
 
+This comes from [Google Chrome User Scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and it's similar to @include, but more strict.
+
 ### @exclude
+
+Describes the url range to exclude (even if the page is @include'd), similar to @include above.
 
 ### @resource
 
+While the resourceName should comply with JavaScript identifier restrictions. Each @resource must have a unique name.
+
+Each @resource is downloaded once, when the script is installed, and stored on the user's hard drive in the same folder as the the script. The URL specified may be relative to the URL that the script it is being from.
+
+Example:
+```javascript
+// @resource resourceName http://www.example.com/example.png
+```
+
 ### @require
+
+Each @require is downloaded once, when the script is installed, and stored on the user's hard drive in the same folder as the script. The URL specified may be relative to the URL the script is installed from.
+
+Example:
+```javascript
+// @require http://www.someplace.com/tools.js
+```
 
 ### @jsversion
 
+This is the version of javascript that the user script was built to work on, and will be run on, if supported. If the @jsversion provided is not acceptable the default will be used, the default is the highest version supported by the user's version of Firefox.
+
+Example:
+```javascript
+// @jsversion 1.8
+```
+
 ### @noframes
 
+If this exists then the user script will not run in iframes.
+
+No value should be given for @noframes, if one is provided then the line will be ignored.
+
+Example:
+```javascript
+// @noframes
+```
+
 ### @unwrap
+
+This declarative key has no associated value. It changes the interpretation of the script as it executes.
+
+Normally, greasemonkey scripts are wrapped in an anonymous function when they are executed. This behavior started in very early versions of greasemonkey, which ran scripts directly in the content page, to separate their variables from those in the page. In later versions, it remains because isolating the script from the sandbox scope still helps in certain cases.
+
+No value should be given for @unwrap, if one is provided then the line will be ignored.
+
+Example:
+```javascript
+// @unwrap
+```
