@@ -97,7 +97,7 @@ Example:
 
 ### @screenshot
 
-A url for a screenshot for the user script, you have more than one of these. The image maybe any typical image type that you could use on a website.
+A url for a screenshot for the user script, you have more than one of these. The image may be any typical image type that you could use on a website.
 
 Example:
 ```javascript
