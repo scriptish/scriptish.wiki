@@ -102,6 +102,7 @@ A url for a screenshot for the user script, you have more than one of these. The
 Example:
 ```javascript
 // @screenshot http://something.com/some/path/img.jpg
+```
 
 ### @include
 
