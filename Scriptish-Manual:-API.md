@@ -46,7 +46,7 @@ This function sends messages to the Error Console.
 
 This function sends a Growl style notification/message to the user.
 
-### GM_openInTab
+### [[GM_openInTab]]
 
 This function opens a url in a new tab.
 
