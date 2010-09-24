@@ -42,7 +42,7 @@ This function will return the contents of the @resource as a data: URL.
 
 This function sends messages to the Error Console.
 
-### GM_notification
+### [[GM_notification]]
 
 This function sends a Growl style notification/message to the user.
 
