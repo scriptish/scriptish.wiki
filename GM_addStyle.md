@@ -4,9 +4,9 @@
 
 ## Arguments
 
-### css
+### `String` css
 
-`String` A string of CSS.
+A string of CSS.
 
 ## Example
 
