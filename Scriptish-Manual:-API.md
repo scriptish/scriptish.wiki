@@ -42,7 +42,7 @@ This function will provide a user script with a Worker, which is a separate thre
 
 ## Chrome
 
-### GM_log
+### [[GM_log]]
 
 This function sends messages to the Error Console.
 
