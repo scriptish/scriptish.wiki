@@ -50,7 +50,7 @@ This function sends a Growl style notification/message to the user.
 
 This function opens a url in a new tab.
 
-### GM_registerMenuCommand
+### [[GM_registerMenuCommand]]
 
 This function will add a menu item to the Scriptish statusbar menu which runs a provided command when clicked.
 
