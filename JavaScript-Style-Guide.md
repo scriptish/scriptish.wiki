@@ -4,16 +4,18 @@ This guide was forked from the [Greasemonkey's JavaScript Style Guide](http://gr
 
 ## Whitespace
 
-* Indent blocks with two spaces. No tabs. Thus, blocks should be indented as:
+* Indent blocks with 2 spaces. No tabs. Thus, blocks should be indented as:
 ```javascript
 if (dlmgrWindow) {
+  // focus on window
   dlmgrWindow.focus();
 } else {
+  // open window
   dlmgr.open(window, null);
 }
 ```
 * Lines should be no longer than 80 characters.
-* When breaking statements across multiple lines, continuation lines should be indented by four spaces (not to align with something on the previous lines). For any "block" (function arguments, object literal contents, etc) the contents should all be on the following indented line, not following the opening brace. Or, bad:
+* When breaking statements across multiple lines, continuation lines should be indented by 4 spaces (not to align with something on the previous lines). For any "block" (function arguments, object literal contents, etc) the contents should all be on the following indented line, not following the opening brace. Or, bad:
 ```javascript
 compMgr.registerFactoryLocation(CID,
                                 CLASSNAME,
@@ -39,13 +41,9 @@ compMgr.registerFactoryLocation(
 
 ## Symbols
 
-* Spaces around braces used for in-line functions or objects, except before commas or semicolons, e.g.
-```javascript
-function valueObject(aValue) { return { value: aValue }; }
-```
-* Otherwise spaces are not necessary inside brackets.
+* Do not use braces or a return statement for functions, if it is not necessary.
 * Prefer double quotes, except when quoting double quotes.
-* Braces on if/else statements are not optional, unless the entire compound statement fits completely on one line.
+* Braces on if/else statements are optional, unless some part of the `if..else if..else` statement uses braces, in which case all parts must.
 * When continuing a single statement across a line, operators should be at the beginning of the continued line, including the dot (scope resolution). Examples:
 ```javascript
 if (stack.filename != null
@@ -60,7 +58,7 @@ var loader = Cc["@mozilla.org/moz/jssubscript-loader;1"]
 ```
 
 ## Code Style
-* Always put else on its own line, as shown in the "Whitespace" section.
+* Always put `else if` and `else` on it's own line in after a end brace, as shown in the "Whitespace" section.
 * Name inline functions, this makes it easier to debug them. Just assigning a function to a property doesn't name the function, you should to do something like:
 ```javascript
 var offlineObserver = {
@@ -76,7 +74,7 @@ This helps with a number of editing and debugging tools.
 * Unless otherwise specified, use camelCasedNames.
 * Constants should be in UPPER_CASE.
 * Use InterCaps and capitalize the first letter of constructors.
-* Do not pollute the global namespace. Global (chrome window scoped) definitions should be avoided, but at least use a GM_ name prefix.
+* Do not pollute the global namespace. Global (chrome window scoped) definitions should be avoided, but at least use a Scriptish_ name prefix.
 * Global state variables should be prefixed with the letter g, e.g. gFormatToolbar.
 * Arguments (parameter names) should be prefixed with the letter a.
 * Private members should start with _, e.g. _internalFunction. They should not be accessed except by the class they are a member of.
@@ -108,6 +106,8 @@ for (var i=0, item; item=array[i]; i++) { /* ... */ }
 This can be a common source of subtle bugs.
 * When a switch statement's case contains a body, and intentionally falls through to the next (with no break), add a comment like // fall-through to make it clear that this is intended.
 * Don't use eval() or equivalents if there is any other possible way to accomplish the goal.
-* Don't use setTimeout() or equivalents with string parameters, only function references. Generally avoid setTimeout() if at all possible — if not, comment why it was used.
-* Keep branches, and especially commits, topically relevant. Don't put code refactoring and new features together in one commit, or even together in a branch if at all possible.
-
+* Don't use setTimeout() or equivalents with string parameters (it's basically the same as using eval), only function references.
+* Comment of why setTimeout is used, when it is used.
+* Don't use forEach unless it's really useful in your use case, it's much slower than a normal `for(;;)` loop.
+* Use `Array.slice` when copying an array it's the quickest way.
+* Keep branches, and especially commits, topically relevant. Don't put code refactoring and new features together in one commit, or even together in a branch when it makes sense to do so.
