@@ -54,6 +54,10 @@ This function opens a url in a new tab.
 
 This function will add a menu item to the Scriptish statusbar menu which runs a provided command when clicked.
 
+### [[GM_setClipboard]]
+
+This function will save data to the clipboard.
+
 ### GM_worker
 
 This function will provide a user script with a Worker, which is a separate thread where code is run in a safe and simple environment.
