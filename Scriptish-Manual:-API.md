@@ -64,7 +64,7 @@ This function is a cross-origin version of XMLHttpRequest. The beauty of this fu
 
 ## Common Taks
 
-### GM_addStyle
+### [[GM_addStyle]]
 
 This function takes a string of CSS and adds it the page.
 
