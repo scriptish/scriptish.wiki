@@ -2,7 +2,7 @@ Scriptish provides a few API methods which provide extra functionality to user s
 
 ## Headers
 
-### Metadata Block
+### [[Metadata Block|Scriptish Manual: Metadata Block]]
 
 Using a specially formatted block of JavaScript comments Scriptish is able to read metadata about a user script. This is used by a user script author to tell Scriptish information like who wrote/contributed to the user script, when they did, the conditions under which the script should be used, the license, name, description, id, where it's dependencies are, etc.
 
