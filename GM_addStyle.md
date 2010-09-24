@@ -8,7 +8,7 @@
 
 A string of CSS.
 
-## Example
+## Examples:
 
 ```javascript
 GM_addStyle("body { color: white; background-color: black; } img { border: 0; }");
