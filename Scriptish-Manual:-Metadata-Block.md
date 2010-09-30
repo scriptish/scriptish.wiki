@@ -80,7 +80,7 @@ Example:
 
 ### @homepage or @homepageURL
 
-A homepage url for the the user script.
+A homepage url for the user script.
 
 ```javascript
 // @homepageURL http://someplace.com/userscripts/something-wonderful.html
