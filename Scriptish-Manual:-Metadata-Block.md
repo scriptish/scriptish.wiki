@@ -78,7 +78,7 @@ Example:
 // @description This user script kicks ass by applying boot to booty.
 ```
 
-### @homepageURL
+### @homepage or @homepageURL
 
 A homepage url for the the user script.
 
