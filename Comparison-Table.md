@@ -1,4 +1,3 @@
-
 A feature comparison table for different user script engines.
 
 <table border="1">
@@ -46,7 +45,7 @@ A feature comparison table for different user script engines.
 </tr>
 <tr>
 <td>@description</td>
-<td>0</td>
+<td>1</td>
 <td>1</td>
 <td>1</td>
 </tr>
