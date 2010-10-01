@@ -9,3 +9,6 @@ Scriptish has everything Greasemonkey has, it also supports a few things Google 
 ## Scriptish Manual
 * [Metadata Block](http://github.com/erikvold/scriptish/wiki/Scriptish-Manual:-Metadata-Block)
 * [API](http://github.com/erikvold/scriptish/wiki/Scriptish-Manual:-API)
+
+## How-To
+* [[Manually Transferring User Scripts From Greasemonkey to Scriptish]]
