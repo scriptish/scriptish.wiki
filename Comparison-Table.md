@@ -68,6 +68,12 @@ A feature comparison table for different user script engines.
 <td>1</td>
 </tr>
 <tr>
+<td>@run-at</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
 <td>@include</td>
 <td>1</td>
 <td>1</td>
