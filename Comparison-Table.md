@@ -119,7 +119,7 @@ A feature comparison table for different user script engines.
 <td>@unwrap</td>
 <td>X</td>
 <td>1</td>
-<td>1</td>
+<td>X</td>
 </tr>
 <tr>
 <td>GM_deleteValue</td>
