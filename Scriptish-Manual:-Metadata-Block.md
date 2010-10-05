@@ -162,16 +162,3 @@ Example:
 ```javascript
 // @noframes
 ```
-
-### @unwrap
-
-This declarative key has no associated value. It changes the interpretation of the script as it executes.
-
-Normally, greasemonkey scripts are wrapped in an anonymous function when they are executed. This behavior started in very early versions of greasemonkey, which ran scripts directly in the content page, to separate their variables from those in the page. In later versions, it remains because isolating the script from the sandbox scope still helps in certain cases.
-
-No value should be given for @unwrap, if one is provided then the line will be ignored.
-
-Example:
-```javascript
-// @unwrap
-```
