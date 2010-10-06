@@ -97,9 +97,13 @@ Example:
 
 ### @screenshot
 
-A url for a screenshot for the user script, you have more than one of these. The image may be any typical image type that you could use on a website.
+A url for a screenshot for the user script, you have more than one of these. The image may be any typical image type that you could use on a website. You may also, optionally, provide a thumbnail version of the image.
 
-Example:
+Examples:
+```javascript
+// @screenshot http://something.com/some/path/img.jpg http://something.com/some/path/thumb.jpg
+```
+
 ```javascript
 // @screenshot http://something.com/some/path/img.jpg
 ```
