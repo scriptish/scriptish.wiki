@@ -1,10 +1,13 @@
 Welcome to the Scriptish wiki!
 
 ## About
+Scriptish is a fork of Greasemonkey, the popular Firefox extension for running user scripts on Firefox.  Greasemonkey has long supported Firefox 1.5, and only recently decided to raise the minimum supported version of Firefox to 3.0.  Plenty of legacy code still exists, however, and it has reached the point where Greasemonkey needs a complete reorganization.  But alas, development of Greasemonkey is incredibly slow for bug fixes, let alone code base refactoring or the addition of features.  This is why I decided to fork Greasemonkey and start something new.
 
-Scriptish is a fork of Greasemonkey the popular Firefox extension for running user scripts on Firefox. Greasemonkey had long supported Firefox 1.5 and it was only recently that it was decided to raise the minimum Firefox version supported to 3.0, but plenty of legacy code still exists, and it's gotten to the point where Greasemonkey needed a complete reorganization. But alas development for Greasemonkey is incredibly snail paced for bug fixes, let alone code base refactoring, or adding new features. This is why I decided to fork Greasemonkey and start something new.
-
-Scriptish has everything Greasemonkey has, it also supports a few things Google Chrome user scripts have, it gives user scripts new power with new features, it's designed to work for Firefox 4.0 and take advantage of all that has to offer, the code is far more organized, it's a smaller download, and last but not least it's faster!
+## Features
+* Everything Greasemonkey has — with a smaller download size!
+* Support for a few features of Google Chrome user scripts
+* Unprecedented user script capabilities
+* A faster, cleaner code base which takes advantage of all that Firefox 4.0 has to offer
 
 ## Scriptish Manual
 * [Metadata Block](http://github.com/erikvold/scriptish/wiki/Scriptish-Manual:-Metadata-Block)
