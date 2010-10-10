@@ -86,6 +86,18 @@ A homepage url for the user script.
 // @homepageURL http://someplace.com/userscripts/something-wonderful.html
 ```
 
+### @updateURL
+
+A update URL for the user script, the @version is required in order to use @updateURL.
+
+The updateURL must be for a https:// url, in other words the update URL must be secure.
+
+Note: If the updateURL is for a `.meta.js` file, then Scriptish will check `.meta.js` file for updates, and look for a `.user.js` file with the same filename, domain, and path. A `.meta.js` is usually used instead of a `.user.js` file in order to save bandwidth and improve response time.
+
+```javascript
+// @updateURL https://somedomain.com/downloads/cool-script.meta.js
+```
+
 ### @icon or @iconURL
 
 A icon url for the user script, displayed in [about:addons](about:addons) and notifications made from the GM_notification. The value can be a url to an image, or a data: url for an image.
