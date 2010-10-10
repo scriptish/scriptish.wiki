@@ -56,6 +56,12 @@ A feature comparison table for different user script engines.
 <td>1</td>
 </tr>
 <tr>
+<td>@updateURL?</td>
+<td>X</td>
+<td>X</td>
+<td>1</td>
+</tr>
+<tr>
 <td>@icon(URL)?</td>
 <td>0</td>
 <td>0</td>
