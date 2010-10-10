@@ -57,8 +57,8 @@ A feature comparison table for different user script engines.
 </tr>
 <tr>
 <td>@updateURL</td>
-<td>X</td>
-<td>X</td>
+<td>0</td>
+<td>0</td>
 <td>1</td>
 </tr>
 <tr>
