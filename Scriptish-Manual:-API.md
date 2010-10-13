@@ -28,7 +28,7 @@ This function will return a list of a user script's preferences.
 
 ### GM_setValue
 
-This function will set a a user script preference.
+This function will set a user script preference.
 
 ## Resources
 
