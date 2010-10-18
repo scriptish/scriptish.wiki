@@ -23,7 +23,7 @@ A callback function can be provided as well, it will only be called if the user 
 ## Examples:
 
 ```javascript
-GM_notification('I just did some work for you automatically, you're welcome ;p');
+GM_notification("I just did some work for you automatically, you're welcome ;p");
 ```
 
 ```javascript
