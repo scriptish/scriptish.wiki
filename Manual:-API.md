@@ -1,16 +1,16 @@
-Scriptish provides a few API methods which provide extra functionality to user scripts, and they are listed here.
+Scriptish offers a few API methods which provide extra functionality to user scripts.
 
 ## Headers
 
 ### [[Metadata Block|Manual:-Metadata-Block]]
 
-Using a specially formatted block of JavaScript comments Scriptish is able to read metadata about a user script. This is used by a user script author to tell Scriptish information like who wrote/contributed to the user script, when they did, the conditions under which the script should be used, the license, name, description, id, where it's dependencies are, etc.
+Using a specially formatted block of JavaScript comments Scriptish is able to read metadata about a user script.  This is used by a user script author to pass Scriptish information such as who wrote or contributed to the script, conditions under which the script should be used, licensing details, dependencies, etc.
 
 ## Constants
 
 ### GM_updatingEnabled
 
-Always equal to `true`, check if this exists to see if your user script engine supports @updateURL.
+Always equal to `true`.  Check if this exists to see if your user script engine supports @updateURL.
 
 ## Values
 
@@ -46,7 +46,7 @@ This function will return the contents of the @resource as a data: URL.
 
 This function will provide a user script with a Worker, which is a separate thread where code is run in a safe and simple environment.
 
-## Chrome
+## User Interface
 
 ### [[GM_log]]
 
@@ -54,11 +54,11 @@ This function sends messages to the Error Console.
 
 ### [[GM_notification]]
 
-This function sends a Growl style notification/message to the user.
+This function sends a Growl-style notification/message to the user.
 
 ### [[GM_openInTab]]
 
-This function opens a url in a new tab.
+This function opens a URL in a new tab.
 
 ### [[GM_registerMenuCommand]]
 
@@ -68,15 +68,15 @@ This function will add a menu item to the Scriptish statusbar menu which runs a 
 
 This function will save data to the clipboard.
 
-### GM_xmlhttpRequest
-
-This function is a cross-origin version of XMLHttpRequest. The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, which allows user scripts to create powerful mashups.
-
-## Common Taks
+## Common Tasks
 
 ### [[GM_addStyle]]
 
 This function takes a string of CSS and adds it the page.
+
+### GM_xmlhttpRequest
+
+This function is a cross-origin version of XMLHttpRequest.  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
 
 ### unsafeWindow
 
