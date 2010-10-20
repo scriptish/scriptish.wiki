@@ -5,7 +5,7 @@ Most user scripts that work on Greasemonkey or Google Chrome will work on Script
 
 When no `@match` or `@include` is defined for a user script, then Greasemonkey defaults to running the script on every page (ie: `@include *`), Scriptish's default is to not run the script on any page.
 
-This means that if you want to install a script without a `@match` or `@include` then the short term fix is to install the script, then edit it's [[metadata block|Scriptish Manual: Metadata Block]]. The long term solution is to politely bug the author to enhance their metadata.
+This means that if you want to install a script without a `@match` or `@include` then the short term fix is to install the script, then edit it's [[metadata block|Manual:-Metadata-Block]]. The long term solution is to politely bug the author to enhance their metadata.
 
 ## @require had a return statement not in a function
 
