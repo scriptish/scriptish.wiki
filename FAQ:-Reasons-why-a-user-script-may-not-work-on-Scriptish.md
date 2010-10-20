@@ -15,7 +15,7 @@ Greasemonkey supports `@require` by combining all `@require` code and user scrip
 
 Scriptish corrects the error handling issue, but at the expense of allowing `@require` code to have return statements not in a function (which is a bad idea anyway).
 
-The only way to install a script with this problem is to change the script's source.  You can do so manually for the short term, but share your progress for a long term solution.
+The only way to install a script with this problem is to change the script's source.  You can do so manually for the short-term, but share your progress for a long-term solution.
 
 **Note:**  Scriptish will still work if the user script's source has a return statement not in a function, but it is still not a good practice.
 
