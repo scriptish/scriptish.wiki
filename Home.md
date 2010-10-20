@@ -11,14 +11,14 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 * Add-on manager integration
 * A faster, cleaner code base which takes advantage of all that Firefox 4.0 has to offer
 
-## Scriptish Manual
-* [Metadata Block](http://github.com/erikvold/scriptish/wiki/Scriptish-Manual:-Metadata-Block)
-* [API](http://github.com/erikvold/scriptish/wiki/Scriptish-Manual:-API)
+## Manual
+* [[Metadata Block|Manual:-Metadata-Block]]
+* [[API|Manual:-API]]
 
 ## How-To
-* [[Manually Transferring User Scripts From Greasemonkey to Scriptish]]
-* [[Building an .xpi from source]]
-* [[Running Scriptish from source]]
+* [[Manually transferring user scripts from Greasemonkey to Scriptish|How-To: Manually transferring user scripts from Greasemonkey to Scriptish]]
+* [[Building an .xpi from source|How-To: Building an .xpi from source]]
+* [[Running Scriptish from source|How-To: Running Scriptish from source]]
 
 ## FAQ
-* [[What are the known reasons why a user script may not work on Scriptish?|Scriptish FAQ: Reasons why a user script may not work on Scriptish]]
+* [[Reasons why a user script may not work on Scriptish|FAQ: Reasons why a user script may not work on Scriptish]]
