@@ -6,7 +6,7 @@ This method opens the specified URL in a new tab.
 
 ### `String` url
 
-The url to open in a new tab.
+The URL to open in a new tab.
 
 ## Example:
 
