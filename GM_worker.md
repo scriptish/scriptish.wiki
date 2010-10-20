@@ -8,7 +8,7 @@ The problem with using `Worker` was that it is subject to the [same origin polic
 
 ### `String` resourceName
 
-This argument is the name of a resource provided by an @resource in the [[Metadata Block|Scriptish Manual: Metadata Block]].
+This argument is the name of a resource provided by an @resource in the [[Metadata Block|Manual:-Metadata-Block]].
 
 ## Returns
 
