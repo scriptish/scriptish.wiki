@@ -10,7 +10,7 @@ A caption for the menu item.
 
 ### `Function` commandFunc
 
-The function to execute when this menu item is clicked.
+The function executed when this menu item is clicked.
 
 ### `String` accelKey
 
