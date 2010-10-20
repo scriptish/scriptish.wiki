@@ -1,6 +1,6 @@
 ## Description
 
-`GM_setClipbaord` will allow you to add data to the clipboard.
+`GM_setClipboard` will allow you to add data to the clipboard.
 
 ## Arguments
 
@@ -10,7 +10,7 @@ Some data to put in to the clipboard.
 
 ### `String` type
 
-The type of data to add to the clipboard. Scriptish 0.1 only supports type = 'text' but will support other types in the future.
+The type of data to add to the clipboard.  Scriptish 0.1 only supports `type = 'text'`, but will support other types in the future.
 
 ## Returns
 
