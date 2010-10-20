@@ -72,7 +72,7 @@ This function will save data to the clipboard.
 
 ### [[GM_addStyle]]
 
-This function takes a string of CSS and adds it the page.
+This function takes a string of CSS and adds it to the page.
 
 ### GM_xmlhttpRequest
 
