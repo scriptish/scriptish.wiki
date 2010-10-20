@@ -18,7 +18,7 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 ## How-To
 * [[Manually Transferring User Scripts From Greasemonkey to Scriptish]]
 * [[Building an .xpi from source]]
-* [[Running Scriptish from a git clone of the repository]]
+* [[Running Scriptish from source]]
 
 ## FAQ
 * [[What are the known reasons why a user script may not work on Scritpish?|Scriptish FAQ: Reasons why a user script may not work on Scritpish]]
