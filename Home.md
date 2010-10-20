@@ -6,9 +6,9 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 ## Features
 * Everything Greasemonkey has — with a smaller download size!
 * Support for a few features of Google Chrome user scripts
-* User script updating.
-* Brand new API for notifications, clipboard, and workers.
-* Addon manager integration.
+* User script updating
+* Brand new API for notifications, clipboard, and workers
+* Add-on manager integration
 * A faster, cleaner code base which takes advantage of all that Firefox 4.0 has to offer
 
 ## Scriptish Manual
@@ -21,4 +21,4 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 * [[Running Scriptish from source]]
 
 ## FAQ
-* [[What are the known reasons why a user script may not work on Scritpish?|Scriptish FAQ: Reasons why a user script may not work on Scritpish]]
+* [[What are the known reasons why a user script may not work on Scriptish?|Scriptish FAQ: Reasons why a user script may not work on Scriptish]]
