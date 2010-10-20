@@ -1,6 +1,6 @@
 ## Description
 
-`GM_registerMenuCommand` allows a user script to add a menu item to Scriptish's add-ons bar menu which issues a command when clicked.
+`GM_registerMenuCommand` allows a user script to add a menu item to Scriptish's status bar menu which calls a function when clicked.
 
 ## Arguments
 
@@ -10,15 +10,15 @@ A caption for the menu item.
 
 ### `Function` commandFunc
 
-The function to executed when this menu item is clicked.
+The function to execute when this menu item is clicked.
 
 ### `String` accelKey
 
-A single character or keycode that can trigger the command.
+A single character or key code that can trigger the command.
 
 ### `String` accelModifiers
 
-A string listing modifiers that must be pressed with the accelKey. If there's more than one, then they should be separated with spaces. Available modifiers are: shift, alt, meta, control, and accel.
+A string listing modifiers which must be pressed with the accelKey. If there is more than one, then they should be separated with spaces.  Available modifiers are: shift, alt, meta, control, and accel.
 
 ### `String` accessKey
 
