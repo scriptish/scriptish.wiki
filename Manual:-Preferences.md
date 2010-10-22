@@ -1,6 +1,7 @@
+## User Preferences
+
 Scriptish has a number of user preferences used to control add-on behavior.  All of these preferences may be found through [about:config](about:config), with some available in Scriptish's "Options" window.
 
-## User Preferences
 ### `Boolean` extensions.scriptish.enableScriptRefreshing
 
 Each time a page is loaded Scriptish checks the last-modified timestamp to determine whether a script has been modified.  If a user script has been modified, its [[metadata block|Manual:-Metadata-Block]] is parsed to see if the script should be used.
@@ -47,4 +48,10 @@ The default value for `extensions.scriptish.unmhtIsGreaseable` is `false`.
 
 ## Developer Preferences
 
-*coming soon*
+The preferences below are only useful if you are working on Scriptish's source.
+
+### `Boolean` extensions.scriptish.logChrome
+
+If this preference is set to `true` Scriptish will send all `Scriptish_log()` debugging messages found in the source to the error console.
+
+This setting does not exist by default, you have to create it.
