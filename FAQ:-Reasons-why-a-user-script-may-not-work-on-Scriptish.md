@@ -11,7 +11,7 @@ For a short-term fix you can install a script without a `@match` or `@include` s
 
 Google Chrome does not support `@require`, so scripts that work on it are not an issue.
 
-Greasemonkey supports `@require` by combining all `@require` code and user script code into an anonymous, self-executing function (i.e. `(function(){..your code here..})()`).  This means that any script included by `@require` can have a return statement not in a function without causing an error.  The downside of Greasemonkey's code wrapping is that when an error occurs after the code is evaluated (meaning an error occurring in an event handler, a setTimeout, etc.) then the error displayed in the error console will not have the correct line number or file name of where the error occurred.
+Greasemonkey supports `@require` by combining all `@require` code and user script code into an anonymous, self-executing function (i.e. `(function(){/*..your code here..*/})()`).  This means that any script included by `@require` can have a return statement not in a function without causing an error.  The downside of Greasemonkey's code wrapping is that when an error occurs after the code is evaluated (meaning an error occurring in an event handler, a setTimeout, etc.) then the error displayed in the error console will not have the correct line number or file name of where the error occurred.
 
 Scriptish corrects the error handling issue, but at the expense of allowing `@require` code to have return statements not in a function (which is a bad idea anyway).
 
