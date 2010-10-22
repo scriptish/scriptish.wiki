@@ -21,7 +21,7 @@ The only way to install a script with this problem is to change the script's sou
 
 ## @require code overwrites a global
 
-If a `@require` script attempts define a global like so:
+If a `@require` script attempts overwrite a global like [[window.scrollTo|https://developer.mozilla.org/en/DOM/window.scrollTo]], by doing the following:
 ```javascript
 scrollTo = function() {
   // ...
