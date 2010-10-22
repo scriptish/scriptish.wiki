@@ -1,4 +1,4 @@
-Scriptish has a number of user preferences, all of which can be discovered and changed in [[about:config|about:config]], and some of which can be changed from Scriptish's "options"/"preferences" window.
+Scriptish has a number of user preferences, all of which can be discovered and changed in [about:config](about:config), and some of which can be changed from Scriptish's "options"/"preferences" window.
 
 ## User Preferences
 ### `Boolean` extensions.scriptish.enableScriptRefreshing
