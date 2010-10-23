@@ -5,4 +5,4 @@ You should read [[this link|https://developer.mozilla.org/en/Setting_up_extensio
 1. Find and open your [[profile folder|http://kb.mozillazine.org/Profile_folder]]
 2. Open the `extensions` subfolder
 3. Create a blank text file named `scriptish@erikvold.com`
-4. Open the file and insert, **as the one and only line**, `path\to\scriptish`
+4. Open the file and insert, **as the one and only line**, `path\to\your\scriptish\extension\`
