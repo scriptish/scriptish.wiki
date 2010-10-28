@@ -98,6 +98,12 @@ A feature comparison table for different user script engines.
 <td>1</td>
 </tr>
 <tr>
+<td>@delay</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
 <td>@resource</td>
 <td>0</td>
 <td>1</td>
