@@ -139,6 +139,10 @@ This comes from [Google Chrome User Scripts](http://dev.chromium.org/developers/
 
 Describes the url range to exclude (even if the page is @include'd), similar to @include above.
 
+### @delay
+
+The delay in milliseconds before running the user script.
+
 ### @resource
 
 While the resourceName should comply with JavaScript identifier restrictions. Each @resource must have a unique name.
