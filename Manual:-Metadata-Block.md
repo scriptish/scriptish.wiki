@@ -100,7 +100,7 @@ The updateURL must be secure (i.e. a `https://` URL).
 
 ### @icon or @iconURL
 
-An icon URL for the user script.  This is displayed to the user in notifications made through GM_notification and in [about:addons](about:addons).  The value can be a URL to an image, or a data: URL for an image.
+An icon URL for the user script.  This is displayed to the user in notifications made through GM_notification and in [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
 
 Example:
 ```javascript
@@ -133,7 +133,7 @@ Example:
 
 ### @match
 
-This comes from [Google Chrome User Scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See the previous link for further details.
+This comes from [Google Chrome User Scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See the link for further details.
 
 ### @exclude
 
@@ -142,6 +142,11 @@ Describes the URL range to exclude (even if the page is @include'd).  The value 
 ### @delay
 
 Specifies a delay, in milliseconds, before the user script is ran.
+
+Example:
+```javascript
+// @delay 1000
+```
 
 ### @resource
 
