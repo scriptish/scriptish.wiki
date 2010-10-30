@@ -7,13 +7,13 @@ The metadata block of a user script must have the following format:
 // ==/UserScript==
 ```
 
-It must use line comments `//` and not block comments `/* */`. Some keys have multiple values, and all keys and value(s) should be separated by spaces. The metadata block is contained within the `// ==UserScript==` starting line and the `// ==/UserScript==` ending line.
+It must use line comments `//` and not block comments `/* */`.  If a key has multiple values, those values must be space-separated.  The metadata block must be within the `// ==UserScript==` starting line and the `// ==/UserScript==` ending line.
 
 ## Keys
 
-Scriptish strives to be support common user script @keys, so if it does not support one provided by another user script engine then please [create an issue](http://github.com/erikvold/scriptish/issues) about that (if doesn't already exist). One difference between Scriptish and other user script engines however is that @keys and case insensitive in Scriptish, whereas in Greasemonkey for example @keys are case sensitive.
+In addition to its own unique @keys, Scriptish also strives to support those provided by other user script engines.  If there is a @key you would like to see supported in Scriptish please [create an Issue](http://github.com/erikvold/scriptish/issues) (if one doesn't already exist).
 
-In addition to the @keys that other user script engines support, Scriptish supports a few more, listed below.
+Note that unlike other user script engines, Scriptish @keys are not case sensitive.
 
 ### @id
 
