@@ -17,7 +17,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@id</td>
 <td>0</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -25,7 +25,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@name</td>
 <td>1</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -33,7 +33,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@namespace</td>
 <td>1</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -41,7 +41,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@author</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -49,7 +49,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@contributor</td>
 <td>0</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -57,7 +57,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@version</td>
 <td>1</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -65,7 +65,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@description</td>
 <td>1</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -73,7 +73,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@homepage(URL)?</td>
 <td>0</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -81,7 +81,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@updateURL</td>
 <td>0</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -89,7 +89,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@icon(URL)?</td>
 <td>0</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -97,7 +97,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@screenshot</td>
 <td>0</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -113,7 +113,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@include</td>
 <td>1</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -121,7 +121,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@match</td>
 <td>1</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
@@ -129,7 +129,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@exclude</td>
 <td>1</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -137,15 +137,15 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@delay</td>
 <td>0</td>
-<td> </td>
-<td> </td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 </tr>
 <tr>
 <td>@resource</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -153,7 +153,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@require</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -161,23 +161,23 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@jsversion</td>
 <td>0</td>
-<td> </td>
-<td> </td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 </tr>
 <tr>
 <td>@noframes</td>
 <td>0</td>
-<td> </td>
-<td> </td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 </tr>
 <tr>
 <td>@unwrap</td>
 <td>X</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>1</td>
 <td>X</td>
@@ -185,7 +185,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_deleteValue</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -193,7 +193,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_getValue</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -201,7 +201,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_listValues</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -209,7 +209,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_setValue</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -233,15 +233,15 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_worker</td>
 <td>0</td>
-<td> </td>
-<td> </td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 </tr>
 <tr>
 <td>GM_log</td>
 <td></td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -249,15 +249,15 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_notification</td>
 <td>0</td>
-<td> </td>
-<td> </td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 </tr>
 <tr>
 <td>GM_openInTab</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -265,7 +265,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_registerMenuCommand</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -273,15 +273,15 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_setClipboard</td>
 <td>0</td>
-<td> </td>
-<td> </td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 </tr>
 <tr>
 <td>GM_xmlhttpRequest</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -289,7 +289,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_addStyle</td>
 <td>1</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
