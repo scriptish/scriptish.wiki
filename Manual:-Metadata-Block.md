@@ -146,6 +146,46 @@ Example:
 
 Describes the URL range to exclude (even if the page is @include'd).  The value format is the same as @include.
 
+### @run-at
+
+This comes from [Google Chrome User Scripts](http://dev.chromium.org/developers/design-documents/user-scripts). Scriptish (and Greasemonkey) loads scripts on `// @run-at document-end` by default, which is unlike Google Chrome which runs scripts on `\\ @run-at document-idle` by default.
+
+The possible values for `@run-at` are `document-start`, `document-end`, `document-idle`, and `window-load`; they all occur in this order as well.
+
+#### Early Injection
+
+Runs a script at the start of a page's lifecycle.
+
+```javascript
+// @run-at document-start
+```
+
+#### DOM Ready Injection
+
+Runs a script when the `DOMContentLoaded ` event fires.
+
+```javascript
+// @run-at document-end
+```
+
+#### Idle Injection
+
+Runs a script sometime between `document-end` and immediately after the `window-load` (ie: `window.onload()`) event fires.
+
+Example:
+```javascript
+// @run-at document-idle
+```
+
+#### Load Injection
+
+Runs a script when the `window.onload()` event fires.
+
+Example:
+```javascript
+// @run-at window-load
+```
+
 ### @delay
 
 Specifies a delay, in milliseconds, before the user script is ran.
