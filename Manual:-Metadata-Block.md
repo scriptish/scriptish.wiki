@@ -133,7 +133,7 @@ Example:
 
 ### @match
 
-This comes from [Google Chrome User Scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
+This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
 
 Example:
 ```javascript
@@ -148,13 +148,13 @@ Describes the URL range to exclude (even if the page is @include'd).  The value 
 
 ### @run-at
 
-This comes from [Google Chrome User Scripts](http://dev.chromium.org/developers/design-documents/user-scripts). Scriptish (and Greasemonkey) loads scripts on `// @run-at document-end` by default, which is unlike Google Chrome which runs scripts on `// @run-at document-idle` by default.
+This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and specifies when Scriptish will run user scripts.  Scriptish (and Greasemonkey) load scripts on `document-end` by default, whereas Google Chrome does so on `document-idle`.
 
-The possible values for `@run-at` are `document-start`, `document-end`, `document-idle`, and `window-load`; they all occur in this order as well.
+The possible values for `@run-at`, in order of occurrence, are `document-start`, `document-end`, `document-idle`, and `window-load`.
 
 #### Early Injection
 
-Runs a script at the start of a page's lifecycle.
+Runs a script at the start of a page's life cycle.
 
 ```javascript
 // @run-at document-start
@@ -170,7 +170,7 @@ Runs a script when the `DOMContentLoaded ` event fires.
 
 #### Idle Injection
 
-Runs a script sometime between `document-end` and immediately after the `window-load` (ie: `window.onload()`) event fires.
+Runs a script some time between `document-end` and immediately after the `window-load` (i.e. `window.onload()`) event fires.
 
 Example:
 ```javascript
