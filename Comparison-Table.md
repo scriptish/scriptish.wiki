@@ -3,7 +3,7 @@ A feature comparison table for different user script engines.
 <table border="1">
 <thead>
 <td>Feature</td>
-<td>Google Chrome User Scripts</td>
+<td>Google Chrome</td>
 <td>Greasemonkey</td>
 <td>Scriptish</td>
 </thead>
