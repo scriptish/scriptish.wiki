@@ -8,11 +8,11 @@ A feature comparison table for different user script engines.
 </thead>
 <tr>
 <td>&nbsp;</td>
-<td>Google Chrome</td>
-<td>Tampermonkey</td>
-<td>Black Canvas</td>
-<td>Greasemonkey</td>
-<td>Scriptish</td>
+<td>[Google Chrome](http://www.chromium.org/developers/design-documents/user-scripts)</td>
+<td>[Tampermonkey](http://code.google.com/p/tampermonkey/)</td>
+<td>[Black Canvas](http://github.com/BlankCanvas/Script-Handler)</td>
+<td>[Greasemonkey](http://github.com/greasemonkey/greasemonkey)</td>
+<td>[Scriptish](http://github.com/erikvold/scriptish)</td>
 </tr>
 <tr>
 <td>@id</td>
