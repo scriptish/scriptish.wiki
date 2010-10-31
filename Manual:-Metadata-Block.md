@@ -80,7 +80,7 @@ Example:
 
 ### @homepage or @homepageURL
 
-A homepage URL for the user script.
+A homepage URL for the user script.  This is displayed to the user in [about:addons](about:addons).
 
 ```javascript
 // @homepageURL http://someplace.com/userscripts/something-wonderful.html
