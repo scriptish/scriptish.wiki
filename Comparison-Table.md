@@ -217,7 +217,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_getResourceText</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
@@ -225,7 +225,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>GM_getResourceURL</td>
 <td>0</td>
-<td> </td>
+<td>1</td>
 <td> </td>
 <td>1</td>
 <td>1</td>
