@@ -105,7 +105,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@run-at</td>
 <td>1</td>
-<td> </td>
+<td>0</td>
 <td> </td>
 <td>0</td>
 <td>1</td>
