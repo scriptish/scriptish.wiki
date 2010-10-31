@@ -131,6 +131,13 @@ Example:
 // @include *
 ```
 
+**Note:** `@include` may also be a [regular expression](https://developer.mozilla.org/en/JavaScript/Guide/Regular_Expressions) literal, but only the `i` flag is recognized (for case-insensitivity).
+
+Example:
+```javascript
+// @include /^https?:\/\/(?:www\.)?google\.com\/something\//i
+```
+
 ### @match
 
 This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
