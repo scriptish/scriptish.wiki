@@ -13,7 +13,7 @@ It must use line comments `//` and not block comments `/* */`.  If a key has mul
 
 Scriptish strives to support all @keys provided by other user script engines.  If there are any @keys you would like to see supported in Scriptish please [create an issue](http://github.com/erikvold/scriptish/issues) (if one doesn't already exist).
 
-Note that unlike other user script engines, Scriptish @keys are not case sensitive.
+**Note:** Unlike other user script engines, Scriptish @keys are not case sensitive.
 
 ### @id
 
