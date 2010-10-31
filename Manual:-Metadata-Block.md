@@ -135,6 +135,13 @@ Example:
 
 This comes from [Google Chrome User Scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
 
+Example:
+```javascript
+// @match http://*
+// @match http://*.google.com/*
+// @match http://www.google.com/*
+```
+
 ### @exclude
 
 Describes the URL range to exclude (even if the page is @include'd).  The value format is the same as @include.
