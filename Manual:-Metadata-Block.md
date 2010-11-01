@@ -78,7 +78,7 @@ Example:
 // @description This user script kicks ass by applying boot to booty.
 ```
 
-### @homepage or @homepageURL
+### @homepage or @homepageURL or @website
 
 A homepage URL for the user script.  This is displayed to the user in [about:addons](about:addons).
 
@@ -98,7 +98,7 @@ The updateURL must be secure (i.e. a `https://` URL).
 // @updateURL https://somedomain.com/downloads/cool-script.meta.js
 ```
 
-### @icon or @iconURL
+### @icon or @iconURL or @defaulticon
 
 An icon URL for the user script.  This is displayed to the user in notifications made through GM_notification and in [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
 
