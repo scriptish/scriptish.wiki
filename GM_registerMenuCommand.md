@@ -2,6 +2,8 @@
 
 `GM_registerMenuCommand` allows a user script to add a menu item to Scriptish's status bar menu which calls a function when clicked.
 
+**Note:** No menu command is provided to the user when the user script is being run on a iframe window.
+
 ## Arguments
 
 ### `String` caption
