@@ -74,6 +74,10 @@ This function will save data to the clipboard.
 
 This function takes a string of CSS and adds it to the page.
 
+### [[GM_safeHTMLParser]]
+
+This function will safely parse a string of HTML and return a document object. It cleans the provided HTML by removing tags like `<script>`, `<style>`, `<head>`, `<body>`, `<title>`, and `<iframe>`, and it will also remove all JavaScript, including element attributes that contain JavaScript.
+
 ### GM_xmlhttpRequest
 
 This function is a cross-origin version of XMLHttpRequest.  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
