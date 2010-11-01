@@ -6,6 +6,15 @@ A feature comparison table for different user script engines.
 <td colspan="3">Google Chrome</td>
 <td colspan="2">Firefox</td>
 </thead>
+<tfoot>
+<td>Total</td>
+<td>10/36</td>
+<td>20/36</td>
+<td>18/36</td>
+<td>19/36</td>
+<td>36/36</td>
+</tfoot>
+<tbody>
 <tr>
 <td>&nbsp;</td>
 <td><a href="http://www.chromium.org/developers/design-documents/user-scripts">Google Chrome</a></td>
@@ -302,4 +311,8 @@ A feature comparison table for different user script engines.
 <td>1</td>
 <td>1</td>
 </tr>
+<tr>
+<td colspan="6">&nbsp;</td>
+</tr>
+</tbody>
 </table>
