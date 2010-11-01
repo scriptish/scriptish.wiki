@@ -1,3 +1,7 @@
+<style type="text/css">
+.test { background: #f00; }
+</style>
+
 A feature comparison table for different user script engines.
 
 <table border="1">
@@ -16,11 +20,11 @@ A feature comparison table for different user script engines.
 </tr>
 <tr>
 <td>@id</td>
+<td class="test">0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
-<td>0</td>
-<td>1</td>
+<td style="background: #0f0">1</td>
 </tr>
 <tr>
 <td>@name</td>
