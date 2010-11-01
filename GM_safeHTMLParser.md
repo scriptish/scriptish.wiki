@@ -1,6 +1,6 @@
 ## Description
 
-This function will safely parse a string of HTML and return a document object. It cleans the provided HTML by removing tags like <script>, <style>, <head>, <body>, <title>, and <iframe>, and it will also remove all JavaScript, including element attributes that contain JavaScript.
+This function will safely parse a string of HTML and return a document object. It cleans the provided HTML by removing tags like `<script>`, `<style>`, `<head>`, `<body>`, `<title>`, and `<iframe>`, and it will also remove all JavaScript, including element attributes that contain JavaScript.
 
 ## Arguments
 
