@@ -40,7 +40,7 @@ The default value for `extensions.scriptish.useDownloadURLForUpdateURL` is `fals
 
 If this preference is set to `true` a "Copy Download URL" context menu command will be available for user scripts in the Add-on Manager.  If the value is set to `false`, or if a particular script was installed while in Private Browsing mode, the command will not be available.
 
-The default value for `extensions.scriptish.enableCopyDownloadURL` is `false`
+The default value for `extensions.scriptish.enableCopyDownloadURL` is `false`.
 
 <br />
 
