@@ -10,11 +10,15 @@ Checking the last-modified timestamp of user scripts is typically very fast, how
 
 The default value for `extensions.scriptish.enableScriptRefreshing` is `true`.
 
+<br />
+
 ### `Boolean` extensions.scriptish.uninstallPreferences
 
 If this preference is set to `true` any preferences associated with a user script with be erased when the script is uninstalled. If the value is set to `false` the script's associated preferences will be retained.
 
 The default value for `extensions.scriptish.uninstallPreferences` is `true`.
+
+<br />
 
 ### `Boolean` extensions.scriptish.useDefaultLocale
 
@@ -22,17 +26,23 @@ If this preference is set to `true` Scriptish's default locale, English (en-US),
 
 The default value for `extensions.scriptish.useDefaultLocale` is `false`.
 
+<br />
+
 ### `Boolean` extensions.scriptish.useDownloadURLForUpdateURL
 
 If this preference is set to `true` Scriptish will use the stored download URL (which is not stored if you installed the user script whilst in private mode) for updates when an @updateURL is not provided.  If an @updateURL is provided, even if it's a bad URL, the download URL will not be used.  If the value is set to `false` the download URL is never used as the update URL.
 
 The default value for `extensions.scriptish.useDownloadURLForUpdateURL` is `false`.
 
+<br />
+
 ### `Boolean` extensions.scriptish.enableCopyDownloadURL
 
-If this preference is set to `true` a "Copy Download URL" context menu command will be available for user scripts in the Add-on Manager.  If a script was installed while in Private Browsing mode the command will not be available.
+If this preference is set to `true` a "Copy Download URL" context menu command will be available for user scripts in the Add-on Manager.  If the value is set to `false`, or if a particular script was installed while in Private Browsing mode, the command will not be available.
 
 The default value for `extensions.scriptish.enableCopyDownloadURL` is `false`
+
+<br />
 
 ### `Boolean` extensions.scriptish.aboutIsGreaseable
 
@@ -40,17 +50,23 @@ If this preference is set to `true` Scriptish will try to run user scripts on `a
 
 The default value for `extensions.scriptish.aboutIsGreaseable` is `false`.
 
+<br />
+
 ### `Boolean` extensions.scriptish.fileIsGreaseable
 
 If this preference is set to `true` Scriptish will try to run user scripts on `file:*` pages.
 
 The default value for `extensions.scriptish.fileIsGreaseable` is `false`.
 
+<br />
+
 ### `Boolean` extensions.scriptish.unmhtIsGreaseable
 
 If this preference is set to `true` Scriptish will try to run user scripts on `unmht:*` pages.
 
 The default value for `extensions.scriptish.unmhtIsGreaseable` is `false`.
+
+<br />
 
 ## Developer Preferences
 
