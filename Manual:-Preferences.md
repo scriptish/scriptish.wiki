@@ -28,6 +28,12 @@ If this preference is set to `true` Scriptish will use the stored download URL (
 
 The default value for `extensions.scriptish.useDownloadURLForUpdateURL` is `false`.
 
+### `Boolean` extensions.scriptish.enableCopyDownloadURL
+
+If this preference is set to `true` a "Copy Download URL" context menu command will be available for user scripts in the Add-on Manager.  If a script was installed while in Private Browsing mode the command will not be available.
+
+The default value for `extensions.scriptish.enableCopyDownloadURL` is `false`
+
 ### `Boolean` extensions.scriptish.aboutIsGreaseable
 
 If this preference is set to `true` Scriptish will try to run user scripts on `about:*` pages.
