@@ -24,6 +24,8 @@ Example:
 // @id its-a-wonderful-userscript@someplace.com
 ```
 
+<br />
+
 ### @name
 
 The name of a user script.  This is displayed to users in the Scriptish toolbar menu and in [about:addons](about:addons).
@@ -32,6 +34,8 @@ Example:
 ```javascript
 // @name A Wonderful Script
 ```
+
+<br />
 
 ### @namespace
 
@@ -42,6 +46,8 @@ Example:
 // @namespace http://someplace.com
 ```
 
+<br />
+
 ### @author
 
 The original author of the user script, preferably with an e-mail address.
@@ -50,6 +56,8 @@ Example:
 ```javascript
 // @author Erik Vergobbi Vold <erikvvold@gmail.com>
 ```
+
+<br />
 
 ### @contributor
 
@@ -60,6 +68,8 @@ Example:
 // @contributor Mary Jane <admin@420.com>
 ```
 
+<br />
+
 ### @version
 
 The user script's version.  This is displayed to the user in [about:addons](about:addons).
@@ -68,6 +78,8 @@ Example:
 ```javascript
 // @version 2.0
 ```
+
+<br />
 
 ### @description
 
@@ -78,6 +90,8 @@ Example:
 // @description This user script kicks ass by applying boot to booty.
 ```
 
+<br />
+
 ### @homepage or @homepageURL or @website
 
 A homepage URL for the user script.  This is displayed to the user in [about:addons](about:addons).
@@ -85,6 +99,8 @@ A homepage URL for the user script.  This is displayed to the user in [about:add
 ```javascript
 // @homepageURL http://someplace.com/userscripts/something-wonderful.html
 ```
+
+<br />
 
 ### @updateURL
 
@@ -98,6 +114,8 @@ The updateURL must be secure (i.e. a `https://` URL).
 // @updateURL https://somedomain.com/downloads/cool-script.meta.js
 ```
 
+<br />
+
 ### @icon or @iconURL or @defaulticon
 
 An icon URL for the user script.  This is displayed to the user in notifications made through GM_notification and in [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
@@ -106,6 +124,8 @@ Example:
 ```javascript
 // @icon http://someplace.com/img/kickass.png
 ```
+
+<br />
 
 ### @screenshot
 
@@ -119,6 +139,8 @@ Examples:
 ```javascript
 // @screenshot http://something.com/some/path/img.jpg
 ```
+
+<br />
 
 ### @include
 
@@ -138,6 +160,8 @@ Example:
 // @include /^https?:\/\/(?:www\.)?google\.com\/something\//i
 ```
 
+<br />
+
 ### @match
 
 This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
@@ -149,9 +173,13 @@ Example:
 // @match http://www.google.com/*
 ```
 
+<br />
+
 ### @exclude
 
 Describes the URL range to exclude (even if the page is @include'd).  The value format is the same as @include.
+
+<br />
 
 ### @run-at
 
@@ -193,6 +221,8 @@ Example:
 // @run-at window-load
 ```
 
+<br />
+
 ### @delay
 
 Specifies a delay, in milliseconds, before the user script is ran.
@@ -201,6 +231,8 @@ Example:
 ```javascript
 // @delay 1000
 ```
+
+<br />
 
 ### @resource
 
@@ -214,6 +246,8 @@ Example:
 // @resource resourceName2 /example2.png
 ```
 
+<br />
+
 ### @require
 
 Each @require is downloaded during the user script installation and stored on the user's hard drive in the same folder as the script. The @require URL may be relative to the user script's download location.
@@ -224,6 +258,8 @@ Example:
 // @require /tools2.js
 ```
 
+<br />
+
 ### @jsversion
 
 Specifies the version of JavaScript the user script was built to work on and, if supported, will be run on.  If the @jsversion provided is not acceptable the default (the highest version supported by the user's browser) will be used.
@@ -232,6 +268,7 @@ Example:
 ```javascript
 // @jsversion 1.8
 ```
+<br />
 
 ### @noframes
 
