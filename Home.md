@@ -24,3 +24,4 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 
 ## FAQ
 * [[Reasons why a user script may not work on Scriptish|FAQ: Reasons why a user script may not work on Scriptish]]
+* [[Does Scriptish pull updates from Greasemonkey?|FAQ: Does Scriptish pull updates from Greasemonkey?]]
