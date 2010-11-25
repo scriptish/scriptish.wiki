@@ -1,0 +1,1 @@
+Yes, but so far pulls have mainly been going the other way around. The maintainer(s) of Scriptish pull only the **good** commits introduced to Greasemonkey, but usually they prepare commits written initially for Scriptish and offer them to Greasemonkey, some of which make it in, and others don't for whatever reason.
