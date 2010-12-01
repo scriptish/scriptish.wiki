@@ -13,9 +13,9 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 * A faster, cleaner code base which takes advantage of all that Firefox 4.0 has to offer
 
 ## Manual
-* [[Preferences|Manual:-Preferences]]
-* [[Metadata Block|Manual:-Metadata-Block]]
 * [[API|Manual:-API]]
+* [[Metadata Block|Manual:-Metadata-Block]]
+* [[Preferences|Manual:-Preferences]]
 
 ## How-To
 * [[Manually transfer user scripts from Greasemonkey to Scriptish|How-To:  Manually transfer user scripts from Greasemonkey to Scriptish]]
