@@ -1,6 +1,6 @@
 ## Description
 
-`GM_deleteValue` removes a stored user script value set via [[GM_setValue]].
+`GM_deleteValue` removes a stored user script value created by [[GM_setValue]].
 
 ## Arguments
 
