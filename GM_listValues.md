@@ -2,7 +2,7 @@
 
 `GM_listValues` retrieves an array of user script preference names.
 
-**Note:** This does not return the stored value of a preference.  You must use [GM_getValue] to retrieve the stored value after getting the preference name.
+**Note:** This does not return the stored value of a preference.  You must use [[GM_getValue]] to retrieve the stored value after getting the preference name.
 
 ## Arguments
 
