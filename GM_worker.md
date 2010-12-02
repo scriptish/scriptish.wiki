@@ -16,15 +16,15 @@ This argument is the name of a resource provided by an @resource in the [[Metada
 
 #### Properties
 
-##### `Function` onmessage
+`Function` onmessage
 
-##### `Function` onerror
+`Function` onerror
 
 #### Methods
 
-##### `Function` postMessage
+`Function` postMessage
 
-##### `Function` terminate
+`Function` terminate
 
 ## Example
 
