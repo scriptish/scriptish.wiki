@@ -15,7 +15,7 @@ Scriptish strives to support all @keys provided by other user script engines.  I
 
 **Note:** Unlike other user script engines, Scriptish @keys are not case sensitive.
 
-### @id
+### @id <small>*(new in Scriptish!)*</small>
 
 The id, a unique identifier, for the user script.  This is only displayed to the user in [about:config](about:config), where it's used for user script preferences.
 
@@ -85,7 +85,7 @@ A description of the user script.  This is displayed to the user in [about:addon
 
 <br />
 
-### @homepage or @homepageURL or @website
+### @homepage or @homepageURL or @website <small>*(new in Scriptish!)*</small>
 
 A homepage URL for the user script.  This is displayed to the user in [about:addons](about:addons).
 
@@ -95,7 +95,7 @@ A homepage URL for the user script.  This is displayed to the user in [about:add
 
 <br />
 
-### @updateURL
+### @updateURL <small>*(new in Scriptish!)*</small>
 
 An update URL for the user script.  @version is required in order to use @updateURL.
 
@@ -109,7 +109,7 @@ The updateURL must be secure (i.e. a `https://` URL).
 
 <br />
 
-### @icon or @iconURL or @defaulticon
+### @icon or @iconURL or @defaulticon <small>*(new in Scriptish!)*</small>
 
 An icon URL for the user script.  This is displayed to the user in notifications made through GM_notification and in [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
 
@@ -119,7 +119,7 @@ An icon URL for the user script.  This is displayed to the user in notifications
 
 <br />
 
-### @screenshot
+### @screenshot <small>*(new in Scriptish!)*</small>
 
 A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  The image may be of any type that you could use on a website. You may also, optionally, provide a thumbnail version of the image as @screenshot's second value.
 
@@ -169,7 +169,7 @@ Describes the URL range to exclude (even if the page is @include'd).  The value 
 
 <br />
 
-### @run-at
+### @run-at <small>*(new in Scriptish!)*</small>
 
 This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and specifies when Scriptish will run user scripts.  Scriptish (and Greasemonkey) load scripts on `document-end` by default, whereas Google Chrome does so on `document-idle`.
 
@@ -209,7 +209,7 @@ Runs a script when the `window.onload()` event fires.
 
 <br />
 
-### @delay
+### @delay <small>*(new in Scriptish!)*</small>
 
 Specifies a delay, in milliseconds, before the user script is ran.
 
@@ -243,7 +243,7 @@ Each @require is downloaded during the user script installation and stored on th
 
 <br />
 
-### @jsversion
+### @jsversion <small>*(new in Scriptish!)*</small>
 
 Specifies the version of JavaScript the user script was built to work on and, if supported, will be run on.  If the @jsversion provided is not acceptable the default (the highest version supported by the user's browser) will be used.
 
@@ -252,7 +252,7 @@ Specifies the version of JavaScript the user script was built to work on and, if
 ```
 <br />
 
-### @noframes
+### @noframes <small>*(new in Scriptish!)*</small>
 
 If this key exists the user script will not run in iframes.
 
