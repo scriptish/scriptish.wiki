@@ -10,11 +10,11 @@ Some data to put in to the clipboard.
 
 ### `String` type
 
-The type of data to add to the clipboard.  Scriptish 0.1 only supports `type = 'text'`, but will support other types in the future.
+Optional.  The type of data to add to the clipboard.  Scriptish 0.1 only supports `type = 'text'`, but will support other types in the future.  Defaults to `text`.
 
 ## Returns
 
-`void`
+`undefined`
 
 ## Example
 
