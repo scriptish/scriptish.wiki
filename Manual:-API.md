@@ -32,7 +32,7 @@ This function will set a user script preference.
 
 ## Resources
 
-Resources are included with the @resource metadata key.
+**Note:** Resources are included with a [[Metadata Block's|Manual:-Metadata-Block]] @resource key.
 
 ### [[GM_getResourceText]]
 
