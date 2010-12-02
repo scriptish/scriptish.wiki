@@ -42,10 +42,6 @@ This function will return the plain text content of a @resource.
 
 This function will return the contents of the @resource as a data: URL.
 
-### [[GM_worker]]
-
-This function will provide a user script with a Worker, which is a separate thread where code is run in a safe and simple environment.
-
 ## User Interface
 
 ### [[GM_log]]
@@ -68,7 +64,7 @@ This function will add a menu item to the Scriptish statusbar menu which runs a 
 
 This function will save data to the clipboard.
 
-## Common Tasks
+## Other
 
 ### [[GM_addStyle]]
 
@@ -81,6 +77,10 @@ This function will safely parse a string of HTML and return a document object. I
 ### [GM_xmlhttpRequest](http://wiki.greasespot.net/GM_xmlhttpRequest)
 
 This function is a cross-origin version of XMLHttpRequest.  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
+
+### [[GM_worker]]
+
+This function will provide a user script with a Worker, which is a separate thread where code is run in a safe and simple environment.
 
 ### unsafeWindow
 
