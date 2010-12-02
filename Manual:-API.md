@@ -34,11 +34,11 @@ This function will set a user script preference.
 
 Resources are included with the @resource metadata key.
 
-### GM_getResourceText
+### [[GM_getResourceText]]
 
 This function will return the plain text content of a @resource.
 
-### GM_getResourceURL
+### [[GM_getResourceURL]]
 
 This function will return the contents of the @resource as a data: URL.
 
