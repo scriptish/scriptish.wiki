@@ -14,19 +14,19 @@ Always equal to `true`.  Check if this exists to see if your user script engine 
 
 ## Values
 
-### GM_deleteValue
+### [[GM_deleteValue]]
 
 This function will remove a user script preference.
 
-### GM_getValue
+### [[GM_getValue]]
 
 This function will retrieve a user script preference.
 
-### GM_listValues
+### [[GM_listValues]]
 
 This function will return a list of a user script's preferences.
 
-### GM_setValue
+### [[GM_setValue]]
 
 This function will set a user script preference.
 
