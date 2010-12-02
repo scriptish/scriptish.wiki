@@ -1,12 +1,12 @@
 ## Description
 
-`GM_deleteValue` removes a stored user script preference.
+`GM_deleteValue` removes a stored user script value set via [[GM_setValue]].
 
 ## Arguments
 
 ### `String` name
 
-The name of the preference to delete.
+The name of the value to delete.
 
 ## Returns
 
