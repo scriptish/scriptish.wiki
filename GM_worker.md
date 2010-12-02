@@ -12,7 +12,7 @@ This argument is the name of a resource provided by an @resource in the [[Metada
 
 ## Returns
 
-[`Worker`](https://developer.mozilla.org/En/DOM/Worker)
+[`Worker`](https://developer.mozilla.org/En/DOM/Worker) with the following:
 
 #### Properties
 
