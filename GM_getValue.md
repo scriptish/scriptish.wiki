@@ -15,7 +15,8 @@ Optional.  The value to return if the `name` value is not found.
 ## Returns
 
 `String`, `Int`, or `Bool` if the preference was found
-defaultValue if the preference was not found
+
+`defaultValue` if the preference was not found
 
 ## Example
 
