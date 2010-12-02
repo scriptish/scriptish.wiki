@@ -26,7 +26,7 @@ This argument is the name of a resource provided by an @resource in the [[Metada
 
 ##### `Function` terminate
 
-## Example:
+## Example
 
 ```javascript
 // ==UserScript==
