@@ -20,7 +20,11 @@ The URL of an image to use for the notification.  If not specified the default i
 
 A callback function triggered when the user clicks on the notification.
 
-## Examples:
+## Returns
+
+`undefined`
+
+## Examples
 
 ```javascript
 GM_notification("I just did some work for you automatically, you're welcome ;p");
