@@ -1,6 +1,6 @@
 ## Description
 
-`GM_notification` will open a Growl-styled notification for the user. The notification's title will be the name of your user script, and the icon (in order of priority) will be: the `img` argument, the script's @icon image, or Scriptish's default icon.
+`GM_notification` will open a Growl-styled notification for the user.
 
 ## Arguments
 
@@ -10,15 +10,15 @@ The message sent to the user.
 
 ### `String` title
 
-The title for the notification.  The default value is the user script's name.
+Optional.  The title for the notification.  Defaults to the user script's name.
 
-### `String` img
+### `String` icon
 
-The URL of an image to use for the notification.  If not specified the default image will either be the script's @icon, or Scriptish's default icon.
+Optional.  The URL of an image to use for the notification.  Defaults to the script's @icon (if specified and valid) or Scriptish's default icon.
 
 ### `Function` callback
 
-A callback function triggered when the user clicks on the notification.
+Optional.  A callback function triggered when the user clicks on the notification.
 
 ## Returns
 
