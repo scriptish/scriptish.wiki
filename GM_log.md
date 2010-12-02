@@ -10,9 +10,9 @@ A message to be displayed in the Error Console.
 
 ## Returns
 
-### `void`
+`undefined`
 
-## Example:
+## Example
 
 ```javascript
 GM_log('something broke here...');
