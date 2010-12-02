@@ -8,7 +8,11 @@ This method opens the specified URL in a new tab.
 
 The URL to open in a new tab.
 
-## Example:
+## Returns
+
+`undefined`
+
+## Example
 
 ```javascript
 GM_openInTab("https://www.google.com/");
