@@ -15,15 +15,6 @@ A string of HTML.
 ## Example
 
 ```javascript
-// ==UserScript==
-// @id           safehtmlparser-test@erikvold.com
-// @name         GM_safeHTMLParser Test
-// @namespace    test
-// @include      *
-// @author       Erik Vergobbi Vold <erikvvold@gmail.com>
-// @license      MIT
-// ==/UserScript==
-
 GM_xmlhttpRequest({
   method: "GET",
   url: "http://erikvold.com/",
