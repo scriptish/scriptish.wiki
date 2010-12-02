@@ -1,6 +1,6 @@
 ## Description
 
-`GM_getResourceText` retrieves the text value of the resource specified in a [Metadata Block's](Manual: Metadata Block) @resource.
+`GM_getResourceText` retrieves the text value of the resource specified in a [Metadata Block's](Manual%3A-Metadata-Block) @resource key.
 
 ## Arguments
 
