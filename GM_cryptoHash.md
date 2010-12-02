@@ -1,6 +1,6 @@
 ## Description
 
-`GM_cryptoHash`
+`GM_cryptoHash` takes in a string and returns a cryptographic hash.
 
 ## Arguments
 
@@ -10,20 +10,20 @@ A string of data to be hashed.
 
 ### `String` aAlgorithm
 
-The hash algorithm to be used, possible values are:
-
-* `"MD5"`
+Optional.  The hash algorithm to be used.  Possible values are:  `MD2`, `MD5`, `SHA1`, `SHA256`, `SHA384`, and `SHA512`.  Defaults to `SHA1`.
 
 ### `String` aCharset
 
-The charset that the string will be 
+Optional.  The charset used by the passed string.  Defaults to `UTF-8`.
 
 ## Returns
 
 ### `String`
 
-## Example
+## Examples
 
 ```javascript
-GM_setClipboard("");
+var myStr = "Yay!";
+GM_log("SHA1 hash of " + str + ": " + GM_cryptoHash(myStr));
+GM_log("MD5 hash of " + str + ": " + GM_cryptoHash(myStr, "MD5"));
 ```
