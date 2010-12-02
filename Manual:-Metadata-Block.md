@@ -19,7 +19,6 @@ Scriptish strives to support all @keys provided by other user script engines.  I
 
 The id, a unique identifier, for the user script.  This is only displayed to the user in [about:config](about:config), where it's used for user script preferences.
 
-Example:
 ```javascript
 // @id its-a-wonderful-userscript@someplace.com
 ```
@@ -30,7 +29,6 @@ Example:
 
 The name of a user script.  This is displayed to users in the Scriptish toolbar menu and in [about:addons](about:addons).
 
-Example:
 ```javascript
 // @name A Wonderful Script
 ```
@@ -41,7 +39,6 @@ Example:
 
 This is used by other user script engines, in combination with @name, to create a unique identifier.  Since Scriptish uses @id this is not currently used, but is still suggested as a possible way to group user scripts.
 
-Example:
 ```javascript
 // @namespace http://someplace.com
 ```
@@ -52,7 +49,6 @@ Example:
 
 The original author of the user script, preferably with an e-mail address.
 
-Example:
 ```javascript
 // @author Erik Vergobbi Vold <erikvvold@gmail.com>
 ```
@@ -63,7 +59,6 @@ Example:
 
 A contributor to the user script.
 
-Example:
 ```javascript
 // @contributor Mary Jane <admin@420.com>
 ```
@@ -74,7 +69,6 @@ Example:
 
 The user script's version.  This is displayed to the user in [about:addons](about:addons).
 
-Example:
 ```javascript
 // @version 2.0
 ```
@@ -85,7 +79,6 @@ Example:
 
 A description of the user script.  This is displayed to the user in [about:addons](about:addons).
 
-Example:
 ```javascript
 // @description This user script kicks ass by applying boot to booty.
 ```
@@ -120,7 +113,6 @@ The updateURL must be secure (i.e. a `https://` URL).
 
 An icon URL for the user script.  This is displayed to the user in notifications made through GM_notification and in [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
 
-Example:
 ```javascript
 // @icon http://someplace.com/img/kickass.png
 ```
@@ -131,7 +123,6 @@ Example:
 
 A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  The image may be of any type that you could use on a website. You may also, optionally, provide a thumbnail version of the image as @screenshot's second value.
 
-Examples:
 ```javascript
 // @screenshot http://something.com/some/path/img.jpg http://something.com/some/path/thumb.jpg
 ```
@@ -146,7 +137,6 @@ Examples:
 
 Describes the URL range on which the user script should run.  Multiple @include keys are allowed.
 
-Example:
 ```javascript
 // @include http://www.example.com/*
 // @include http://*
@@ -155,7 +145,6 @@ Example:
 
 **Note:** `@include` may also be a [regular expression](https://developer.mozilla.org/en/JavaScript/Guide/Regular_Expressions) literal, but only the `i` flag is recognized (for case-insensitivity).
 
-Example:
 ```javascript
 // @include /^https?:\/\/(?:www\.)?google\.com\/something\//i
 ```
@@ -166,7 +155,6 @@ Example:
 
 This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
 
-Example:
 ```javascript
 // @match http://*
 // @match http://*.google.com/*
@@ -207,7 +195,6 @@ Runs a script when the `DOMContentLoaded ` event fires.
 
 Runs a script some time between `document-end` and immediately after the `window-load` (i.e. `window.onload()`) event fires.
 
-Example:
 ```javascript
 // @run-at document-idle
 ```
@@ -216,7 +203,6 @@ Example:
 
 Runs a script when the `window.onload()` event fires.
 
-Example:
 ```javascript
 // @run-at window-load
 ```
@@ -227,7 +213,6 @@ Example:
 
 Specifies a delay, in milliseconds, before the user script is ran.
 
-Example:
 ```javascript
 // @delay 1000
 ```
@@ -240,7 +225,6 @@ The resourceName value (see example below) must comply with JavaScript identifie
 
 Each @resource is downloaded during the user script installation and stored on the user's hard drive in the same folder as the script. The @resource URL may be relative to the user script's download location.
 
-Example:
 ```javascript
 // @resource resourceName http://www.example.com/example.png
 // @resource resourceName2 /example2.png
@@ -252,7 +236,6 @@ Example:
 
 Each @require is downloaded during the user script installation and stored on the user's hard drive in the same folder as the script. The @require URL may be relative to the user script's download location.
 
-Example:
 ```javascript
 // @require http://www.someplace.com/tools.js
 // @require /tools2.js
@@ -264,7 +247,6 @@ Example:
 
 Specifies the version of JavaScript the user script was built to work on and, if supported, will be run on.  If the @jsversion provided is not acceptable the default (the highest version supported by the user's browser) will be used.
 
-Example:
 ```javascript
 // @jsversion 1.8
 ```
@@ -276,7 +258,6 @@ If this key exists the user script will not run in iframes.
 
 No value should be given for @noframes.  If a value is provided the line will be ignored.
 
-Example:
 ```javascript
 // @noframes
 ```
