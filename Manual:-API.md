@@ -70,6 +70,10 @@ This function will save data to the clipboard.
 
 This function takes a string of CSS and adds it to the page.
 
+### [[GM_cryptoHash]] <small>*(new in Scriptish!)*</small>
+
+This function will allow you to easily hash a string.
+
 ### [[GM_safeHTMLParser]] <small>*(new in Scriptish!)*</small>
 
 This function will safely parse a string of HTML and return a document object. It cleans the provided HTML by removing tags like `<script>`, `<style>`, `<head>`, `<body>`, `<title>`, and `<iframe>`, and it will also remove all JavaScript, including element attributes that contain JavaScript.
