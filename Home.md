@@ -1,7 +1,7 @@
 Welcome to the Scriptish wiki!
 
 ## About
-Scriptish is a fork of Greasemonkey, the popular Firefox extension for running user scripts on Firefox.  Greasemonkey has long supported Firefox 1.5, and only recently decided to raise the minimum supported version of Firefox to 3.0.  Plenty of legacy code still exists, however, and it has reached the point where Greasemonkey needs a complete reorganization.  But alas, development of Greasemonkey is incredibly slow for bug fixes, let alone code base refactoring or the addition of features.  This is why I decided to fork Greasemonkey and start something new.
+Scriptish is a fork of Greasemonkey, the popular Firefox extension for running user scripts.  Greasemonkey has long supported Firefox 1.5, and only recently decided to raise the minimum supported version of Firefox to 3.0.  Plenty of legacy code still exists, however, and it has reached the point where Greasemonkey needs a complete reorganization.  But alas, development of Greasemonkey is incredibly slow for bug fixes, let alone code base refactoring or the addition of features.  This is why I decided to fork Greasemonkey and start something new.
 
 ## Features
 * Everything [Greasemonkey](http://github.com/greasemonkey/greasemonkey) offers
