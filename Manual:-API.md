@@ -82,10 +82,6 @@ This function will safely parse a string of HTML and return a document object. I
 
 This function is a cross-origin version of XMLHttpRequest.  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
 
-### [[GM_worker]] <small>*(new in Scriptish!)*</small>
-
-This function will provide a user script with a Worker, which is a separate thread where code is run in a safe and simple environment.
-
 ### unsafeWindow
 
 This object provides access to the raw `window`, which is usually used to access functions defined on a page.
