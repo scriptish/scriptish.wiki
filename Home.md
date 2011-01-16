@@ -9,7 +9,7 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 * Brand new [[metadata @keys|Manual: Metadata Block]], such as: `@delay`, `@homepage`, `@screenshot`, `@jsversion`, and `@noframes`
 * User script updating
 * Toolbar menu-button
-* Brand new API for [[notifications|GM_notification]], [[clipboard|GM_setClipboard]], and [[workers|GM_worker]]
+* Brand new API for [[notifications|GM_notification]] and the [[clipboard|GM_setClipboard]].
 * A faster, cleaner code base which takes advantage of all that Firefox 4.0 has to offer
 
 ## Manual
