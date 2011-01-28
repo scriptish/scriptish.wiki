@@ -4,6 +4,9 @@ I'm not sure when I'll get to the suggested [import feature](http://github.com/e
 
 [Find your profile folder](http://kb.mozillazine.org/Profile_folder).  If you have any user scripts installed for Greasemonkey you should see a folder named `gm_scripts`.  Create a copy of that folder and call it `scriptish_scripts`.  If you no longer wish to use Greasemonkey, simply rename the `gm_scripts` folder.  It is strongly recommended that you uninstall Greasemonkey and close Firefox before renaming the folder.
 
+The better way is to create symlink to folder gm_scripts and call it scriptish_scripts.
+It will store all your scripts and their resources and settings in GM foder and they will be available to both addons.
+
 ## (Optional) Step Two: Copy/Transfer settings
 
 This step is the really painful part, especially for some scripts, so if you can live with your settings being reset skip these instructions.
