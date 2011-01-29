@@ -13,6 +13,9 @@ This step is the really painful part, especially for some scripts, so if you can
 3. For each name, replace `greasemonkey.scriptvals` with `extensions.scriptish.scriptvals`
 4. Right-click in the [about:config](about:config) window and create a new String, Integer, or Boolean with the modified Name and Value pair
 
+Also you can open `prefs.js` with your favorite plain-text editor and do step 3.
+Namespace separator is @ in scriptish and / in greasemonkey, thats why you need to replace it too.
+
 <br />
 
 ***
