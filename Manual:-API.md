@@ -54,7 +54,7 @@ This function sends a Growl-style notification/message to the user.
 
 ### [[GM_openInTab]]
 
-This function opens a URL in a new tab.
+This function opens a URL in a new tab, or optionally an existing tab.
 
 ### [[GM_registerMenuCommand]]
 
