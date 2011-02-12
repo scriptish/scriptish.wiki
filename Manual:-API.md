@@ -6,7 +6,7 @@ Scriptish offers a few API methods which provide extra functionality to user scr
 
 Using a specially formatted block of JavaScript comments Scriptish is able to read metadata about a user script.  This is used by a user script author to pass Scriptish information such as who wrote or contributed to the script, conditions under which the script should be used, licensing details, dependencies, etc.
 
-### [[GM_getMetadata]]
+### [[GM_getMetadata]] <small>*(new in Scriptish!)*</small>
 
 This function provides access to a user script's metadata block.
 
