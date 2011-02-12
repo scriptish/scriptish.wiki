@@ -6,11 +6,15 @@ Scriptish offers a few API methods which provide extra functionality to user scr
 
 Using a specially formatted block of JavaScript comments Scriptish is able to read metadata about a user script.  This is used by a user script author to pass Scriptish information such as who wrote or contributed to the script, conditions under which the script should be used, licensing details, dependencies, etc.
 
+<br />
+
 ## Constants
 
 ### GM_updatingEnabled
 
 Always equal to `true`.  Check if this exists to see if your user script engine supports @updateURL.
+
+<br />
 
 ## Values
 
@@ -30,6 +34,8 @@ This function will return a list of a user script's preferences.
 
 This function will set a user script preference.
 
+<br />
+
 ## Resources
 
 **Note:** Resources are included with a [[Metadata Block's|Manual:-Metadata-Block]] @resource key.
@@ -41,6 +47,8 @@ This function will return the plain text content of a @resource.
 ### [[GM_getResourceURL]]
 
 This function will return the contents of the @resource as a data: URL.
+
+<br />
 
 ## User Interface
 
@@ -63,6 +71,8 @@ This function will add a menu item to the Scriptish statusbar menu which runs a 
 ### [[GM_setClipboard]] <small>*(new in Scriptish!)*</small>
 
 This function will save data to the clipboard.
+
+<br />
 
 ## Other
 
