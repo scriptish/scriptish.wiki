@@ -14,6 +14,10 @@ Using a specially formatted block of JavaScript comments Scriptish is able to re
 
 Always equal to `true`.  Check if this exists to see if your user script engine supports @updateURL.
 
+### unsafeWindow
+
+Provides access to the raw `window`, which is usually used to access functions defined on a page.
+
 <br />
 
 ## Values
@@ -91,7 +95,3 @@ This function will safely parse a string of HTML and return a document object. I
 ### [GM_xmlhttpRequest](http://wiki.greasespot.net/GM_xmlhttpRequest)
 
 This function is a cross-origin version of XMLHttpRequest.  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
-
-### unsafeWindow
-
-This object provides access to the raw `window`, which is usually used to access functions defined on a page.
