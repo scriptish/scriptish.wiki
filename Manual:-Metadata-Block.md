@@ -9,7 +9,7 @@ The metadata block of a user script must have the following format:
 
 It must use line comments `//` and not block comments `/* */`.  If a key has multiple values, those values must be space-separated.  The metadata block must be within the `// ==UserScript==` starting line and the `// ==/UserScript==` ending line.
 
-**Note:** You can access your script's metadata from within your script with the [[GM_getMetadata]] api.
+**Note:** You can access your script's metadata at runtime with the [[GM_getMetadata]] api.
 
 ## Keys
 
