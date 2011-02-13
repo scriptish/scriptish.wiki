@@ -1,20 +1,20 @@
 ## Description
 
-`GM_getMetadata` retrieves the value of a user script's metadata block @key.
+`GM_getMetadata` retrieves the value(s) of a user script's metadata block `@key`s.
 
 ## Arguments
 
-### `String` name
+### `String` key
 
 The name of the metadata block @key.
 
-### `Boolean` getLocalValue
+### `Boolean` local
 
-Optional.  If `true`, there will be cake!
+Optional.  If `true` then the value that Scriptish is using (instead of the value actually in the script) will be returned. For example if you don't include a `@homepage` then you can discover what Scriptish recorded as your `@homepage` with `GM_getMetadata("homepage", true)`
 
 ## Returns
 
-`String`
+`Object`, `String` or `Array`
 
 ## Example
 
@@ -22,4 +22,9 @@ Optional.  If `true`, there will be cake!
 var myName = GM_getMetadata("name");
 var myDescription = GM_getMetadata("description");
 alert("User Script: " + myName + "\nDescription: " + myDescription);
+
+// log headers keys
+var headers = GM_getMetadata();
+for (var prop in headers)
+  console.log("header @key name is: " + prop);
 ```
