@@ -23,5 +23,3 @@ Namespace separator is `@` in scriptish and `/` in greasemonkey, thats why you n
 ## Alternative Method:  Symlinks
 
 Another way to is to create a [symlink](http://en.wikipedia.org/wiki/Symbolic_link) to the folder `gm_scripts`, and call it `scriptish_scripts` (or visa versa).  Using this method, you will store all of your scripts, their resources, and settings in one folder, where they will be shared by Scriptish and Greasemonkey.
-
-**Note:** This is not the recommended method, since Greasemonkey and Scriptish may differ in how the scripts, resources, and settings are saved.  Use at your own risk, and with only one add-on enabled at a time.
