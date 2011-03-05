@@ -13,7 +13,7 @@ A feature comparison table for different user script engines.
 <td>10/38</td>
 <td>20/38</td>
 <td>18/38</td>
-<td>19/38</td>
+<td>21/38</td>
 <td>37/38</td>
 </tfoot>
 <tbody>
