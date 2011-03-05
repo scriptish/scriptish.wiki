@@ -77,7 +77,7 @@ A feature comparison table for different user script engines.
 <td>1</td>
 <td>1</td>
 <td>1</td>
-<td>0</td>
+<td>1</td>
 <td>1</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@ A feature comparison table for different user script engines.
 <td>0</td>
 <td>0</td>
 <td>0</td>
-<td>0</td>
+<td>1</td>
 <td>1</td>
 </tr>
 <tr>
