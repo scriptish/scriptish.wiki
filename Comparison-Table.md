@@ -369,7 +369,7 @@ A feature comparison table for different user script engines.
 <td>1</td>
 </tr>
 <tr>
-<td colspan="6">&nbsp;</td>
+<td colspan="7">&nbsp;</td>
 </tr>
 </tbody>
 </table>
