@@ -9,7 +9,7 @@ A feature comparison table for different user script engines.
 </thead>
 <tfoot>
 <td>Total</td>
-<td>/38</td>
+<td>7/38</td>
 <td>10/38</td>
 <td>20/38</td>
 <td>18/38</td>
