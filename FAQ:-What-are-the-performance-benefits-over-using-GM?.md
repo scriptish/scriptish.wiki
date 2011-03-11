@@ -13,6 +13,6 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 4. The getFirebugConsole code is greatly reduced.
 
 ## Startup Performance
-1. No startup listener.
+1. No startup listener; GM has a startup listener which loaders an instance of all of its helpers in to its XPCOM component.
 2. Smaller extension.
 3. Conditional logic for GM version changes is gone.
