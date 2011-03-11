@@ -8,6 +8,7 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 ## Script loading
 1. cached regular expressions
 2. GM_API resources are not created until they are first requested
+3. Scripts are not wrapped
 
 ## Startup Performance
 1. No startup listener
