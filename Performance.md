@@ -10,3 +10,4 @@
 ## Startup Performance
 1. No startup listener
 2. Smaller extension
+3. Conditional logic for GM version changes is gone
