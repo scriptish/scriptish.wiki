@@ -1,19 +1,19 @@
 This is a list of performance gains of Scriptish over Greasemonkey.
 
 ## General
-1. JSM, there is only one instance of all helper objects, for all windows, only loading code when needed; instead of loading a helper object instance for a XPCOM component and one for every window like GM does.
-2. Error handling code is greatly reduced.
-3. GM_registerMenuCommand does nothing for iframed content.
-4. Conditional logic for FF < 4 is gone.
+1. **JavaScript Modules (JSM):**  There is only one instance of each helper object, which is shared between all windows.  This means Scriptish only loads code once, and only when needed.  Compare this behavior to Greasemonkey, which creates a helper object instance for an XPCOM component, and then again for each window.
+2. **Error Handling:**  The code behind error handling has been greatly simplified.
+3. **API Refinements:**  Various refinements have been made to the `GM_` API.  For example, `GM_registerMenuCommand` no longer attempts to run against iframes.
+4. **Goodbye Old Browsers:**  Code supporting old versions of Firefox (i.e. before Firefox 4) has been removed.  By simplifying the code base, performance gains have been achieved.
 
-## Script loading
-1. Cached regular expressions (instead of memoized regular expressions).
-2. GM_API resources are not created until they are first requested.
-3. Scripts are not wrapped by default.
-4. The getFirebugConsole code is greatly reduced.
-5. Scripts have greater control over when they load with `@run-at` and `@delay`
+## Script Loading
+1. Cached regular expressions (instead of being [memoized](http://en.wikipedia.org/wiki/Memoization)).
+2. `GM_` API resources are not created until they are needed.
+3. User scripts are not wrapped by default.
+4. The code to utilize the Firebug console has been greatly reduced.
+5. Scripts have greater control over when they load through the use of the `@run-at` and `@delay` [[metadata block|Manual:-Metadata-Block]] headers.
 
 ## Startup Performance
-1. No startup listener; GM has a startup listener which loaders an instance of all of its helpers in to its XPCOM component.
-2. Smaller extension.
-3. Conditional logic for GM version changes is gone.
+1. Scriptish does not use a start-up listener.  Greasemonkey, however, utilizes a start-up listener which has to load an instance of each of its helpers for its XPCOM component.
+2. Through code improvements, Scriptish is a smaller, lighter extension.
+3. Conditional logic for Greasemonkey version changes has been removed.
