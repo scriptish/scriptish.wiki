@@ -2,7 +2,6 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 
 ## General
 1. JSM, there is only one instance of all helper objects, for all windows, only loading code when needed; instead of loading a helper object instance for a XPCOM component and one for every window like GM does.
-2. Only one evalInSandbox call per script.
 3. Conditional logic for FF < 4 is gone.
 
 ## Script loading
