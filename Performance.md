@@ -1,3 +1,5 @@
+This is a list of performance gains of Scriptish over Greasemonkey.
+
 ## General
 1. JSM (only one instance for all windows, only loading code when needed.)
 2. only one evalInSandbox call per script
