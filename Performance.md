@@ -1,0 +1,11 @@
+## General
+1. JSM (only one instance for all windows, only loading code when needed.)
+2. only one evalInSandbox call per script
+
+## Script loading
+1. cached regular expressions
+2. GM_API resources are not created until they are first requested
+
+## Startup Performance
+1. No startup listener
+2. Smaller extension
