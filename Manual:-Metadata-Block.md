@@ -57,7 +57,7 @@ The original author of the user script, preferably with an e-mail address.
 
 **Note:** Try to follow the following pattern, because then Scriptish can parse the url and provide that to the FF4 Add-on Manager so it can use it to linkify your name.
 
-``javascript
+```javascript
 // @author Fname MNames LName <email@company.com> http://website-url.com/
 ```
 
