@@ -26,6 +26,7 @@ A feature comparison table for different user script engines.
 <td><a href="http://github.com/greasemonkey/greasemonkey">Greasemonkey</a></td>
 <td><a href="http://github.com/erikvold/scriptish">Scriptish</a></td>
 </tr>
+<tr><td colspan="7">Metadata</td></tr>
 <tr>
 <td>@id</td>
 <td>0</td>
@@ -233,6 +234,7 @@ A feature comparison table for different user script engines.
 <td>1</td>
 <td>X</td>
 </tr>
+<tr><td colspan="7">GM_API</td></tr>
 <tr>
 <td>GM_deleteValue</td>
 <td>0</td>
