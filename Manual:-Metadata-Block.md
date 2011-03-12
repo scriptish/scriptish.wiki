@@ -215,6 +215,12 @@ Runs a script when the `window.onload()` event fires.
 // @run-at window-load
 ```
 
+<br/>
+
+### @priority <small>*(new in Scriptish!)*</small>
+
+Specifies the script's priority level, the greater the number the greater the priority. If two scripts have the same `@run-at` value, then `@priority` will determine which ones run first.
+
 <br />
 
 ### @delay <small>*(new in Scriptish!)*</small>
