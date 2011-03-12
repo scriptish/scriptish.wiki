@@ -92,6 +92,10 @@ This function takes a string of CSS and adds it to the page.
 
 This function will allow you to easily hash a string.
 
+### [[GM_generateUUID]] <small>*(new in Scriptish!)*</small>
+
+This function will return a [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) using [nsIUUIDGenerator](https://developer.mozilla.org/en/NsIUUIDGenerator).
+
 ### [[GM_safeHTMLParser]] <small>*(new in Scriptish!)*</small>
 
 This function will safely parse a string of HTML and return a document object. It cleans the provided HTML by removing tags like `<script>`, `<style>`, `<head>`, `<body>`, `<title>`, and `<iframe>`, and it will also remove all JavaScript, including element attributes that contain JavaScript.
