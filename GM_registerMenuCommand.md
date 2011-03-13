@@ -28,7 +28,7 @@ A single character that can be used to jump to the command when the menu is open
 
 ## Returns
 
-`undefined`
+`String` [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 ## Examples
 
