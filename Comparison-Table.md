@@ -10,7 +10,7 @@ A feature comparison table for different user script engines.
 <tfoot>
 <td>Total</td>
 <td>7/41</td>
-<td>10/41</td>
+<td>9/41</td>
 <td>20/41</td>
 <td>18/41</td>
 <td>21/41</td>
@@ -138,7 +138,7 @@ A feature comparison table for different user script engines.
 <tr>
 <td>@run-at</td>
 <td>0</td>
-<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
