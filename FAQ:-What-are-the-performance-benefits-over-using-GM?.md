@@ -4,7 +4,8 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 1. **JavaScript Modules (JSM):**  There is only one instance of each helper object, which is shared between all windows.  This means Scriptish only loads code once, and only when needed.  Compare this behavior to Greasemonkey, which creates a helper object instance for an XPCOM component, and then again for each window.
 2. **Error Handling:**  The code behind error handling has been greatly simplified.
 3. **API Refinements:**  Various refinements have been made to the `GM_` API.  For example, `GM_registerMenuCommand` no longer attempts to run against iframes.
-4. **Goodbye Old Browsers:**  Code supporting old versions of Firefox (i.e. before Firefox 4) has been removed.  By simplifying the code base, performance gains have been achieved.
+4. **No Addon Manager proxy objects:** Scriptish has one array of scripts which the Addon Manager also uses, GM on the other hand keeps a array of proxy scripts which the Addon Manager uses, which means there is a bunch of code in GM which makes sure that these proxy objects are updated when a script is updated..
+5. **Goodbye Old Browsers:**  Code supporting old versions of Firefox (i.e. before Firefox 4) has been removed.  By simplifying the code base, performance gains have been achieved.
 
 ## Script Loading
 1. Cached regular expressions (instead of being [memoized](http://en.wikipedia.org/wiki/Memoization)).
