@@ -6,7 +6,7 @@
 
 ## Arguments
 
-### `Function` commandID
+### `String` commandID
 
 The [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of a menu item created with [[GM_registerMenuCommand]].
 
