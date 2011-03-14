@@ -143,9 +143,9 @@ A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  T
 
 ### @domain <small>*(new in Scriptish!)*</small>
 
-Describes the domains on which the user scripts need access to. If no @domain is defined then it's assumed the user script needs access to all domains. Multiple @domain keys are allowed.
+Describes the domain name(s) a user script is allowed to run on and access through [GM_xmlhttpRequest](http://wiki.greasespot.net/GM_xmlhttpRequest). If @domain is not defined, it is assumed the user script needs access to all domains.  Multiple @domain keys are allowed.
 
-**Note:** It's better to explicitly state the domains which your user script needs access to so that it is clear to your users.
+**Note:** Explicitly stating the domain name(s) your user script needs to access is highly recommended, since it will provide your users with a better understanding of your script.
 
 ```javascript
 // @domain google.com
