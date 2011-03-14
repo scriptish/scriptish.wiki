@@ -141,6 +141,19 @@ A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  T
 
 <br />
 
+### @domain
+
+Describes the domains on which the user scripts need access to. If no @domain is defined then it's assumed the user script needs access to all domains. Multiple @domain keys are allowed.
+
+**Note:** It's better to explicitly state the domains which your user script needs access to so that it is clear to your users.
+
+```javascript
+// @domain google.com
+// @domain www.google.com
+```
+
+<br />
+
 ### @include
 
 Describes the URL range on which the user script should run.  Multiple @include keys are allowed.
