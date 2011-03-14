@@ -235,9 +235,10 @@ Runs a script when the `window.onload()` event fires.
 Specifies a script's priority level.  The greater the number the greater the priority.  If two scripts have the same `@run-at` value, then `@priority` will determine which ones run first.
 
 ```javascript
-// @priority 100  // high priority
-// @priority -100  // low priority
-// @priority  // default value
+// @priority 1  // higher priority
+// @priority -1  // lower priority
+// @priority -100  // very low priority
+// @priority 0 // default value
 ```
 
 <br />
