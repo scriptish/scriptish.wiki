@@ -127,7 +127,7 @@ An icon URL for the user script.  This is displayed to the user in notifications
 
 <br />
 
-### @screenshot <small style="color:green;">*(new in Scriptish!)*</small>
+### @screenshot <small>*(new in Scriptish!)*</small>
 
 A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  The image may be of any type that you could use on a website. You may also, optionally, provide a thumbnail version of the image as @screenshot's second value.
 
@@ -141,7 +141,7 @@ A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  T
 
 <br />
 
-### @domain
+### @domain <small>*(new in Scriptish!)*</small>
 
 Describes the domains on which the user scripts need access to. If no @domain is defined then it's assumed the user script needs access to all domains. Multiple @domain keys are allowed.
 
