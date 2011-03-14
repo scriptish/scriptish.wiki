@@ -219,7 +219,11 @@ Runs a script when the `window.onload()` event fires.
 
 ### @priority <small style="color:green;">*(new in Scriptish!)*</small>
 
-Specifies the script's priority level, the greater the number the greater the priority. If two scripts have the same `@run-at` value, then `@priority` will determine which ones run first.
+Specifies a script's priority level.  The greater the number the greater the priority.  If two scripts have the same `@run-at` value, then `@priority` will determine which ones run first.
+
+```javascript
+// @priority 100
+```
 
 <br />
 
