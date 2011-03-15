@@ -76,6 +76,10 @@ This function opens a URL in a new tab, or optionally an existing tab.
 
 This function will add a menu item to the Scriptish statusbar menu which runs a provided command when clicked.
 
+### [[GM_unregisterMenuCommand]]
+
+This function will remove a GM_registerMenuCommand-created menu item from the Scriptish statusbar menu.
+
 ### [[GM_setClipboard]] <small>*(new in Scriptish!)*</small>
 
 This function will save data to the clipboard.
