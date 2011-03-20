@@ -72,21 +72,31 @@ The default value for `extensions.scriptish.unmhtIsGreaseable` is `false`.
 
 The preferences below allow users to change the blocklist url, change the interval between blocklist fetches, and even disable the blocklist.
 
+<br />
+
 ### `Boolean` extensions.scriptish.blocklist.enabled
 
 This preference determines whether or not Scriptish will use a blocklist from the location specified in `extensions.scriptish.blocklist.url`.
 
+<br />
+
 ### `Integer` extensions.scriptish.blocklist.interval
 
-This preference determines how often, in seconds, Scriptish will retrieve a blocklist from the server specified in `extensions.scriptish.blocklist.url`.
+This preference determines how often, in milliseconds, Scriptish will retrieve a blocklist from the server specified in `extensions.scriptish.blocklist.url`.
+
+<br />
 
 ### `String` extensions.scriptish.blocklist.url
 
 This preference specifies the URL from which the blocklist is retrieved. 
 
+<br />
+
 ## Developer Preferences
 
 The preferences below are only useful if you are working on Scriptish's source.
+
+<br />
 
 ### `Boolean` extensions.scriptish.logChrome
 
