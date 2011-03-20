@@ -78,7 +78,7 @@ This preference determines whether or not Scriptish will use a blocklist from th
 
 ### `Integer` extensions.scriptish.blocklist.interval
 
-This preference determines how often, in seconds, Scriptish will retrieve a blocklist from the server specified in `extensions.blocklist.url`.
+This preference determines how often, in seconds, Scriptish will retrieve a blocklist from the server specified in `extensions.scriptish.blocklist.url`.
 
 ### `String` extensions.scriptish.blocklist.url
 
