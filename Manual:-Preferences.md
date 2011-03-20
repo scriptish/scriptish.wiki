@@ -78,17 +78,23 @@ The preferences below allow users to change the blocklist url, change the interv
 
 This preference determines whether or not Scriptish will use a blocklist from the location specified in `extensions.scriptish.blocklist.url`.
 
+The default value for `extensions.scriptish.blocklist.enabled` is `true`.
+
 <br />
 
 ### `Integer` extensions.scriptish.blocklist.interval
 
-This preference determines how often, in milliseconds, Scriptish will retrieve a blocklist from the server specified in `extensions.scriptish.blocklist.url`.
+This preference determines how often, in seconds, Scriptish will retrieve a blocklist from the server specified in `extensions.scriptish.blocklist.url`.
+
+The default value for `extensions.scriptish.blocklist.interval` is `86400` seconds, which is 24 hours.
 
 <br />
 
 ### `String` extensions.scriptish.blocklist.url
 
 This preference specifies the URL from which the blocklist is retrieved. 
+
+The default value for `extensions.scriptish.blocklist.enabled` is `https://github.com/erikvold/scriptish/raw/master/blocklist.json`.
 
 <br />
 
