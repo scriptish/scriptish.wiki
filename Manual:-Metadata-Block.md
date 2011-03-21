@@ -109,6 +109,8 @@ An update URL for the user script.  @version is required in order to use @update
 
 The updateURL must be secure (i.e. a `https://` URL).
 
+**Note:** `@version` is required when using `@updateURL`.
+
 **Note:**  If the updateURL is for a `.meta.js` file Scriptish will check the `.meta.js` file for updates.  If it is determined a new script version is available, Scriptish will look for a `.user.js` file with the same file name, domain, and path.  A `.meta.js` is typically used instead of the `.user.js` file to save bandwidth and improve response time.
 
 ```javascript
