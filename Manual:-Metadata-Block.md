@@ -105,7 +105,7 @@ A homepage URL for the user script.  This is displayed to the user in [about:add
 
 ### @updateURL <small style="color:green;">*(new in Scriptish!)*</small>
 
-An update URL for the user script.  @version is required in order to use @updateURL.
+An update URL for the user script.
 
 The updateURL must be secure (i.e. a `https://` URL).
 
