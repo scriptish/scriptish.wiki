@@ -119,7 +119,7 @@ The updateURL must be secure (i.e. a `https://` URL).
 
 <br />
 
-### @icon or @iconURL or @defaulticon <small style="color:green;">*(new in Scriptish!)*</small>
+### @icon, @iconURL or @defaulticon <small>*(new in Scriptish!)*</small>
 
 An icon URL for the user script.  This is displayed to the user in notifications made through GM_notification and in [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
 
@@ -127,7 +127,24 @@ An icon URL for the user script.  This is displayed to the user in notifications
 // @icon http://someplace.com/img/kickass.png
 ```
 
+**Note:** a 64px version of the icon can be provided following the icon url, like so:
+
+```javascript
+// @icon http://someplace.com/img/kickass.png http://someplace.com/img/kickass64.png
+```
+
+See `@icon64` below for more information on the 64px version.
+
 <br />
+
+### @icon64 or @icon64URL <small>*(new in Scriptish!)*</small>
+
+A 64px icon URL for the user script.  This is displayed to the user in a user script's details page within [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
+
+```javascript
+// @icon64 http://someplace.com/img/kickass64.png
+
+<br/>
 
 ### @screenshot <small>*(new in Scriptish!)*</small>
 
@@ -192,7 +209,7 @@ Describes the URL range to exclude (even if the page is @include'd).  The value 
 
 <br />
 
-### @run-at <small style="color:green;">*(new in Scriptish!)*</small>
+### @run-at <small>*(new in Scriptish!)*</small>
 
 This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and specifies when Scriptish will run user scripts.  Scriptish (and Greasemonkey) load scripts on `document-end` by default, whereas Google Chrome does so on `document-idle`.
 
