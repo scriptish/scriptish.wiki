@@ -143,6 +143,7 @@ A 64px icon URL for the user script.  This is displayed to the user in a user sc
 
 ```javascript
 // @icon64 http://someplace.com/img/kickass64.png
+```
 
 <br/>
 
