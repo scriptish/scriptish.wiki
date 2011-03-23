@@ -93,12 +93,20 @@ A description of the user script.  This is displayed to the user in [about:addon
 
 <br />
 
-### @homepage or @homepageURL or @website <small style="color:green;">*(new in Scriptish!)*</small>
+### @homepage or @homepageURL or @website <small>*(new in Scriptish!)*</small>
 
 A homepage URL for the user script.  This is displayed to the user in [about:addons](about:addons).
 
 ```javascript
 // @homepageURL http://someplace.com/userscripts/something-wonderful.html
+```
+
+### @supportURL <small>*(new in Scriptish!)*</small>
+
+A support URL, currently not used.
+
+```javascript
+// @supportURL http://github.com/erikvold/scriptish/issues
 ```
 
 <br />
