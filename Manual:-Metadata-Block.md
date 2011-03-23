@@ -101,6 +101,8 @@ A homepage URL for the user script.  This is displayed to the user in [about:add
 // @homepageURL http://someplace.com/userscripts/something-wonderful.html
 ```
 
+<br/>
+
 ### @supportURL <small>*(new in Scriptish!)*</small>
 
 A support URL, currently not used.
