@@ -24,6 +24,7 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 * [[Run Scriptish from source|How-To:  Run Scriptish from source]]
 
 ## FAQ
+* [[How does user script updating work?|FAQ: How does user script updating work?]]
 * [[What are the performance benefits over using GM?|FAQ: What are the performance benefits over using GM?]]
 * [[Reasons why a user script may not work on Scriptish|FAQ: Reasons why a user script may not work on Scriptish]]
 * [[Does Scriptish pull updates from Greasemonkey?|FAQ: Does Scriptish pull updates from Greasemonkey?]]
