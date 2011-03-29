@@ -1,28 +1,36 @@
 ## User script versioning
 
-User scripts should specify their versions using the [Toolkit version format](https://developer.mozilla.org/en/Toolkit_version_format) and the `@version` metadata header. Here are some examples:
+User scripts should specify their versions using the [Toolkit version format](https://developer.mozilla.org/en/Toolkit_version_format) and the `@version` metadata header.  For example:
 
-2.0
-1.0b1
-3.0pre1
-5.0.1.2
+* `@version 2.0`
+* `@version 1.0b1`
+* `@version 3.0pre1`
+* `@version 5.0.1.2`
+
+<br />
 
 ## User script update checking
 
-Scriptish will periodically, and upon a user's request, check for updates to installed user scripts with their updateURL, this url can be specified by the author with a `@updateURL` metadata header, or the user can optional choose to use the associated downloadURL (recorded when the user installs a script, if they are not in private mode) as a scripts updateURL when there is not updateURL provided.
+Scriptish will periodically, and upon a user's request, check for updates to installed user scripts.  This is done through the `@updateURL` metadata header, or the source download URL if the user has enabled the "Use download URL for updates if there is no update URL" option in the Scriptish Options window.  The download URL is recorded when the user installs a script outside of Private Mode.
 
-When a update check is performed the new `@version` is compared to the old `@version` and if the new `@version` is greater than the old `@version` then an update will be performed.
+When a update check is performed the new `@version` is compared to the old `@version`.  If the new `@version` is greater than the old `@version` an update will be performed.
 
-## UI
+<br />
 
-Scriptish integrates with the Firefox 4 add-on manager, and so update experience will be identical to updating add-ons.
+## User Interface (UI)
 
-## Securing Updates
+Scriptish integrates with the Firefox 4 Add-ons Manager, meaning the update experience will be identical to updating extensions, themes, etc.
 
-Because AMO requires that updates be handled securely, as add-on updates are handled, Scriptish must only allow updates over https urls with valid ssl certificates, or provide a update signing procedure. The latter will come but has not been implemented yet, and so Scriptish can only offer the former method for user script updates at this time.
+<br />
+
+## Securing updates
+
+Because [AMO](https://addons.mozilla.org) requires that updates be handled securely, Scriptish must either only allow updates over HTTPS with valid SSL certificates, or provide an update-signing procedure.  The latter is planned but not yet implemented, so Scriptish can only offer the former method for user script updating at this time.
+
+<br />
 
 ## GM_updatingEnabled
 
-Because other user script engines have not supported user script updating, user script authors have in the past had to implement their own update code, this lead to many problems ranging from ununified user experience to bringing down USO due to poorly written update code which ping USO until it was crippled.
+Since other user script engines have not yet supported user script updating, user script authors have had to implement their own update code.  This led to many problems, ranging from inconsistent user experiences to bringing down the entire [UserScripts.org](http://www.userscripts.org) website due to poorly written update code.
 
-So if you are a user script author that has implemented their own updating code, then you should check that `GM_updatingEnabled` exists and that it is equal to `true`, because if it is then you will know that the user script engine being used provides updates for user scripts and you don't have to, so you can disable your update code.
+If you are a user script author that has implemented your own updating code, you should check that `GM_updatingEnabled` exists and is equal to `true`.  This will allow you to take advantage of built-in support for updating your user script, providing your users with the best possible experience.
