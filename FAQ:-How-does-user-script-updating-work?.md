@@ -27,6 +27,10 @@ Scriptish integrates with the Firefox 4 Add-ons Manager, meaning the update expe
 
 Because [AMO](https://addons.mozilla.org) requires that updates be handled securely, Scriptish must either only allow updates over HTTPS with valid SSL certificates, or provide an update-signing procedure.  The latter is planned but not yet implemented, so Scriptish can only offer the former method for user script updating at this time.
 
+### Opting out of secure updates
+
+Many users have requested that secure updates be disabled, so that they will work with the popular [userscripts.org](http://userscripts.org) which is does not have a ssl certificate. So AMO has allowed us to provide a opt-out feature, which you can toggle on/off in Scriptish's options window.
+
 <br />
 
 ## GM_updatingEnabled
