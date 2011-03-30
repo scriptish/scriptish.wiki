@@ -16,3 +16,20 @@ The above would create a branch called `issue-1` from the `master` branch, see [
 
 ## Pulling a branch (for collaborators)
 
+### Single commits
+If the branch you are about to pull is only one commit in length, then:
+
+* if the commit can be cleanly cherry-picked do so with `git cherry-pick -x <sha1>` then do a `git commit --amend` and add `Closes #<issue-num> ` to the start of the commit message.
+* else the commit cannot be cleanly applied skip to the next section on multiple commits.
+
+### Multiple commits (branches)
+
+* If the branch can be cleany merged, then do `git checkout master` followed by `git merge --no-ff issue-<issue-num>`
+* Else if the branch cannot be cleanly merged to master then merge master to the branch, ha ndle the conflicts there, then merge the branch into master. This will make certain that all merge commits on master are clean.
+
+Afterward always do a `git commit --amend` and add `Closes #<issue-num> ` to the start of the commit message.
+
+Remember that you can visualize the network graph with `gitk` before pushing to be certain things are correct.
+
+
+
