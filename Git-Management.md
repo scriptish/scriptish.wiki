@@ -1,5 +1,10 @@
 This page is meant for collaborators and contributors.
 
+## General goals
+
+* Avoid merge commits on master with conflicts
+* issues get closed in branches and those are merged in upon completion.
+
 ## Before you start working on a issue
 
 If there is not an existing issue for the problem that you want to attempt to solve, then please make one. Then create a branch for the issue off of the master by doing the following:
