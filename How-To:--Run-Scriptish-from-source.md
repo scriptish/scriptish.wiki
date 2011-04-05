@@ -17,6 +17,8 @@ You should read [[this link|https://developer.mozilla.org/en/setting_up_extensio
 * `nglayout.debug.disable_xul_cache = true`. Disables the XUL cache so that changes to windows and dialogs do not require a restart.
 * `javascript.options.strict = true`. Enables strict JavaScript warnings in the Error Console.
 * `dom.report_all_js_exceptions = true`.
+* `devtools.errorconsole.enabled = true`.
+* `javascript.options.showInConsol = true`.
 
 ## Development Command Flags
 
