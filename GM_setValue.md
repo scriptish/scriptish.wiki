@@ -14,7 +14,7 @@ The data to be associated with the preference.
 
 ## Returns
 
-`undefined`
+`String Boolean Integer`
 
 ## Example
 
