@@ -12,7 +12,7 @@ The name of the preference to create.
 
 The data to be associated with the preference.
 
-## Returns
+## Returns <small>*(new in Scriptish!)*</small>
 
 `String Boolean Integer`
 
