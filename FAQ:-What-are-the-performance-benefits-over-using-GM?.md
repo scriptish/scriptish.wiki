@@ -19,3 +19,6 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 1. Scriptish does not use a start-up listener.  Greasemonkey, however, utilizes a start-up listener which has to load an instance of each of its helpers for its XPCOM component.
 2. Through code improvements, Scriptish is a smaller, lighter extension.
 3. Conditional logic for Greasemonkey version changes has been removed.
+
+## Addon Manager
+1. GM provides a sort by execution order option because it does not yet support `@run-at`, which renders such a feature useless. In order to support this feature they must execute a bunch of code which does stuff like adding menu items, a sort by option, and various other tasks which Scriptish has no use for.
