@@ -222,7 +222,7 @@ Describes the URL range to exclude (even if the page is @include'd).  The value 
 
 ### @run-at <small>*(new in Scriptish!)*</small>
 
-This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and specifies when Scriptish will run user scripts.  Scriptish (and Greasemonkey) load scripts on `document-end` by default, whereas Google Chrome does so on `document-idle`.
+This idea comes from the [Google Chrome user script documentation](http://dev.chromium.org/developers/design-documents/user-scripts) (but was implemented first by Scriptish, and [is still not implemented by Google Chrome](http://code.google.com/p/chromium/issues/detail?id=61856)), and specifies when Scriptish will run user scripts.  Scriptish (and Greasemonkey) load scripts on `document-end` by default, whereas Google Chrome loads scripts on `document-idle` by default.
 
 The possible values for `@run-at`, in order of occurrence, are `document-start`, `document-end`, `document-idle`, and `window-load`.
 
