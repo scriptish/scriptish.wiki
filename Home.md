@@ -11,7 +11,7 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 * Toolbar menu-button
 * Brand new [[APIs|Manual:-API]], such as: [[GM_notification]], [[GM_unregisterMenuCommand]], [[GM_cryptoHash]], [[GM_generateUUID]], [[GM_safeHTMLParser]], and [[GM_setClipboard]]
 * A faster, cleaner code base which takes advantage of all that Firefox 4 has to offer
-* Better security through an official userscript blocklist, and `@domain`'s ability to restrict `GM_xmlhttpRequest` 
+* Better security: Scriptish is stealth (undetectable by default) whereas Greasemonkey can be detected by a website's javascript, Scriptish also provides an official userscript blocklist, and `@domain`'s ability to restrict `GM_xmlhttpRequest`.
 
 ## Manual
 * [[API|Manual:-API]]
