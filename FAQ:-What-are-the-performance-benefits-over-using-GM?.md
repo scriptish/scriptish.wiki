@@ -7,6 +7,7 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 4. **No Addon Manager proxy scripts:** Scriptish has one array of scripts which the Addon Manager also uses, GM on the other hand keeps a array of proxy scripts which the Addon Manager uses, which means there is a bunch of code in GM which makes sure that these proxy objects are updated when a script is updated and vice versa..
 5. **Goodbye Old Browsers:**  Code supporting old versions of Firefox (i.e. before Firefox 4) has been removed.  By simplifying the code base, performance gains have been achieved.
 6. For no good reason at all Greasemonkey will listen to every `DOMNodeInserted` or `DOMNodeRemoved` per browser window in order to support it's toolbar button, Scriptish does not have these listeners just because it's implemented better.
+7. Greasemonkey checks the value of `greasemonkey.enabled` for every page load, Scriptish caches the value when it is changed.
 
 ## Script Loading
 1. Cached regular expressions (instead of being [memoized](http://en.wikipedia.org/wiki/Memoization)).
