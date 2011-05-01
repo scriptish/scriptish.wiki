@@ -21,5 +21,5 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 2. Through code improvements, Scriptish is a smaller, lighter extension.
 3. Conditional logic for Greasemonkey version changes has been removed.
 
-## Addon Manager
-1. GM provides a sort by execution order option because it does not yet support `@run-at`, which renders such a feature useless. In order to support this feature they must execute a bunch of code which does stuff like adding menu items, a sort by option, and various other tasks which Scriptish has no use for.
+## Add-ons Manager
+1. Greasemonkey provides a "sort by execution order" option since it does not yet support `@run-at`, which renders such a feature useless.  In order to support this sorting feature they must execute a good deal of code to add menu items, add the sort by option, and perform various other tasks which are unnecessary in Scriptish.
