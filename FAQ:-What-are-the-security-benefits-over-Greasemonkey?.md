@@ -1,12 +1,12 @@
 ## Stealth
 
-Scriptish cannot be detected by web site administrators, Greasemonkey can be. Because Greasemonkey can be detected, it can become easier to identify you and anti-Greasemonkey steps can be taken (attempts to disable the effects or functionality of known userscripts for example).
+Scriptish cannot be detected by website administrators.  Greasemonkey can.  Since Greasemonkey can be detected, it is potentially easier for Web admins to identify you and take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
 
 ## @domain
 
-Scriptish introduced a new header `@domain` which not only restricts the pages that the user script it self can run on, but also restricts the domains that can be used with `GM_xmlhttpRequest` by the script providing users with a better understanding of what domains are used by a user script.
+Scriptish introduced the new `@domain` metadata header, which not only restricts the pages the user script itself can run on, but also the domains accessible from `GM_xmlhttpRequest`.  This provides users with a better understanding of which domains are actually used by a user script.
 
-Users can also edit the user script and add more `@domain`s or remove `@domain`s to their liking.
+If necessary, users can edit the user script to either add or remove `@domain` entries.
 
 ## Blocklist
 
