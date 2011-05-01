@@ -17,9 +17,11 @@ When a update check is performed the new `@version` is compared to the old `@ver
 
 ### Frequency
 
-Users can manually check for updates at any time.
+Users can manually check for updates at any time through the Add-ons Manager.
 
-Automatic updates are disabled for user scripts by default, but it can be turned on in a user scripts detail view within the addon manager. The frequency of automatic updates checks are determined by the `extensions.update.interval` preference within [about:config](about:config), the default value for this preference is one day.
+Automatic updating is disabled for user scripts by default.  If the user script supports integrated updates (i.e. has a valid `@updateURL`), automatic updating can be configured in a user script's detailed view within the Add-ons Manager.
+
+The frequency of automatic update checking is determined by the `extensions.update.interval` preference within [about:config](about:config).  The default value for this preference is 24 hours.
 
 <br />
 
