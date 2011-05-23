@@ -24,6 +24,6 @@ Optional.  The charset used by the passed string.  Defaults to `UTF-8`.
 
 ```javascript
 var myStr = "Yay!";
-GM_log("SHA1 hash of " + str + ": " + GM_cryptoHash(myStr));
-GM_log("MD5 hash of " + str + ": " + GM_cryptoHash(myStr, "MD5"));
+GM_log("SHA1 hash of " + myStr + ": " + GM_cryptoHash(myStr));
+GM_log("MD5 hash of " + myStr + ": " + GM_cryptoHash(myStr, "MD5"));
 ```
