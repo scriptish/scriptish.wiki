@@ -80,6 +80,14 @@ This function will add a menu item to the Scriptish statusbar menu which runs a 
 
 This function will remove a GM_registerMenuCommand-created menu item from the Scriptish statusbar menu.
 
+### [[GM_enableMenuCommand]] <small>*(new in Scriptish!)*</small>
+
+This function will enable a GM_registerMenuCommand-created menu item in the Scriptish statusbar menu.
+
+### [[GM_disableMenuCommand]] <small>*(new in Scriptish!)*</small>
+
+This function will disable a GM_registerMenuCommand-created menu item in the Scriptish statusbar menu.
+
 ### [[GM_setClipboard]] <small>*(new in Scriptish!)*</small>
 
 This function will save data to the clipboard.
