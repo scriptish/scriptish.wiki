@@ -4,7 +4,7 @@ Welcome to the Scriptish wiki!
 Scriptish is a fork of Greasemonkey, the popular Firefox extension for running user scripts.  Greasemonkey has long supported Firefox 1.5, and only recently decided to raise the minimum supported version of Firefox to 3.0.  Plenty of legacy code still exists, however, and it has reached the point where Greasemonkey needs a complete reorganization.  But unfortunately, development of Greasemonkey is incredibly slow for bug fixes, let alone code base refactoring or the addition of features.  This is why I decided to fork Greasemonkey and start something new.
 
 ## Features
-* Everything [Greasemonkey](http://github.com/greasemonkey/greasemonkey) offers
+* Everything [Greasemonkey](http://github.com/greasemonkey/greasemonkey) offers (which is actually useful)
 * Supports the `@match` metadata introduced in [Google Chrome](http://www.chromium.org/developers/design-documents/user-scripts)
 * Brand new [[metadata @keys|Manual: Metadata Block]], such as: `@delay`, `@domain`, `@homepage`, `@jsversion`,  `@noframes`, `@priority`, `@run-at`, `@screenshot`, and `@updateURL`
 * User script updating
