@@ -4,5 +4,12 @@ So, clearly the QUnit tests are easier to run, but they also have the advantage 
 
 ## QUnit tests
 
+You can find [the QUnit documentation here](http://docs.jquery.com/Qunit).
+
+Write the tests in `extension/content/test/`.
+
 ## Mozmill tests
 
+You can find [the Mozmill documentation here](https://developer.mozilla.org/en/Mozmill).
+
+Write the tests in `tests/mozmill-tests/tests/`. 
