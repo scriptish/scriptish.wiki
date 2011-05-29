@@ -1,8 +1,8 @@
 ## Description
 
-`GM_enableMenuCommand` allows a user script to enable a disabled menu item from Scriptish's toolbar button and 'Tools' menu, which is created with [[GM_registerMenuCommand]].
+`GM_enableMenuCommand` allows a user script to enable a disabled menu item from Scriptish's "User Script Commands" menu, which is created with [[GM_registerMenuCommand]].
 
-**Note:** No menu command is provided to the user when the user script is being run on a iframe window.
+**Note:** No menu command is created when the user script is run in a iframe window.
 
 ## Arguments
 
@@ -17,7 +17,8 @@ The [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of a menu
 ## Examples
 
 ```javascript
-var menuID = GM_registerMenuCommand("Hello, world (simple)", function() {alert("Hello World!");});  // adds a menu item
+function sayHello() { alert("Hello, world!"); }
+var menuID = GM_registerMenuCommand("Hello, world (simple)", sayHello);  // adds a menu item
 GM_disableMenuCommand(menuID);  // disables a menu item
 GM_enableMenuCommand(menuID);  // enables a menu item
 ```
