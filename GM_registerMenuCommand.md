@@ -35,13 +35,16 @@ The [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) (universa
 ## Examples
 
 ```javascript
-GM_registerMenuCommand("Hello, world (simple)", helloSimple);
+function sayHello() { alert("Hello, world!"); }
+GM_registerMenuCommand("Hello, world (simple)", sayHello);
 ```
 
 ```javascript
-GM_registerMenuCommand("Hello, world!", hello, "e", "control", "h");
+function sayHello() { alert("Hello, world!"); }
+GM_registerMenuCommand("Hello, world!", sayHello, "e", "control", "h");
 ```
 
 ```javascript
-GM_registerMenuCommand("Hello, world! (again)", hello2, "e", "shift alt", "w");
+function sayHello() { alert("Hello, world!"); }
+GM_registerMenuCommand("Hello, world! (again)", sayHello, "e", "shift alt", "w");
 ```
