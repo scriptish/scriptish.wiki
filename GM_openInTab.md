@@ -8,7 +8,7 @@ This method opens the specified URL in a new tab, or optionally an existing tab 
 
 The URL to open in a new tab.
 
-### `Boolean` reuseTab
+### `Boolean` reuseTab  <small>*(new in Scriptish!)*</small>
 
 Optional.  If true, Scriptish will attempt to switch to an existing tab which matches the URL specified in the first argument.
 
