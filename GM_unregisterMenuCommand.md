@@ -2,7 +2,7 @@
 
 `GM_unregisterMenuCommand` allows a user script to remove a menu item from Scriptish's "User Script Commands" menu, which are created with [[GM_registerMenuCommand]].
 
-**Note:** No menu command is created when the user script is run in a iframe window.
+**Note:** No menu command is created when the user script is run in a iframe window.  User scripts are only allowed to modify their own menu commands.
 
 ## Arguments
 
