@@ -17,6 +17,7 @@ The [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of a menu
 ## Examples
 
 ```javascript
-var menuID = GM_registerMenuCommand("Hello, world (simple)", function() {alert("Hello World!");});  // adds a menu item
+function sayHello() { alert("Hello, world!"); }
+var menuID = GM_registerMenuCommand("Hello, world (simple)", sayHello);  // adds a menu item
 GM_unregisterMenuCommand(menuID);  // removes a menu item
 ```
