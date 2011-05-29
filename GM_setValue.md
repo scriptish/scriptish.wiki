@@ -14,7 +14,9 @@ The data to be associated with the preference.
 
 ## Returns <small>*(new in Scriptish!)*</small>
 
-`String Boolean Integer`
+### `String Boolean Integer` value
+
+The unmodified value passed to `GM_setValue`.
 
 ## Examples
 
