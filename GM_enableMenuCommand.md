@@ -1,8 +1,8 @@
 ## Description
 
-`GM_enableMenuCommand` allows a user script to enable a disabled menu item from Scriptish's "User Script Commands" menu, which is created with [[GM_registerMenuCommand]].
+`GM_enableMenuCommand` allows a user script to enable a disabled menu item (created with [[GM_registerMenuCommand]]) in Scriptish's "User Script Commands" menu.
 
-**Note:** No menu command is created when the user script is run in a iframe window.
+**Note:** No menu command is created when the user script is run in a iframe window.  User scripts are only allowed to modify their own menu commands.
 
 ## Arguments
 
