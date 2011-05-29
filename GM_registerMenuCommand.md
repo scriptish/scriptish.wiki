@@ -1,8 +1,8 @@
 ## Description
 
-`GM_registerMenuCommand` allows a user script to add a menu item to Scriptish's status bar menu which calls a function when clicked.
+`GM_registerMenuCommand` allows a user script to add a menu item to Scriptish's menu which calls a function when clicked.
 
-**Note:** No menu command is provided to the user when the user script is being run on a iframe window.
+**Note:** No menu command is created when the user script is run in a iframe window.
 
 ## Arguments
 
@@ -26,9 +26,11 @@ A string listing modifiers which must be pressed with the accelKey. If there is 
 
 A single character that can be used to jump to the command when the menu is open. It should be a letter in the caption.
 
-## Returns
+## Returns  <small>*(new in Scriptish!)*</small>
 
-`String` [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+### `String` uuid
+
+The [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) (universally unique identifier) of the new menu command.  This UUID can be used with [[GM_unregisterMenuCommand]], [[GM_enableMenuCommand]], and [[GM_disableMenuCommand]].
 
 ## Examples
 
