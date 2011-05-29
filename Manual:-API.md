@@ -14,7 +14,7 @@ This function provides access to a user script's metadata block.
 
 ## Constants
 
-### GM_updatingEnabled
+### GM_updatingEnabled <small>*(new in Scriptish!)*</small>
 
 Always equal to `true`.  Check if this exists to see if your user script engine supports @updateURL.
 
@@ -38,7 +38,7 @@ This function will retrieve a user script preference.
 
 This function will return a list of a user script's preferences.
 
-### [[GM_setValue]]
+### [[GM_setValue]] <small>*(improved in Scriptish!)*</small>
 
 This function will set a user script preference.
 
@@ -68,11 +68,11 @@ This function sends messages to the Error Console.
 
 This function sends a Growl-style notification/message to the user.
 
-### [[GM_openInTab]]
+### [[GM_openInTab]] <small>*(improved in Scriptish!)*</small>
 
 This function opens a URL in a new tab, or optionally an existing tab.
 
-### [[GM_registerMenuCommand]]
+### [[GM_registerMenuCommand]] <small>*(improved in Scriptish!)*</small>
 
 This function will add a menu item to the Scriptish menu under "User Script Commands".
 
