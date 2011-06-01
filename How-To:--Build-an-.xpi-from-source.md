@@ -1,4 +1,4 @@
-So you've cloned Scriptish's repository, made your awesome changes, and want to build an .xpi file?   Then you will want to know how to use the `build.sh` file located in the root of the repository.
+So you've cloned Scriptish's repository, made your awesome changes, and want to build an .xpi file?   Then navigate to your clone with a console, and type the following:
 
 ```console
 $ make
