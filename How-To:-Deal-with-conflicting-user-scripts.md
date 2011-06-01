@@ -1,4 +1,4 @@
-When two scripts conflict (ie: one script causes another to no longer work), it may be because one of the two scripts so drastically changes a page that the other script is no longer relevant, in which case a user should obviously remove one of the two scripts; otherwise there is a script conflict which needs to be dealt with one of the following ways:
+When two scripts conflict (ie: one script breaks another), it may be because one of the two scripts so drastically changes a page that the other script is no longer relevant, in which case a user should obviously remove one of the two scripts; otherwise there is a script conflict which needs to be dealt with one of the following ways:
 
 1. Rewrite the code; ask if one or both of the scripts be written in a way that renders the conflict null.
 2. Use `@priority`; this value allows you to alter the execution order of user scripts, and changing the order may help.
