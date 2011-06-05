@@ -30,7 +30,7 @@ If the branch you are about to pull is only one commit in length, then:
 ### Multiple commits (branches)
 
 * If the branch can be cleany merged, then do `git checkout master` followed by `git merge --no-ff issue-<issue-num>`
-* Else if the branch cannot be cleanly merged to master then merge master to the branch, ha ndle the conflicts there, then merge the branch into master. This will make certain that all merge commits on master are clean.
+* Else if the branch cannot be cleanly merged to master then merge master to the branch, handle the conflicts there, then merge the branch into master. This will make certain that all merge commits on master are clean.
 
 Afterward always do a `git commit --amend` and add `Closes #<issue-num> ` to the start of the commit message.
 
