@@ -54,11 +54,13 @@ The default value for `extensions.scriptish.aboutIsGreaseable` is `false`.
 
 <br />
 
-### `Boolean` extensions.scriptish.*IsGreaseable
+### `Boolean` extensions.scriptish.\*IsGreaseable  <small>*(new in Scriptish!)*</small>
 
-If this preference, where `*` is any URL scheme, is set to `true` Scriptish will try to run user scripts on that URL scheme.
+Scriptish allows users to add to the list of [URI schemes](http://en.wikipedia.org/wiki/URI_scheme) on which user scripts can run.
 
-The default value for all URL schemes is `false`.
+To add support for a custom scheme, go to [about:config](about:config) and create a `Boolean` preference with the following format: `extensions.scriptish.*IsGreaseable`, replacing `*` with the scheme.
+
+If the preference is set to `true` Scriptish will attempt to run user scripts against that scheme's content.  The default value for all schemes is `false`, with the exception of: `http`, `https`, `ftp`, and `data`.
 
 Here are some examples:
 
@@ -68,7 +70,7 @@ extensions.scriptish.chromeIsGreaseable // not recommended!
 extensions.scriptish.unmhtIsGreaseable
 ```
 
-**Note:** `http`, `https`, `ftp`, and `data` URL schemes are always greaseable, and users can't turn those off atm, if you'd like to then please make an issue.
+**Note:** `http`, `https`, `ftp`, and `data` schemes are always "greaseable".  If you'd like the option to disable any of those schemes added in a future Scriptish release, please [make an issue](/erikvold/scriptish/issues).
 
 <br />
 
