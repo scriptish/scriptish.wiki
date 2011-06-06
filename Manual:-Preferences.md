@@ -50,7 +50,7 @@ If this preference is set to `true` Scriptish will try to run user scripts on `a
 
 The default value for `extensions.scriptish.aboutIsGreaseable` is `false`.
 
-Note: `about:blank` is always greaseable.
+**Note:** `about:blank` is always greaseable.
 
 <br />
 
@@ -67,6 +67,8 @@ extensions.scriptish.fileIsGreaseable // not recommended!
 extensions.scriptish.chromeIsGreaseable // not recommended!
 extensions.scriptish.unmhtIsGreaseable
 ```
+
+**Note:** `http`, `https`, `ftp`, and `data` URL schemes are always greaseable, and users can't turn those off atm, if you'd like to then please make an issue.
 
 <br />
 
