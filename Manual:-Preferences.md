@@ -52,19 +52,19 @@ The default value for `extensions.scriptish.aboutIsGreaseable` is `false`.
 
 <br />
 
-### `Boolean` extensions.scriptish.fileIsGreaseable
+### `Boolean` extensions.scriptish.*IsGreaseable
 
-If this preference is set to `true` Scriptish will try to run user scripts on `file:*` pages.
+If this preference, where `*` is any URL scheme, is set to `true` Scriptish will try to run user scripts on that URL scheme.
 
-The default value for `extensions.scriptish.fileIsGreaseable` is `false`.
+The default value for all URL schemes is `false`.
 
-<br />
+Here are some examples:
 
-### `Boolean` extensions.scriptish.unmhtIsGreaseable
-
-If this preference is set to `true` Scriptish will try to run user scripts on `unmht:*` pages.
-
-The default value for `extensions.scriptish.unmhtIsGreaseable` is `false`.
+```
+extensions.scriptish.fileIsGreaseable // not recommended!
+extensions.scriptish.chromeIsGreaseable // not recommended!
+extensions.scriptish.unmhtIsGreaseable
+```
 
 <br />
 
