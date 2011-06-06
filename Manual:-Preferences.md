@@ -50,6 +50,8 @@ If this preference is set to `true` Scriptish will try to run user scripts on `a
 
 The default value for `extensions.scriptish.aboutIsGreaseable` is `false`.
 
+Note: `about:blank` is always greaseable.
+
 <br />
 
 ### `Boolean` extensions.scriptish.*IsGreaseable
