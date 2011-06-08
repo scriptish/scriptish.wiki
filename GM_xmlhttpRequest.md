@@ -30,6 +30,8 @@ A single object with properties defining the request behavior.
 
 **Note:**  If both are set, `redirectionLimit` will take priority over `failOnRedirect`.
 
+**Note:**  When setting `ignore*Redirect` and an redirect is encountered, the request will still succeed, and subsequently call `onload`. `failOnRedirect` or `redirectionLimit` exhaustion will produce an error when encountering a redirect, and hence subsequently call `onerror`.
+
 ## Response Object
 
 * `String` **responseText:** The state of the request.  Refer to https://developer.mozilla.org/en/XMLHttpRequest#Properties
