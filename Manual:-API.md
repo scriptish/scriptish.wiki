@@ -112,6 +112,6 @@ This function will return a [UUID](http://en.wikipedia.org/wiki/Universally_uniq
 
 This function will safely parse a string of HTML and return a document object. It cleans the provided HTML by removing tags like `<script>`, `<style>`, `<head>`, `<body>`, `<title>`, and `<iframe>`, and it will also remove all JavaScript, including element attributes that contain JavaScript.
 
-### [GM_xmlhttpRequest](http://wiki.greasespot.net/GM_xmlhttpRequest)
+### [[GM_xmlhttpRequest]] <small>*(improved in Scriptish!)*</small>
 
 This function is a cross-origin version of XMLHttpRequest.  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
