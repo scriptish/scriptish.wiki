@@ -26,11 +26,11 @@ A single object with properties defining the request behavior.
 * `Boolean` **ignorePermanentRedirect:** _Optional._  Forces the request to ignore only permanent redirects.
 * `Boolean` **failOnRedirect:** _Optional._  Forces the request to fail if a redirect occurs.
 * `Integer` **redirectionLimit:** _Optional._  Range allowed: 0-10.  Forces the request to fail if a certain number of redirects occur.
-  * <small>Note 1:  A `redirectionLimit` of `0` is equivalent to setting `failOnRedirect` to `true`.</small>
+  * <small>Note:  A `redirectionLimit` of `0` is equivalent to setting `failOnRedirect` to `true`.</small>
 
 **Note:**  If both are set, `redirectionLimit` will take priority over `failOnRedirect`.
 
-**Note:**  When setting `ignore*Redirect` and an redirect is encountered, the request will still succeed, and subsequently call `onload`. `failOnRedirect` or `redirectionLimit` exhaustion will produce an error when encountering a redirect, and hence subsequently call `onerror`.
+**Note:**  When `ignore*Redirect` is set and a redirect is encountered the request will still succeed, and subsequently call `onload`.  `failOnRedirect` or `redirectionLimit` exhaustion, however, will produce an error when encountering a redirect, and subsequently call `onerror`.
 
 ## Response Object
 
