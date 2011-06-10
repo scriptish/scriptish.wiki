@@ -25,13 +25,13 @@ The window containing the tab Scriptish created or was able to reuse.
 ## Examples
 
 ```javascript
-GM_openInTab("https://www.google.com/"); // open google in a new tab and focus on the tab
+GM_openInTab("https://www.google.com/"); // open Google in a new tab and switch to it
 ```
 
 ```javascript
-GM_openInTab("https://www.google.com/", true); // open google in a new ta, but do not focus on the tab
+GM_openInTab("https://www.google.com/", true); // open Google in a new tab, but do not switch to it
 ```
 
 ```javascript
-GM_openInTab("https://www.google.com/", true, true); // open google in a new tab, if there isn't one already, and not not focus on the tab.
+GM_openInTab("https://www.google.com/", true, true); // open Google in a new tab (or reuse if available), but do not switch to it
 ```
