@@ -2,6 +2,14 @@
 
 Scriptish has a number of user preferences used to control add-on behavior.  All of these preferences may be found through [about:config](about:config), with some available in Scriptish's "Options" window.
 
+### `Boolean` extensions.scriptish.cache.enabled
+
+If this preference is set to `true` Scriptish will cache user scripts and their dependencies in memory, resulting in greatly-reduced load times on subsequent uses.  If this preference is set to `false` Scriptish will load user scripts and their dependencies from disk each time they are required.
+
+The default value for `extensions.scriptish.cache.enabled` is `true`.
+
+<br />
+
 ### `Boolean` extensions.scriptish.enableScriptRefreshing
 
 Each time a page is loaded Scriptish checks the last-modified timestamp to determine whether a script has been modified.  If a user script has been modified, its [[metadata block|Manual:-Metadata-Block]] is parsed to see if the script should be used.
