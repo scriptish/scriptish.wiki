@@ -77,10 +77,14 @@ ret.abort();
 
 ```javascript
 // Create a request, asking the server for a JSON response via the Accepts header
+// Also logging whenever the state of the request changes
 var ret = GM_xmlhttpRequest({
   method: "GET",
   headers: {"Accept": "application/json"},
   url: "http://www.somejsonfriendlysite.com",
+  onreadystatechange: function(res) {
+    GM_log("Request state changed to: " + res.readyState);
+  },
   onload: function(res) {
     // Lets assume we get JSON back...
     var myJSON = JSON.parse(res.responseText);
@@ -107,6 +111,23 @@ var ret = GM_xmlhttpRequest({
         + "\nstatusText: " + res.statusText
         + "\nfinalUrl: " + res.finalUrl;
     GM_log(msg);
+  }
+});
+```
+
+```javascript
+// Bypasses the cache and fails if we get redirected
+// This request will fail, since http://www.github.com redirects to https://www.github.com
+var ret = GM_xmlhttpRequest({
+  method: "GET",
+  url: "http://www.github.com",
+  ignoreCache: true,
+  redirectionLimit: 0, // this is equivalent to 'failOnRedirect: true'
+  onload: function(res) {
+    GM_log(res.responseText);
+  },
+  onerror: function(res) {
+    GM_log("Error!");
   }
 });
 ```
