@@ -52,11 +52,61 @@ Aborts the associated request if it has already been sent.
 ## Examples
 
 ```javascript
+// Logs the contents of http://www.google.com
 var ret = GM_xmlhttpRequest({
   method: "GET",
-  url: "http://www.github.com",
+  url: "http://www.google.com",
   onload: function(res) {
     GM_log(res.responseText);
+  }
+});
+```
+
+```javascript
+// Create a request, and then abort it.
+var ret = GM_xmlhttpRequest({
+  method: "GET",
+  url: "http://www.google.com",
+  onload: function(res) {
+    GM_log(res.responseText);
+  }
+});
+
+ret.abort();
+```
+
+```javascript
+// Create a request, asking the server for a JSON response via the Accepts header
+var ret = GM_xmlhttpRequest({
+  method: "GET",
+  headers: {"Accept": "application/json"},
+  url: "http://www.somejsonfriendlysite.com",
+  onload: function(res) {
+    // Lets assume we get JSON back...
+    var myJSON = JSON.parse(res.responseText);
+
+    // Profit!
+  }
+});
+```
+
+```javascript
+// onerror will be called if the request fails
+var ret = GM_xmlhttpRequest({
+  method: "GET",
+  url: "http://www.someinvalidsite.com",
+  onload: function(res) {
+    GM_log(res.responseText);
+  },
+  onerror: function(res) {
+    var msg = "An error occurred."
+        + "\nresponseText: " + res.responseText
+        + "\nreadyState: " + res.readyState
+        + "\nresponseHeaders: " + res.responseHeaders
+        + "\nstatus: " + res.status
+        + "\nstatusText: " + res.statusText
+        + "\nfinalUrl: " + res.finalUrl;
+    GM_log(msg);
   }
 });
 ```
