@@ -77,7 +77,7 @@ ret.abort();
 
 ```javascript
 // POST some data to a site
-// Uses `FormData` introduced in FF4
+// Uses `FormData` introduced in Gecko 2.0
 // See https://developer.mozilla.org/en/XMLHttpRequest/FormData
 var myData = new FormData();
 myData.append("foo", "bar");
