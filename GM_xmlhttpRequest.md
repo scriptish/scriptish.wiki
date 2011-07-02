@@ -76,6 +76,24 @@ ret.abort();
 ```
 
 ```javascript
+// POST some data to a site
+// Uses `FormData` introduced in FF4
+// See https://developer.mozilla.org/en/XMLHttpRequest/FormData
+var myData = new FormData();
+myData.append("foo", "bar");
+myData.append("baz", 12345);
+
+var ret = GM_xmlhttpRequest({
+  method: "POST",
+  data: myData,
+  url: "http://www.someinvalidsite.com/acceptsPOSTreqs.php",
+  onload: function(res) {
+    GM_log(res.responseText);
+  }
+});
+```
+
+```javascript
 // Create a request, asking the server for a JSON response via the Accepts header
 // Also logging whenever the state of the request changes
 var ret = GM_xmlhttpRequest({
