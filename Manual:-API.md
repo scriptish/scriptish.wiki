@@ -60,9 +60,9 @@ This function will return the contents of the @resource as a data: URL.
 
 ## User Interface
 
-### [[GM_log]]
+### [[GM_log]] <small>*(improved in Scriptish!)*</small>
 
-This function sends messages to the Error Console.
+This function sends messages to either the [Firebug Console](http://getfirebug.com/wiki/index.php/Console_Panel), [Web Console](https://developer.mozilla.org/en/Using_the_Web_Console), or [Error Console](https://developer.mozilla.org/en/Error_Console).
 
 ### [[GM_notification]] <small>*(new in Scriptish!)*</small>
 
