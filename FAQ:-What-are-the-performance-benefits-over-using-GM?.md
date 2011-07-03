@@ -12,7 +12,7 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 7. **"Enabled" Checking:**  Greasemonkey checks the value of its "enabled" preference whenever a page loads.  Scriptish, however, caches its "enabled" value, avoiding unnecessary lookups.
 
 ## Script Loading
-1. Reduced, merged & cached `@include`/`@exclude` regular expressions (instead of being simply [memoizing](http://en.wikipedia.org/wiki/Memoization) them).
+1. Reduced, merged & cached `@include`/`@exclude` regular expressions (instead of being simply [memoizing](http://en.wikipedia.org/wiki/Memoization) them, which GM does).
 1. Script contents are cached in memory after first use, greatly reducing the time required to inject user scripts.  This approach increases memory usage, and is therefore optional (see [[Manual: Preferences]]).
 2. `GM_` API resources are not created until they are needed.
 3. User scripts are not wrapped by default.
