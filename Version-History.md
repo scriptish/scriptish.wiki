@@ -59,9 +59,9 @@
 * Supporting Seamonkey ([#52](/erikvold/scriptish/issues/52))
 * Respect private mode ([#57](/erikvold/scriptish/issues/57))
 * Auto generating homepage URLs for scripts downloaded from [[userscripts.org|http://userscripts.org]] or [[github.com|http://github.com]] ([#76](/erikvold/scriptish/issues/76), [#77](/erikvold/scriptish/issues/77), & [#85](/erikvold/scriptish/issues/85)).
-* Implement GM_setClipboard ([#3](/erikvold/scriptish/issues/3))
-* Implement GM_notification ([#37](/erikvold/scriptish/issues/37))
-* Implement GM_worker ([#5](/erikvold/scriptish/issues/5))
+* Implement `GM_setClipboard` ([#3](/erikvold/scriptish/issues/3))
+* Implement `GM_notification` ([#37](/erikvold/scriptish/issues/37))
+* Implement `GM_worker` ([#5](/erikvold/scriptish/issues/5))
 * Use growl style notifications for user script installation notifications ([#36](/erikvold/scriptish/issues/36) & [#51](/erikvold/scriptish/issues/51))
 * Support @icon ([#6](/erikvold/scriptish/issues/6))
 * Support @screenshot ([#33](/erikvold/scriptish/issues/33))
