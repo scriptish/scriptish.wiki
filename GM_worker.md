@@ -1,3 +1,7 @@
+**IMPORTANT: Due to changes in Firefox's Worker functionality ([bug 608142](https://bugzilla.mozilla.org/show_bug.cgi?id=608142)), GM_worker has been removed from Scriptish.**
+
+This page has been retained for archival purposes.
+
 ## Description
 
 `GM_worker` is intended to be an implementation of [Worker](https://developer.mozilla.org/En/DOM/Worker) available for use in a user script.
