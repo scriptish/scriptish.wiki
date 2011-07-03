@@ -8,6 +8,8 @@
 * Scriptish install and update notifications are now shown in a <a href="https://developer.mozilla.org/en/JavaScript_code_modules/PopupNotifications.jsm">pop-up notification</a> ([#253](/erikvold/scriptish/issues/253))
 * Updated the Japanese and Swedish localizations
 
+https://github.com/erikvold/scriptish/compare/v0.1.2...v0.1.3
+
 ## 0.1.2
 * Improvements to config loading and saving ([#331](/erikvold/scriptish/issues/331), [#341](/erikvold/scriptish/issues/341))
 * Improvements to the User Scripts Add-ons Manager tab ([#335](/erikvold/scriptish/issues/335), [#337](/erikvold/scriptish/issues/337), [#372](/erikvold/scriptish/issues/372))
@@ -29,6 +31,8 @@
 * Greatly reduced the number of calls to the hard disk
 * Various improvements to the "New User Script" window
 * Added more tests to <a href="about:scriptish?test">about:scriptish?test</a> and the Mozmill suite
+
+https://github.com/erikvold/scriptish/compare/v0.1.1...v0.1.2
 
 ## 0.1.1
 * Correctly placing the Scriptish toolbar button ([#199](/erikvold/scriptish/issues/199))
@@ -53,6 +57,8 @@
 * Added Mozmill tests ([#300](/erikvold/scriptish/issues/300))
 * Fixed a bug where scripts targeting certain URLs (e.g. `about:blank`) were not running ([#318](/erikvold/scriptish/issues/318))
 * Significant improvements to config file saving... now much more reliable ([#320](/erikvold/scriptish/issues/320))
+
+https://github.com/erikvold/scriptish/compare/v0.1...v0.1.1
 
 ## 0.1
 * Use JavaScript Modules
