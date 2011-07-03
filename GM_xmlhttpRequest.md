@@ -94,7 +94,7 @@ var ret = GM_xmlhttpRequest({
 ```
 
 ```javascript
-// Create a request, asking the server for a JSON response via the Accepts header
+// Create a request, asking the server for a JSON response via the Accept header
 // Also logging whenever the state of the request changes
 var ret = GM_xmlhttpRequest({
   method: "GET",
