@@ -5,6 +5,26 @@
 ## 0.1.3
 
 ## 0.1.2
+* Improvements to config loading and saving ([#331](/erikvold/scriptish/issues/331), [#341](/erikvold/scriptish/issues/341))
+* Improvements to the User Scripts Add-ons Manager tab ([#335](/erikvold/scriptish/issues/335), [#337](/erikvold/scriptish/issues/337), [#372](/erikvold/scriptish/issues/372))
+* Added localizations for German, Brazilian Portuguese, Swedish, and Spanish ([#339](/erikvold/scriptish/issues/339), [#345](/erikvold/scriptish/issues/345))
+* Significant improvements to the Scriptish Options and user script options menus ([#340](/erikvold/scriptish/issues/340), [#351](/erikvold/scriptish/issues/351), [#371](/erikvold/scriptish/issues/371), [#376](/erikvold/scriptish/issues/376))
+* Added support for non-standard URI schemes ([#338](/erikvold/scriptish/issues/338))
+* Added an option to disable all notification popups, using instead a log message ([#332](/erikvold/scriptish/issues/332))
+* Scriptish's "about" option now loads <a href="about:scriptish">about:scriptish</a> ([#346](/erikvold/scriptish/issues/346))
+* Added support for `ignoreRedirect`, `failOnRedirect`, and `redirectionLimit` to `GM_xmlhttpRequest`
+* Added support for loading tabs in the background with `GM_openInTab` ([#347](/erikvold/scriptish/issues/347))
+* Added a "Save As User Script" option to Scratchpad's File menu ([#359](/erikvold/scriptish/issues/359))
+* Showing "Reinstall" in the User Script Installation if the user script is already installed ([#82](/erikvold/scriptish/issues/82))
+* Supporting SeaMonkey up to beta 2.2
+* Now synchronously loading the config to ensure consistent behavior ([#341](/erikvold/scriptish/issues/341))
+* Improved performance when injecting user scripts ([#362](/erikvold/scriptish/issues/362))
+* Improved Scriptish timer reliability ([#252](/erikvold/scriptish/issues/252))
+* Added support for Firefox's Web Console ([#374](/erikvold/scriptish/issues/374), [#375](/erikvold/scriptish/issues/375))
+* **Added caching of script and script dependency contents** ([#289](/erikvold/scriptish/issues/289))
+* Greatly reduced the number of calls to the hard disk
+* Various improvements to the "New User Script" window
+* Added more tests to <a href="about:scriptish?test">about:scriptish?test</a> and the Mozmill suite
 
 ## 0.1.1
 * Correctly placing the Scriptish toolbar button ([#199](/erikvold/scriptish/issues/199))
