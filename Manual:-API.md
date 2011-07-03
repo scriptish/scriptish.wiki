@@ -14,6 +14,10 @@ This function provides access to a user script's metadata block.
 
 ## Constants
 
+### [[console]] <small>*(improved in Scriptish!)*</small>
+
+A smarter `console`, ensuring the availability of the `log`, `debug`, `warn`, `error`, `info`, and `trace` methods regardless of the console implementation ([Firebug Console](http://getfirebug.com/wiki/index.php/Console_Panel), [Web Console](https://developer.mozilla.org/en/Using_the_Web_Console) or [Error Console](https://developer.mozilla.org/en/Error_Console)).
+
 ### GM_updatingEnabled <small>*(new in Scriptish!)*</small>
 
 Always equal to `true`.  Check if this exists to see if your user script engine supports @updateURL.
