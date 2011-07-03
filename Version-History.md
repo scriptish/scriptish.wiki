@@ -2,6 +2,11 @@
 
 ## 0.1.4 (coming soon!)
 * Pattern matching revamped ([#386](/erikvold/scriptish/issues/386))
+* Full support for the Web Console API (`console.log`, etc)
+* `GM_log` is an alias to `console.log` now
+* Improved lazy loading of GM_* API functions
+
+https://github.com/erikvold/scriptish/compare/v0.1.3...master
 
 ## 0.1.3
 * Fixed a bug with localizing certain Scriptish windows ([#387](/erikvold/scriptish/issues/387))
