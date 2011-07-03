@@ -1,10 +1,12 @@
 # Version History
 
 ## 0.1.4 (coming soon!)
-
 * Pattern matching revamped ([#386](/erikvold/scriptish/issues/386))
 
 ## 0.1.3
+* Fixed a bug with localizing certain Scriptish windows ([#387](/erikvold/scriptish/issues/387))
+* Scriptish install and update notifications are now shown in a <a href="https://developer.mozilla.org/en/JavaScript_code_modules/PopupNotifications.jsm">pop-up notification</a> ([#253](/erikvold/scriptish/issues/253))
+* Updated the Japanese and Swedish localizations
 
 ## 0.1.2
 * Improvements to config loading and saving ([#331](/erikvold/scriptish/issues/331), [#341](/erikvold/scriptish/issues/341))
