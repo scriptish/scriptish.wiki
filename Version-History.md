@@ -2,6 +2,8 @@
 
 ## 0.1.4 (coming soon!)
 
+* Pattern matching revamped ([#386](/erikvold/scriptish/issues/386)
+
 ## 0.1.3
 
 ## 0.1.2
