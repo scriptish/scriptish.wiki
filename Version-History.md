@@ -1,5 +1,11 @@
 # Version History
 
+## 0.1.4 (coming soon!)
+
+## 0.1.3
+
+## 0.1.2
+
 ## 0.1.1
 * Correctly placing the Scriptish toolbar button ([#199](/erikvold/scriptish/issues/199))
 * Corrected an issue with running scripts in frames ([#177](/erikvold/scriptish/issues/177))
