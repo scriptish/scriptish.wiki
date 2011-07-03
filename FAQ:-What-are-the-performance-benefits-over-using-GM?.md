@@ -13,6 +13,7 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 
 ## Script Loading
 1. Cached regular expressions (instead of being [memoized](http://en.wikipedia.org/wiki/Memoization)).
+1. Script contents are cached after first use, which uses more memory but allows injects to occur much faster (note: this can be disabled).
 2. `GM_` API resources are not created until they are needed.
 3. User scripts are not wrapped by default.
 4. The code to utilize the Firebug console has been greatly reduced.
