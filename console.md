@@ -24,7 +24,7 @@ Please refer to Mozilla's [Using the Web Console](https://developer.mozilla.org/
 
 ### 3. Error Console
 
-The Error Console, also integrated, has been deprecated in favor of the newer Web Console as of Gecko 2.0 (Firefox 4 / Thunderbird 3.3 / SeaMonkey 2.1).  It is still available, if enabled manually, and provides basic functionality.
+The Error Console, also integrated, has been deprecated in favor of the newer Web Console as of Gecko 2.0 (Firefox 4 / Thunderbird 3.3 / SeaMonkey 2.1).  It is still available, if enabled manually, and provides basic logging functionality.
 
 Please refer to Mozilla's [Error Console](https://developer.mozilla.org/en/error_console) page for details regarding the use of this console.
 
