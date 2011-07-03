@@ -2,6 +2,10 @@ This document describes the JavaScript style for the Scriptish Firefox extension
 
 This guide was forked from the [Greasemonkey's JavaScript Style Guide](http://greasemonkey.github.com/style.html).
 
+## Use .js instead of .jsm
+
+Some software doesn't recognize `.jsm` and the `m` is a useless extra character.
+
 ## Whitespace
 
 * Indent blocks with 2 spaces. No tabs. Thus, blocks should be indented as:
