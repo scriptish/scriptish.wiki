@@ -1,21 +1,27 @@
 # Version History
 
 ## 0.1.4 (coming soon!)
+[Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1.3...v0.1.4)
+
 * Pattern matching revamped ([#386](/erikvold/scriptish/issues/386))
 * Full support for the Web Console API (`console.log`, etc)
 * `GM_log` is an alias to `console.log` now
 * Improved lazy loading of GM_* API functions
 
-https://github.com/erikvold/scriptish/compare/v0.1.3...master
-
 ## 0.1.3
+[Download](https://github.com/downloads/erikvold/scriptish/scriptish-0.1.3.xpi)
+
+[Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1.2...v0.1.3)
+
 * Fixed a bug with localizing certain Scriptish windows ([#387](/erikvold/scriptish/issues/387))
 * Scriptish install and update notifications are now shown in a <a href="https://developer.mozilla.org/en/JavaScript_code_modules/PopupNotifications.jsm">pop-up notification</a> ([#253](/erikvold/scriptish/issues/253))
 * Updated the Japanese and Swedish localizations
 
-https://github.com/erikvold/scriptish/compare/v0.1.2...v0.1.3
-
 ## 0.1.2
+[Download](https://github.com/downloads/erikvold/scriptish/scriptish-0.1.2.xpi)
+
+[Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1.1...v0.1.2)
+
 * Improvements to config loading and saving ([#331](/erikvold/scriptish/issues/331), [#341](/erikvold/scriptish/issues/341))
 * Improvements to the User Scripts Add-ons Manager tab ([#335](/erikvold/scriptish/issues/335), [#337](/erikvold/scriptish/issues/337), [#372](/erikvold/scriptish/issues/372))
 * Added localizations for German, Brazilian Portuguese, Swedish, and Spanish ([#339](/erikvold/scriptish/issues/339), [#345](/erikvold/scriptish/issues/345))
@@ -37,9 +43,11 @@ https://github.com/erikvold/scriptish/compare/v0.1.2...v0.1.3
 * Various improvements to the "New User Script" window
 * Added more tests to <a href="about:scriptish?test">about:scriptish?test</a> and the Mozmill suite
 
-https://github.com/erikvold/scriptish/compare/v0.1.1...v0.1.2
-
 ## 0.1.1
+[Download](https://github.com/downloads/erikvold/scriptish/scriptish-0.1.1.xpi)
+
+[Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1...v0.1.1)
+
 * Correctly placing the Scriptish toolbar button ([#199](/erikvold/scriptish/issues/199))
 * Corrected an issue with running scripts in frames ([#177](/erikvold/scriptish/issues/177))
 * Providing a way to opt-out of HTTPS-only user script updating ([#242](/erikvold/scriptish/issues/242))
@@ -63,9 +71,9 @@ https://github.com/erikvold/scriptish/compare/v0.1.1...v0.1.2
 * Fixed a bug where scripts targeting certain URLs (e.g. `about:blank`) were not running ([#318](/erikvold/scriptish/issues/318))
 * Significant improvements to config file saving... now much more reliable ([#320](/erikvold/scriptish/issues/320))
 
-https://github.com/erikvold/scriptish/compare/v0.1...v0.1.1
-
 ## 0.1
+[Download](https://github.com/downloads/erikvold/scriptish/scriptish-0.1.xpi)
+
 * Use JavaScript Modules
 * Supporting Seamonkey ([#52](/erikvold/scriptish/issues/52))
 * Respect private mode ([#57](/erikvold/scriptish/issues/57))
