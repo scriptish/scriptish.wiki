@@ -1,4 +1,4 @@
-A smarter `console`, ensuring the availability of the `log`, `debug`, `warn`, `error`, `info`, and `trace` methods regardless of the console implementation ([Firebug](http://getfirebug.com/wiki/index.php/Console_Panel) or the [Web Console](https://developer.mozilla.org/en/Using_the_Web_Console)).
+A smarter `console`, ensuring the availability of the `log`, `debug`, `warn`, `error`, `info`, and `trace` methods regardless of the console implementation (typically [Firebug](http://getfirebug.com/wiki/index.php/Console_Panel) or the [Web Console](https://developer.mozilla.org/en/Using_the_Web_Console)).
 
 While the aforementioned methods are available using any console, some present the information in a better fashion than others.  For that reason, Scriptish will attempt to pick a console in the following order:
 
