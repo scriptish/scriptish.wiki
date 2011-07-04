@@ -38,6 +38,10 @@ Please refer to Mozilla's [Error Console](https://developer.mozilla.org/en/error
 // Log a simple string
 console.log("Hello World!");
 
+// Log a simple string again
+// `GM_log` simply calls `console.log`
+GM_log("Hello World!");
+
 // Log an array
 console.log(["Hello", "World!"]);
 ```
@@ -45,7 +49,7 @@ console.log(["Hello", "World!"]);
 ```javascript
 // Log an error
 // Firebug and the Web Console will present this in a special style
-console.error("An error occurred!");
+console.error("Something bad happened!");
 ```
 
 ```javascript
