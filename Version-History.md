@@ -1,7 +1,7 @@
 # Version History
 
 ## 0.1.4 (coming soon!)
-[Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1.3...v0.1.4)
+[Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1.3...master)
 
 * Pattern matching revamped ([#386](/erikvold/scriptish/issues/386))
 * Full support for the Web Console API (`console.log`, etc)
