@@ -3,6 +3,7 @@
 ## 0.1.4 (coming soon!)
 [Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1.3...master)
 
+* Improved no scripts menuitem label in toolbar button menu ([#349](/erikvold/scriptish/issues/349))
 * Pattern matching revamped ([#386](/erikvold/scriptish/issues/386))
 * Full support for the Web Console API (`console.log`, etc)
 * `GM_log` is an alias to `console.log` now
