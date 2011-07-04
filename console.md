@@ -18,7 +18,7 @@ While not as full-featured as Firebug, the Web Console has the advantage of bein
 
 Please refer to Mozilla's [Using the Web Console](https://developer.mozilla.org/en/Using_the_Web_Console) page for details regarding the use of this console.
 
-<small>**Note:** As of Gecko 6.0 (Firefox 6 / Thunderbird 6 / SeaMonkey 2.2?) the Web Console implements its own `trace` method.  Older versions will use Scriptish's implemention.</small>
+<small>**Note:** As of Gecko 6.0 (Firefox 6 / Thunderbird 6 / SeaMonkey 2.3) the Web Console implements its own `trace` method.  Older versions will use Scriptish's implemention.</small>
 
 <br/>
 
