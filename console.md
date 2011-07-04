@@ -29,3 +29,34 @@ The Error Console, also integrated, has been deprecated in favor of the newer We
 Please refer to Mozilla's [Error Console](https://developer.mozilla.org/en/error_console) page for details regarding the use of this console.
 
 <small>**Note:** The Error Console's `trace` method is implemented by Scriptish.</small>
+
+<hr/>
+
+### Examples
+
+```javascript
+// Log a simple string
+console.log("Hello World!");
+
+// Log an array
+console.log(["Hello", "World!"]);
+```
+
+```javascript
+// Log an error
+// Firebug and the Web Console will present this in a special style
+console.error("An error occurred!");
+```
+
+```javascript
+// Log a stack trace (http://en.wikipedia.org/wiki/Stack_trace)
+function myFunc() {
+  console.trace();
+}
+
+function myOtherFunc() {
+  myFunc();
+}
+
+myOtherFunc();
+```
