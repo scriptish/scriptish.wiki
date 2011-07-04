@@ -16,7 +16,7 @@ Please refer to Firebug's [logging](http://getfirebug.com/logging) page for deta
 
 While not as full-featured as Firebug, the Web Console has the advantage of being integrated with the product as of Gecko 2.0 (Firefox 4 / Thunderbird 3.3 / SeaMonkey 2.1).
 
-Please refer to Mozilla's [Using the Web Console](https://developer.mozilla.org/en/error_console) page for details regarding the use of this console.
+Please refer to Mozilla's [Using the Web Console](https://developer.mozilla.org/en/Using_the_Web_Console) page for details regarding the use of this console.
 
 <small>**Note:** As of Gecko 6.0 (Firefox 6 / Thunderbird 6 / SeaMonkey 2.2?) the Web Console implements its own `trace` method.  Older versions will use Scriptish's implemention.</small>
 
