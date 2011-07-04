@@ -3,11 +3,11 @@
 ## 0.1.4 (coming soon!)
 [Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1.3...master)
 
-* Improved no scripts menuitem label in toolbar button menu ([#349](/erikvold/scriptish/issues/349))
-* Pattern matching revamped ([#386](/erikvold/scriptish/issues/386))
-* Full support for the Web Console API (`console.log`, etc)
-* `GM_log` is an alias to `console.log` now
-* Improved lazy loading of GM_* API functions
+* Made the "no scripts" text in toolbar button menu more descriptive ([#349](/erikvold/scriptish/issues/349))
+* Improved performance by revamping Scriptish's internal RegExp functionality ([#386](/erikvold/scriptish/issues/386))
+* Full support for the Web Console API (`console.log`, etc.)
+* `GM_log` will now log to both the Web and Error consoles
+* Improved efficiency through [lazy loading](http://en.wikipedia.org/wiki/Lazy_loading) of Scriptish internals and `GM_*` API functions
 
 ## 0.1.3
 [Download](https://github.com/downloads/erikvold/scriptish/scriptish-0.1.3.xpi)
