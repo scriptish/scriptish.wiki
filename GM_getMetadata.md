@@ -1,6 +1,6 @@
 ## Description
 
-`GM_getMetadata` retrieves the value(s) of a user script's metadata block `@key`s.
+`GM_getMetadata` retrieves the value(s) of a user script's metadata block @keys.
 
 ## Arguments
 
@@ -12,7 +12,7 @@ The name of the metadata block @key.
 
 ### `Boolean` local
 
-Optional.  If `true` then the value that Scriptish is using (instead of the value actually in the script) will be returned. For example if you don't include a `@homepage` then you can discover what Scriptish recorded as your `@homepage` with `GM_getMetadata("homepage", true)`
+Optional.  If `true` then the value that Scriptish is using (instead of the value actually in the script) will be returned. For example, if you don't include a `@homepage` then you can discover what Scriptish recorded as your `@homepage` with `GM_getMetadata("homepage", true)`.
 
 ## Returns
 
