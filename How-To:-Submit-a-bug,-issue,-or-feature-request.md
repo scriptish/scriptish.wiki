@@ -6,8 +6,9 @@ If you wish to submit a bug, issue, or feature request, [create an issue here](h
 
 1. Your operating system (and version)
 2. Your browser (and version)
-3. The version of Scriptish you are using
-4. Clear steps to reproduce the bug (including a reduced-case user script, if applicable)
-5. Any error messages seen in the Error Console
-6. A description of **what you expected to happen**
-7. A description of **what actually happened**
+3. Your locale (e.g. "en-US")
+4. The version of Scriptish you are using
+5. Clear steps to reproduce the bug (including a reduced-case user script, if applicable)
+6. Any error messages seen in the Error Console
+7. A description of **what you expected to happen**
+8. A description of **what actually happened**
