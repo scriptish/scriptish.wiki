@@ -8,6 +8,8 @@
 
 The name of the metadata block @key.
 
+**Note:** all @keys are lowercased, so if you used  `@Version` (which you shouldn't do) then a `version` key will be defined in the object that is returned by `GM_getMetadata`.
+
 ### `Boolean` local
 
 Optional.  If `true` then the value that Scriptish is using (instead of the value actually in the script) will be returned. For example if you don't include a `@homepage` then you can discover what Scriptish recorded as your `@homepage` with `GM_getMetadata("homepage", true)`
