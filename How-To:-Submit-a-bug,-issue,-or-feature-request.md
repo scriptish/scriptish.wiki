@@ -6,11 +6,11 @@ If you wish to submit a bug, issue, or feature request, [create an issue here](h
 
 1. Your operating system (and version)
 2. Your browser (and version)
-3. Your language and/or locale (e.g. "en-US")
-4. The version of Scriptish you are using
+3. The version of Scriptish you are using
+4. Your language and/or locale (e.g. "en-US")
 5. Clear steps to reproduce the bug (including a reduced-case user script, if applicable)
 6. Any error messages seen in the Error Console
 7. A description of **what you expected to happen**
 8. A description of **what actually happened**
 
-You can obtain the information requested under 1., 2. and 4. from _about:support_ (open that URL in a new tab). Copy "User-Agent" from the Application Basics section and the "Scriptish" version from the Extensions section.
+**Note:** You can obtain the information requested under steps 1-3 from [about:support](about:support) (open that URL in a new tab).  Copy "User-Agent" from the Application Basics section and the "Scriptish" version from the Extensions section.
