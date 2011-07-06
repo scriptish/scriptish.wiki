@@ -12,3 +12,5 @@ If you wish to submit a bug, issue, or feature request, [create an issue here](h
 6. Any error messages seen in the Error Console
 7. A description of **what you expected to happen**
 8. A description of **what actually happened**
+
+You can obtain the information requested under 1.-4. from _about:support_ (open that URL in a new tab).
