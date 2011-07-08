@@ -177,11 +177,11 @@ A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  T
 
 A url of a page to direct a user that wishes to make a contribution to your user script.
 
-<br/>
-
 ```javascript
 // @contributionAmount http://m.e/donations
 ```
+
+<br/>
 
 ### @contributionAmount <small>*(new in Scriptish!)*</small>
 
