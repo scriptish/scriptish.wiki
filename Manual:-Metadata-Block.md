@@ -175,17 +175,19 @@ A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  T
 
 ### @contributionURL <small>*(new in Scriptish!)*</small>
 
-A url of a page to direct a user that wishes to make a contribution to your user script.
+URL of a page to load if a user wishes to make a monetary contribution.  This will be displayed in the user script's "More" page, accessible from the User Scripts list in the Add-ons Manager.
 
 ```javascript
-// @contributionAmount http://m.e/donations
+// @contributionAmount https://m.e/donations
 ```
 
 <br/>
 
 ### @contributionAmount <small>*(new in Scriptish!)*</small>
 
-The amount that you want to suggest to users to contribute.
+A suggested contribution amount.  If `@contributionURL` is set, this will be displayed in the user script's "More" page, accessible from the User Scripts list in the Add-ons Manager.
+
+**Note:** `@contributionAmount` is optional; only the `@contributionURL` is required for the contribution message to appear.
 
 ```javascript
 // @contributionAmount $1.00
