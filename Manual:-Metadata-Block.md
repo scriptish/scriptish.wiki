@@ -173,6 +173,23 @@ A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  T
 
 <br />
 
+### @contributionURL <small>*(new in Scriptish!)*</small>
+
+A url of a page to direct a user that wishes to make a contribution to your user script.
+
+
+```javascript
+// @contributionAmount http://m.e/donations
+```
+
+## @contributionAmount <small>*(new in Scriptish!)*</small>
+
+The amount that you want to suggest to users to contribute.
+
+```javascript
+// @contributionAmount $1.00
+```
+
 ### @domain <small>*(new in Scriptish!)*</small>
 
 Describes the domain name(s) a user script is allowed to run on and access through [GM_xmlhttpRequest](http://wiki.greasespot.net/GM_xmlhttpRequest). If @domain is not defined, it is assumed the user script needs access to all domains.  Multiple @domain keys are allowed.
