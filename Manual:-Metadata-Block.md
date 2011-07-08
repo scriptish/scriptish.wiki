@@ -115,15 +115,15 @@ A support URL, currently not used.
 
 <br />
 
-### @updateURL <small style="color:green;">*(new in Scriptish!)*</small>
+### @updateURL <small>*(new in Scriptish!)*</small>
 
 An update URL for the user script.
 
-The updateURL must be secure (i.e. a `https://` URL).
+The `@updateURL` must be secure (i.e. a `https://` URL) unless the "Require user scripts to update using HTTPS" option (Scriptish Options -> Advanced -> Update Security) is set.
 
 **Note:** `@version` is required when using `@updateURL`.
 
-**Note:**  If the updateURL is for a `.meta.js` file Scriptish will check the `.meta.js` file for updates.  If it is determined a new script version is available, Scriptish will look for a `.user.js` file with the same file name, domain, and path.  A `.meta.js` is typically used instead of the `.user.js` file to save bandwidth and improve response time.
+**Note:**  If the `@updateURL` points to a `.meta.js` file, Scriptish will check that for updates.  If it is determined a new script version is available, Scriptish will look for a `.user.js` file with the same file name, domain, and path.  A `.meta.js` is typically used instead of the `.user.js` file to save bandwidth and improve response time.
 
 ```javascript
 // @updateURL https://somedomain.com/downloads/cool-script.meta.js
