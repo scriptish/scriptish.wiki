@@ -3,6 +3,7 @@
 ## 0.1.4 (coming soon!)
 [Compare to previous version](https://github.com/erikvold/scriptish/compare/v0.1.3...master)
 
+* Showing user scripts with updates in "Available Updates" ([#317](/erikvold/scriptish/issues/317))
 * Made the "no scripts" text in toolbar button menu more descriptive ([#349](/erikvold/scriptish/issues/349))
 * Improved performance by revamping Scriptish's internal RegExp functionality ([#386](/erikvold/scriptish/issues/386))
 * Full support for the Web Console API (`console.log`, etc.)
