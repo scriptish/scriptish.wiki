@@ -182,7 +182,7 @@ A url of a page to direct a user that wishes to make a contribution to your user
 // @contributionAmount http://m.e/donations
 ```
 
-## @contributionAmount <small>*(new in Scriptish!)*</small>
+### @contributionAmount <small>*(new in Scriptish!)*</small>
 
 The amount that you want to suggest to users to contribute.
 
