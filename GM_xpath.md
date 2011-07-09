@@ -15,6 +15,8 @@ A single object with properties defining the behavior of `GM_xpath`.
 
 **Note:** If both `path` and `paths` are set (which they should not be), Scriptish will use `paths`.
 
+**Note:** If `node` is "falsy" (`null`, `undefined`, etc.), Scriptish will use `document` as the context node.
+
 ## Returns
 
 ### `DOMNode` node
