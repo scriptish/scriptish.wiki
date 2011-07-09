@@ -55,7 +55,7 @@ for (var i = 0, e = reqTextInputs.length; i < e; ++i) {
 ```
 
 ```javascript
-// Gets all list item <li> elements under any "active" list and gives them a nice color.
+// Gets all list item <li> elements in any "active" list (under "#foo") and gives them a nice color.
 // Assumes there is some element with an ID of "foo".  If there is not, document will be used.
 // Note: this could be accomplished with a single, better XPath expression... this is just an example!
 var activeListItems = GM_xpath({
