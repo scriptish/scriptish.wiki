@@ -13,3 +13,11 @@ A string of CSS.
 ```javascript
 GM_addStyle("body { color: white; background-color: black; } img { border: 0; }");
 ```
+
+```javascript
+GM_addStyle((<><![CDATA[
+  body { color: white; background-color: black }
+  img { border: 0 }
+  .footer {width:875px;}
+]]></>).toString());
+```
