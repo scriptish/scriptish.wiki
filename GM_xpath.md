@@ -59,7 +59,7 @@ for (var i = 0, e = reqTextInputs.length; i < e; ++i) {
 // Assumes there is some element with an ID of "foo".  If there is not, document will be used.
 // Note: this could be accomplished with a single, better XPath expression... this is just an example!
 var activeListItems = GM_xpath({
-  paths: ["//ul[contains(@class, 'active')]/li", "//ol[contains(@class, 'active')]/li"],
+  paths: ["ul[contains(@class, 'active')]/li", "ol[contains(@class, 'active')]/li"],
   node: document.getElementById("foo"),
   all: true
 });
