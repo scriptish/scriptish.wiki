@@ -13,9 +13,9 @@ A single object with properties defining the behavior of `GM_xpath`.
 * `DOMNode` **node:** _Optional._  A DOM node against which the XPath expression(s) will run.  Defaults to the commonly used `document` element.
 * `Boolean` **all:** _Optional._  If `true`, all nodes matching the XPath expression(s) will be returned.  If `false`, only the first matched node will be returned.  Defaults to `false`.
 
-**Note:** If both `path` and `paths` are set (which they should not be), Scriptish will use `paths`.
+**Note:** If both `obj.path` and `obj.paths` are set (which they should not be), Scriptish will use `obj.paths`.
 
-**Note:** If `node` is "falsy" (`null`, `undefined`, etc.), Scriptish will use `document` as the context node.
+**Note:** If `obj.node` is "falsy" (`null`, `undefined`, etc.), Scriptish will use `document` as the context node.
 
 ## Returns
 
