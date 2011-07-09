@@ -1,26 +1,70 @@
 ## Description
 
-`GM_xpath` is a simple api for selecting DOM nodes with [XPath](https://developer.mozilla.org/en/xpath), which is much easier to use than [regular XPath in JavaScript](https://developer.mozilla.org/en/Introduction_to_using_XPath_in_JavaScript).
+`GM_xpath` is a simple API for selecting DOM nodes with [XPath](https://developer.mozilla.org/en/xpath), eliminating much of the work typically required when using [XPath in JavaScript](https://developer.mozilla.org/en/Introduction_to_using_XPath_in_JavaScript).
 
 ## Arguments
 
-### `Object` options
+### `Object` obj
 
-A options object.
+A single object with properties defining the behavior of `GM_xpath`.
 
-#### `Array` patterns
+* `String` **path:** A single XPath expression.
+* `[String]` **paths:** _Optional._  An array of XPath expressions to be evaluated sequentially.
+* `DOMNode` **node:** _Optional._  A DOM node against which the XPath expression(s) will run.  Defaults to the commonly used `document` element.
+* `Boolean` **all:** _Optional._  If `true`, all nodes matching the XPath expression(s) will be returned.  If `false`, only the first matched node will be returned.  Defaults to `false`.
 
-An array of xpath patterns.
+**Note:** If both `path` and `paths` are set (which they should not be), Scriptish will use `paths`.
 
-#### `String` pattern
+## Returns
 
-A single xpath pattern string.
+### `DOMNode` node
 
-## Example
+A single DOM node matching the XPath expression(s), or `null` if no match was found.
+
+**_or (if `all` is `true`):_**
+
+### `[DOMNode]` nodes
+
+An array of DOM nodes matching the XPath expression(s), or an empty array `[]` if no match was found.
+
+## Examples
 
 ```javascript
-GM_xpath({
-  
+// Gets the first anchor found in the page, and logs its `href` attribute.
+var anchor = GM_xpath({
+  path: "//a"
 });
+
+if (anchor) {
+  GM_log("The first anchor's `href` attribute is: " + anchor.getAttribute("href"));
+} else {
+  GM_log("No anchors were found!");
+}
 ```
 
+```javascript
+// Gets all "required" text input fields and gives them a red border.
+var reqTextInputs = GM_xpath({
+  path: "//input[@type='text' and contains(@class, 'required')]",
+  all: true
+});
+
+for (var i = 0, e = reqTextInputs.length; i < e; ++i) {
+  reqTextInputs[i].style.border = "1px solid red";
+}
+```
+
+```javascript
+// Gets all list item <li> elements under any "active" list and gives them a nice color.
+// Assumes there is some element with an ID of "foo".  If there is not, document will be used.
+// Note: this could be accomplished with a single, better XPath expression... this is just an example!
+var activeListItems = GM_xpath({
+  paths: ["//ul[contains(@class, 'active')]/li", "//ol[contains(@class, 'active')]/li"],
+  node: document.getElementById("foo"),
+  all: true
+});
+
+for (var i = 0, e = activeListItems.length; i < e; ++i) {
+  activeListItems[i].style.color = "#bada55";
+}
+```
