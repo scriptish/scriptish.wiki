@@ -221,6 +221,6 @@ The default value for `extensions.scriptish.blocklist.enabled` is `https://githu
 
 ### `Integer` extensions.scriptish.update.uso.interval  <small>*(new in Scriptish!)*</small>
 
-This preference determines how often, in seconds, Scriptish will attempt to retrieve new user script metadata [userscripts.org](http://userscripts.org), which gets parsed to show a script's current rating, reviews, etc.
+This preference determines how often, in seconds, Scriptish will attempt to retrieve new user script metadata from [userscripts.org](http://userscripts.org), which is parsed to show a script's current rating, reviews, etc.
 
 The default value for `extensions.scriptish.blocklist.interval` is `86400` seconds, which is 24 hours.
