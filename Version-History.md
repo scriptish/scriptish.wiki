@@ -10,6 +10,7 @@
 * Full support for the Web Console API (`console.log`, etc.)
 * `GM_log` will now log to both the Web and Error consoles
 * Improved efficiency through [lazy loading](http://en.wikipedia.org/wiki/Lazy_loading) of Scriptish internals and `GM_*` API functions
+* Added `GM_xpath` ([#416](/erikvold/scriptish/issues/416))
 
 ## 0.1.3
 [Download](https://github.com/downloads/erikvold/scriptish/scriptish-0.1.3.xpi)
