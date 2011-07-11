@@ -29,7 +29,6 @@ Please refer to Mozilla's [Using the Web Console](https://developer.mozilla.org/
 console.log("Hello World!");
 
 // Log a simple string again
-// `GM_log` simply calls `console.log`
 GM_log("Hello World!");
 
 // Log an array
