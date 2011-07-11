@@ -31,8 +31,10 @@ console.log("Hello World!");
 // Log a simple string again
 GM_log("Hello World!");
 
-// Log an array
-console.log(["Hello", "World!"]);
+// Log multiple items at once
+var a = [1,2,3];
+console.log("Hello", "World!", "var a is", a, "and 1 + 1 =", 1 + 1);
+// Hello World! var a is [1, 2, 3] and 1 + 1 = 2
 ```
 
 ```javascript
