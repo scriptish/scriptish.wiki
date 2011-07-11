@@ -1,6 +1,6 @@
 ## Description
 
-This function sends messages to either the [Firebug Console](http://getfirebug.com/wiki/index.php/Console_Panel), [Web Console](https://developer.mozilla.org/en/Using_the_Web_Console), or [Error Console](https://developer.mozilla.org/en/Error_Console).
+This function sends messages to the [Error Console](https://developer.mozilla.org/en/Error_Console), as well as either the [Firebug Console](http://getfirebug.com/wiki/index.php/Console_Panel) or [Web Console](https://developer.mozilla.org/en/Using_the_Web_Console).
 
 `GM_log` is an alias for `console.log(...)` and only exists for backwards and Greasemonkey compatibility.
 
