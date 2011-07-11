@@ -28,6 +28,22 @@ Provides access to the raw `window`, which is usually used to access functions d
 
 <br />
 
+## Data access and processing
+
+### [[GM_safeHTMLParser]] <small>*(new in Scriptish!)*</small>
+
+This function will safely parse a string of HTML and return a document object. It cleans the provided HTML by removing tags like `<script>`, `<style>`, `<head>`, `<body>`, `<title>`, and `<iframe>`, and it will also remove all JavaScript, including element attributes that contain JavaScript.
+
+### [[GM_xmlhttpRequest]] <small>*(improved in Scriptish!)*</small>
+
+This function is a cross-origin version of XMLHttpRequest.  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
+
+### [[GM_xpath]] <small>*(new in Scriptish!)*</small>
+
+A simple API for selecting DOM nodes with XPath, eliminating much of the work typically required when using XPath in JavaScript.
+
+<br />
+
 ## Values
 
 ### [[GM_deleteValue]]
@@ -111,11 +127,3 @@ This function will allow you to easily hash a string.
 ### [[GM_generateUUID]] <small>*(new in Scriptish!)*</small>
 
 This function will return a [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) using [nsIUUIDGenerator](https://developer.mozilla.org/en/NsIUUIDGenerator).
-
-### [[GM_safeHTMLParser]] <small>*(new in Scriptish!)*</small>
-
-This function will safely parse a string of HTML and return a document object. It cleans the provided HTML by removing tags like `<script>`, `<style>`, `<head>`, `<body>`, `<title>`, and `<iframe>`, and it will also remove all JavaScript, including element attributes that contain JavaScript.
-
-### [[GM_xmlhttpRequest]] <small>*(improved in Scriptish!)*</small>
-
-This function is a cross-origin version of XMLHttpRequest.  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
