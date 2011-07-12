@@ -11,8 +11,8 @@ Scriptish is a fork of Greasemonkey, the popular Firefox extension for running u
 * **New [[APIs|Manual:-API]]**, such as: [[GM_xpath]], [[GM_notification]], [[GM_unregisterMenuCommand]], [[GM_enableMenuCommand]], [[GM_disableMenuCommand]], [[GM_cryptoHash]], [[GM_generateUUID]], [[GM_safeHTMLParser]], and [[GM_setClipboard]]
 * [**Performance**](/erikvold/scriptish/wiki/FAQ%3A-What-are-the-performance-benefits-over-using-GM%3F): A faster, cleaner code base which takes advantage of all that Firefox 4 has to offer
 * [**Security**](/erikvold/scriptish/wiki/FAQ%3A-What-are-the-security-benefits-over-Greasemonkey%3F): Scriptish provides security features you won't find elsewhere
-* **Tests**: Code is written to test Scriptish.
-* **USO Integration**: Scriptish is taking advantage of the [userscripts.org (USO)](http://userscripts.org/) API to leverage what it can, like displaying review info in the Add-ons Manager.
+* **Tests**: Code is written to test Scriptish
+* **USO Integration**: Scriptish takes advantage of the [userscripts.org (USO)](http://userscripts.org/) API, integrating its metadata into the Add-ons Manager
 
 ## Manual
 * [[API|Manual:-API]]
