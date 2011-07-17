@@ -35,6 +35,7 @@ GM_xmlhttpRequest({
 ```javascript
 // GET google.com
 GM_xmlhttpRequest({
+  method: "GET",
   url: "http://google.com/",
   onload: function(response) {
     // Parse the response to an XML document
