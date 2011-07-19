@@ -13,7 +13,7 @@ It must use line comments `//` and not block comments `/* */`.  If a key has mul
 
 ## Keys
 
-Scriptish strives to support all @keys provided by other user script engines.  If there are any @keys you would like to see supported in Scriptish please [create an issue](http://github.com/erikvold/scriptish/issues) (if one doesn't already exist).
+Scriptish strives to support all @keys provided by other user script engines.  If there are any @keys you would like to see supported in Scriptish please [create an issue](http://github.com/scriptish/scriptish/issues) (if one doesn't already exist).
 
 **Note:** Unlike other user script engines, Scriptish @keys are not case sensitive.
 
@@ -120,7 +120,7 @@ A homepage URL for the user script.  This is displayed to the user in [about:add
 A support URL, currently not used.
 
 ```javascript
-// @supportURL http://github.com/erikvold/scriptish/issues
+// @supportURL http://github.com/scriptish/scriptish/issues
 ```
 
 <br />
