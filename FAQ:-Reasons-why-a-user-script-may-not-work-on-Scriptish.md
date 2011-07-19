@@ -34,4 +34,4 @@ Scriptish will have the same problem seen with return statements outside of a fu
 
 # What to do if the reason is not listed above?
 
-If the reasons above do not appear to explain why a user script you've found or written does not work on Scriptish, then please [open a issue in the issue tracker](http://github.com/erikvold/scriptish/issues).
+If the reasons above do not appear to explain why a user script you've found or written does not work on Scriptish, then please [open a issue in the issue tracker](http://github.com/scriptish/scriptish/issues).
