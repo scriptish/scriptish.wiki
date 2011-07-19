@@ -24,7 +24,7 @@ A feature comparison table for different user script engines.
 <td><a href="http://code.google.com/p/tampermonkey/">Tampermonkey</a></td>
 <td><a href="http://github.com/BlankCanvas/Script-Handler">Black Canvas</a></td>
 <td><a href="http://github.com/greasemonkey/greasemonkey">Greasemonkey</a></td>
-<td><a href="http://github.com/erikvold/scriptish">Scriptish</a></td>
+<td><a href="http://github.com/scriptish/scriptish">Scriptish</a></td>
 </tr>
 <tr><td colspan="7">Metadata</td></tr>
 <tr>
