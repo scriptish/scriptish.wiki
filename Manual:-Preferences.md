@@ -54,7 +54,7 @@ The default value for `extensions.scriptish.useDownloadURLForUpdateURL` is `fals
 
 ### `Boolean` extensions.scriptish.enableNotifications  <small>*(new in Scriptish!)*</small>
 
-If this preference is set to `true` Scriptish will redirect all Scriptish and user script popup and [sliding](/erikvold/scriptish/wiki/GM_notification) notifications to the Error Console.
+If this preference is set to `true` Scriptish will redirect all Scriptish and user script popup and [sliding](/scriptish/scriptish/wiki/GM_notification) notifications to the Error Console.
 
 The default value for `extensions.scriptish.enableNotifications` is `false`.
 
@@ -215,7 +215,7 @@ The default value for `extensions.scriptish.blocklist.interval` is `86400` secon
 
 This preference specifies the URL from which the blocklist is retrieved.
 
-The default value for `extensions.scriptish.blocklist.enabled` is `https://github.com/erikvold/scriptish/raw/master/blocklist.json`.
+The default value for `extensions.scriptish.blocklist.enabled` is `https://github.com/scriptish/scriptish/raw/master/blocklist.json`.
 
 <br/>
 
