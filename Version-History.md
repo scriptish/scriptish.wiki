@@ -12,6 +12,7 @@
 * Improved efficiency through [lazy loading](http://en.wikipedia.org/wiki/Lazy_loading) of Scriptish internals and `GM_*` API functions
 * Added `GM_xpath` ([#416](/scriptish/scriptish/issues/416))
 * Temp fix for cases where `alert()` DNW see [bug 647727](https://bugzilla.mozilla.org/show_bug.cgi?id=647727) ([#422](/scriptish/scriptish/issues/422))
+* GM_setClipboard supports type `html` ([#462](/scriptish/scriptish/issues/462))
 
 ## 0.1.3
 [Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.3.xpi)
