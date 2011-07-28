@@ -12,6 +12,8 @@ Some data to put in to the clipboard.
 
 Optional.  The type of data to add to the clipboard.  Scriptish 0.1 only supports `type = 'text'`, but will support other types in the future.  Defaults to `text`.
 
+**Update**: Scriptish 0.1.4 supports type "html".
+
 ## Returns
 
 `undefined`
