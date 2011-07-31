@@ -4,6 +4,7 @@
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.3...master)
 
 * Implement @contributionURL and @contributionAmount ([#221](/scriptish/scriptish/issues/221))
+* Works with AutoPager ([#281](/scriptish/scriptish/issues/281))
 * Showing user scripts with updates in "Available Updates" ([#317](/scriptish/scriptish/issues/317))
 * Made the "no scripts" text in toolbar button menu more descriptive ([#349](/scriptish/scriptish/issues/349))
 * Improved performance by revamping Scriptish's internal RegExp functionality ([#386](/scriptish/scriptish/issues/386))
