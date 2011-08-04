@@ -10,7 +10,7 @@ if (Components.interfaces.gmIGreasemonkeyService) {
 
 then they would be able to detect that their user is using Greasemonkey.  Since Greasemonkey can be detected, it is potentially easier for Web admins to identify you and take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
 
-## Global Excludes and user defined @incldues/@excludes for User Scripts
+## Global Excludes and user defined @includes/@excludes for User Scripts
 
 Scriptish introduced a global excludes list which allows users to exclude url patterns for all user scripts.
 
