@@ -18,7 +18,7 @@ Scriptish supports a global excludes list (see Scriptish's Options), which allow
 
 Scriptish also allows users to easily define their own `@include`/`@exclude` rules for user scripts, which allows one to easily exclude a specific script from certain URL patterns.
 
-Per-script rules may be specified in the user script's Options menu, which is accessible through the Add-ons Manager.
+Custom rules may be specified in a user script's Options menu, which is accessible through the Add-ons Manager.
 
 <br/>
 
