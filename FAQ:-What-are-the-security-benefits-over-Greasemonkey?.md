@@ -27,3 +27,7 @@ If necessary, users can edit the user script to either add or remove `@domain` e
 Scriptish provides users with a default blocklist, and the ability to create their own blocklists.
 
 This blocklist is meant to be used to help protect users against known threats to their security.
+
+## GM_safeHTMLParser
+
+Allows one to create a DOM tree from a html string safely.
