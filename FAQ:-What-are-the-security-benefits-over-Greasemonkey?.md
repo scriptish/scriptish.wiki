@@ -12,6 +12,12 @@ it would be possible to detect Greasemonkey and use this information to help ide
 
 <br/>
 
+## Secure Updates
+
+Scriptish provides a secure method of updating UserScripts which relies on `https`.
+
+<br/>
+
 ## Global Excludes and User-defined @include/@exclude Rules for User Scripts
 
 Scriptish supports a global excludes list (see Scriptish's Options), which allows users to exclude URL patterns for all user scripts.
