@@ -8,7 +8,7 @@ if (Components.interfaces.gmIGreasemonkeyService) {
 }
 ```
 
-it would be possible to detect Greasemonkey and take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
+it would be possible to detect Greasemonkey and use this information to help identify you, or take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
 
 <br/>
 
