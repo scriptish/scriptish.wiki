@@ -1,33 +1,43 @@
 ## Stealth
 
-Scriptish cannot be detected by website administrators.  Greasemonkey can, for example if one was to use the following: 
+Unlike Greasemonkey, Scriptish cannot be detected by website administrators.  If one were to use the following: 
 
 ```javascript
 if (Components.interfaces.gmIGreasemonkeyService) {
-  alert("I smell a monkey!")
+  alert("I smell a monkey!");
 }
 ```
 
-then they would be able to detect that their user is using Greasemonkey.  Since Greasemonkey can be detected, it is potentially easier for Web admins to identify you and take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
+it would be possible to detect Greasemonkey and take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
 
-## Global Excludes and user defined @includes/@excludes for User Scripts
+<br/>
 
-Scriptish introduced a global excludes list which allows users to exclude url patterns for all user scripts.
+## Global Excludes and User-defined @include/@exclude Rules for User Scripts
 
-Scriptish also allows users to define their own @includes/@excludes for user scripts, which allows one to easily exclude a specific script from certain url patterns.
+Scriptish supports a global excludes list (see Scriptish's Options), which allows users to exclude URL patterns for all user scripts.
+
+Scriptish also allows users to easily define their own `@include`/`@exclude` rules for user scripts, which allows one to easily exclude a specific script from certain URL patterns.
+
+Per-script rules may be specified in the user script's Options menu, which is accessible through the Add-ons Manager.
+
+<br/>
 
 ## @domain
 
-Scriptish introduced the new `@domain` metadata header, which not only restricts the pages the user script itself can run on, but also the domains accessible from `GM_xmlhttpRequest`.  This provides users with a better understanding of which domains are actually used by a user script.
+Scriptish introduced the new `@domain` metadata header, which not only restricts the pages the user script can run on, but also the domains accessible from `GM_xmlhttpRequest`.  This provides users with a better understanding of which domains are actually used by a user script.
 
 If necessary, users can edit the user script to either add or remove `@domain` entries.
 
-## Blocklist
-
-Scriptish provides users with a default blocklist, and the ability to create their own blocklists.
-
-This blocklist is meant to be used to help protect users against known threats to their security.
+<br/>
 
 ## GM_safeHTMLParser
 
-Allows one to create a DOM tree from a html string safely.
+Allows one to safely create a DOM tree from a HTML string.  Refer to [this wiki page](https://github.com/scriptish/scriptish/wiki/GM_safeHTMLParser) for more information.
+
+<br/>
+
+## Blocklist
+
+Scriptish provides users with a default [[blocklist]], as well as the ability to specify their own blocklists.
+
+The Scriptish blocklist is meant to help protect users against known threats to their security.
