@@ -14,7 +14,7 @@ it would be possible to detect Greasemonkey and use this information to help ide
 
 ## Secure Updates
 
-Scriptish provides a secure method of updating UserScripts which relies on `https`.
+Scriptish provides a secure method of updating user scripts which relies on `https`.
 
 <br/>
 
