@@ -1,6 +1,6 @@
 ## Stealth
 
-Scriptish cannot be detected by website administrators.  Greasemonkey can.  Since Greasemonkey can be detected, it is potentially easier for Web admins to identify you and take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
+Scriptish cannot be detected by website administrators.  Greasemonkey can, for example if you use the following `if (Components.interfaces.gmIGreasemonkeyService) alert("I smell a monkey!")` they you will be able to detect that your user is using Greasemonkey.  Since Greasemonkey can be detected, it is potentially easier for Web admins to identify you and take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
 
 ## @domain
 
