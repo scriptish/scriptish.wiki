@@ -10,6 +10,12 @@ if (Components.interfaces.gmIGreasemonkeyService) {
 
 then they would be able to detect that their user is using Greasemonkey.  Since Greasemonkey can be detected, it is potentially easier for Web admins to identify you and take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
 
+## Global Excludes and user defined @incldues/@excludes for User Scripts
+
+Scriptish introduced a global excludes list which allows users to exclude url patterns for all user scripts.
+
+Scriptish also allows users to define their own @includes/@excludes for user scripts, which allows one to easily exclude a specific script from certain url patterns.
+
 ## @domain
 
 Scriptish introduced the new `@domain` metadata header, which not only restricts the pages the user script itself can run on, but also the domains accessible from `GM_xmlhttpRequest`.  This provides users with a better understanding of which domains are actually used by a user script.
