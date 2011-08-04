@@ -10,8 +10,8 @@ A feature comparison table for different user script engines.
 <tfoot>
 <td>Total</td>
 <td>7/44</td>
-<td>9/44</td>
-<td>21/44</td>
+<td>10/44</td>
+<td>20/44</td>
 <td>18/44</td>
 <td>22/44</td>
 <td>43/44</td>
