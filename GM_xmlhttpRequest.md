@@ -35,6 +35,7 @@ A single object with properties defining the request behavior.
 ## Response Object
 
 * `String` **responseText:** The response to the request in text form.
+* `String` **responseJSON:** If the content type is JSON (example: `application/json`, `text/x-json`, and more..) then `responseJSON` will be available. 
 * `Integer` **readyState:** The state of the request.  Refer to https://developer.mozilla.org/en/XMLHttpRequest#Properties
 * `String` **responseHeaders:** The string value of all response headers.  `null` if no response has been received.
 * `Integer` **status:** The HTTP status code from the server.  `null` if the request hasn't yet completed, or resulted in an error.
