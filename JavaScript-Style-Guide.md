@@ -65,7 +65,7 @@ var loader = Cc["@mozilla.org/moz/jssubscript-loader;1"]
 
 ## Code Style
 * Always put `else if` and `else` on it's own line in after a end brace, as shown in the "Whitespace" section.
-* Name inline functions, this makes it easier to debug them. Just assigning a function to a property doesn't name the function, you should to do something like:
+* Name inline functions, this makes it easier to debug them. Just assigning a function to a property doesn't name the function, you should do something like:
 ```javascript
 var offlineObserver = {
   observe: function OO_observe(aSubject, aTopic, aState) {
