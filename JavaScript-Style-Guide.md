@@ -102,6 +102,7 @@ This helps with a number of editing and debugging tools.
 ## Suggestions
 These guidelines are not hard and fast rules, but almost always a good idea. Please try to follow them.
 
+* Use [strict mode](https://developer.mozilla.org/en/JavaScript/Strict_mode) `"use strict";`
 * Be very careful about assignments that are also used in a boolean context, e.g.
 ```javascript
 while (node = node.parentNode) { /* ... */ }
