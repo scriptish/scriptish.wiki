@@ -2,6 +2,14 @@
 
 `GM_xmlhttpRequest` is a cross-origin version of [XMLHttpRequest](https://developer.mozilla.org/en/XMLHttpRequest).  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
 
+## Restrictions
+
+By default `GM_xmlhttpRequest` will allow one to access `http`, `https`, and `ftp` protocols.
+
+If a script uses one or more `@domain`s then the `GM_xmlhttpRequest` api will be restricted to those domains.
+
+If the url provided does not pass the above criteria then a error will be thrown when calling `GM_xmlhttpRequest`
+
 ## Arguments
 
 ### `Object` obj
