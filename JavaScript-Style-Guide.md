@@ -112,7 +112,7 @@ or
 for (var i=0, item; item=array[i]; i++) { /* ... */ }
 ```
 This can be a common source of subtle bugs.
-* When a switch statement's case contains a body, and intentionally falls through to the next (with no break), add a comment like // fall-through to make it clear that this is intended.
+* When a switch statement's case contains a body, and intentionally falls through to the next (with no break), add a comment like `// nobreak` to make it clear that this is intended.
 * Don't use eval() or equivalents if there is any other possible way to accomplish the goal.
 * On `setTimeout`
     * Don't use setTimeout() or equivalents with string parameters (it's basically the same as using eval), only function references.
