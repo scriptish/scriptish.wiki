@@ -106,7 +106,7 @@ var ret = GM_xmlhttpRequest({
   },
   onload: function(res) {
     // Lets assume we get JSON back...
-    var myJSON = JSON.parse(res.responseText);
+    var myJSON = res.responseJSON;
 
     // Profit!
   }
