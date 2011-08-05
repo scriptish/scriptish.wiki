@@ -19,7 +19,9 @@ if (dlmgrWindow) {
 }
 ```
 * Lines should be no longer than 80 characters.
-* When breaking statements across multiple lines, continuation lines should be indented by 4 spaces (not to align with something on the previous lines). For any "block" (function arguments, object literal contents, etc) the contents should all be on the following indented line, not following the opening brace. Or, bad:
+* When breaking statements across multiple lines, continuation lines should be indented by 4 spaces (not to align with something on the previous lines). For any "block" (function arguments, object literal contents, etc) the contents should all be on the following indented line, not following the opening brace.
+<br/>
+Bad:
 ```javascript
 compMgr.registerFactoryLocation(CID,
                                 CLASSNAME,
