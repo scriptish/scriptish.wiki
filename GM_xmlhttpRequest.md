@@ -12,7 +12,7 @@ If the url provided does not pass the above criteria then a error will be thrown
 
 ## Arguments
 
-### `Object` obj
+### `Object` details
 
 A single object with properties defining the request behavior.
 
@@ -40,7 +40,9 @@ A single object with properties defining the request behavior.
 
 **Note:**  When `ignore*Redirect` is set and a redirect is encountered the request will still succeed, and subsequently call `onload`.  `failOnRedirect` or `redirectionLimit` exhaustion, however, will produce an error when encountering a redirect, and subsequently call `onerror`.
 
-## Response Object
+### Response Object
+
+This is the response object passed to the `onload`, `onerror`, and `onreadystatechange` callbacks described for the `details` object above.
 
 * `String` **responseText:** The response to the request in text form.
 * `String` **responseJSON:** If the content type is JSON (example: `application/json`, `text/x-json`, and more..) then `responseJSON` will be available. 
