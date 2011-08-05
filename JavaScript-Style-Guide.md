@@ -114,8 +114,10 @@ for (var i=0, item; item=array[i]; i++) { /* ... */ }
 This can be a common source of subtle bugs.
 * When a switch statement's case contains a body, and intentionally falls through to the next (with no break), add a comment like // fall-through to make it clear that this is intended.
 * Don't use eval() or equivalents if there is any other possible way to accomplish the goal.
-* Don't use setTimeout() or equivalents with string parameters (it's basically the same as using eval), only function references.
-* Comment of why setTimeout is used, when it is used.
+* On `setTimeout`
+    * Don't use setTimeout() or equivalents with string parameters (it's basically the same as using eval), only function references.
+    * Comment of why setTimeout is used, when it is used.
 * Don't use forEach unless it's really useful in your use case, it's much slower than a normal `for(;;)` loop.
 * Use `Array.slice` when copying an array it's the quickest way.
 * Keep branches, and especially commits, topically relevant. Don't put code refactoring and new features together in one commit, or even together in a branch when it makes sense to do so.
+
