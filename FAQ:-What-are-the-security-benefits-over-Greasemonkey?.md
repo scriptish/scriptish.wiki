@@ -1,11 +1,20 @@
 ## Stealth
 
-Unlike Greasemonkey, Scriptish cannot be detected by website administrators.  If one were to use the following: 
+Unlike Greasemonkey, Scriptish cannot be detected by website administrators.  If one were to use one of the following methods: 
 
 ```javascript
 if (Components.interfaces.gmIGreasemonkeyService) {
   alert("I smell a monkey!");
 }
+```
+
+```html
+<script type="text/javascript" src="resource://greasemonkey/addons4.js"></script>
+<script type="text/javascript">
+if (typeof GM_addonsStartup !== "undefined") {
+  alert("I smell a monkey!");
+}
+</script>
 ```
 
 it would be possible to detect Greasemonkey and use this information to help identify you, or take "anti-Greasemonkey" steps, such as disabling the effects or functionality of your scripts.
