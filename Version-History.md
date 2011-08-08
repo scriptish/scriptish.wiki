@@ -18,7 +18,7 @@ _Nothing yet!_
 * Added "zh-CN" (Simplified Chinese) and "zh-TW" (Traditional Chinese) translations
 * Now plays well with AutoPager ([#281](/scriptish/scriptish/issues/281))
 * The Scriptish icon now displays a badge showing the number of user scripts running ([#436](/scriptish/scriptish/issues/436))
-* A user script's "Automatic Updates" preference (in the Add-ons Manager) is now persisted across updates
+* A user script's "Automatic Updates" preference (set through the Add-ons Manager) is now persisted across updates
 * Made the "no scripts" text in the toolbar button menu more descriptive ([#349](/scriptish/scriptish/issues/349))
 * Implemented `@contributionURL`, `@contributionAmount`, and `@developer` ([#215](/scriptish/scriptish/issues/215), [#221](/scriptish/scriptish/issues/221))
 * Added the `extensions.scriptish.optimizingRegexpMerge` preference to control optimization of RegExps used in Scriptish.  Refer to [[Manual: Preferences]] for more details. ([#386](/scriptish/scriptish/issues/386))
