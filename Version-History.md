@@ -12,17 +12,24 @@ _Nothing yet!_
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
 
-* Implement @contributionURL and @contributionAmount ([#221](/scriptish/scriptish/issues/221))
-* Works with AutoPager ([#281](/scriptish/scriptish/issues/281))
+* Fixed a bug where user scripts did not appear in the Add-ons Manager ([#441](/scriptish/scriptish/issues/441))
+* Now plays well with AutoPager ([#281](/scriptish/scriptish/issues/281))
 * Showing user scripts with updates in "Available Updates" ([#317](/scriptish/scriptish/issues/317))
+* A user script's "Automatic Updates" preference (in the Add-ons Manager) is now persisted across updates
 * Made the "no scripts" text in toolbar button menu more descriptive ([#349](/scriptish/scriptish/issues/349))
-* Improved performance by revamping Scriptish's internal RegExp functionality ([#386](/scriptish/scriptish/issues/386))
+* Implemented `@contributionURL` and `@contributionAmount` ([#221](/scriptish/scriptish/issues/221))
+* Added the preference `extensions.scriptish.optimizingRegexpMerge` to control optimization of RegExps used in Scriptish.  Refer to [[Manual: Preferences]] for more details. ([#386](/scriptish/scriptish/issues/386))
 * Full support for the Web Console API (`console.log`, etc.)
 * `GM_log` will now log to both the Web and Error consoles
 * Improved efficiency through [lazy loading](http://en.wikipedia.org/wiki/Lazy_loading) of Scriptish internals and `GM_*` API functions
+* Improved performance by only parsing a user script's header when metadata is needed.
 * Added `GM_xpath` ([#416](/scriptish/scriptish/issues/416))
-* Temp fix for cases where `alert()` DNW see [bug 647727](https://bugzilla.mozilla.org/show_bug.cgi?id=647727) ([#422](/scriptish/scriptish/issues/422))
-* GM_setClipboard supports type `html` ([#462](/scriptish/scriptish/issues/462))
+* The `method` property of the object passed to `GM_xmlhttpRequest` is now optional, and defaults to "GET".
+* Implemented a temporary fix for cases where `alert()` does not work.  See [bug 647727](https://bugzilla.mozilla.org/show_bug.cgi?id=647727). ([#422](/scriptish/scriptish/issues/422))
+* `GM_setClipboard` now supports type `html` ([#462](/scriptish/scriptish/issues/462))
+* No longer including the test suite in builds released to [AMO](https://addons.mozilla.org) ([#443](/scriptish/scriptish/issues/443))
+* Improved popup notification behavior ([#391](/scriptish/scriptish/issues/391))
+* Various improvements to the "New User Script" window
 
 ## 0.1.3
 [Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.3.xpi)
