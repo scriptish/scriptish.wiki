@@ -25,6 +25,7 @@ _Nothing yet!_
 * Now only logging Scriptish messages if the "Log non-critical extension messages to the Error Console" option is enabled ([#440](/scriptish/scriptish/issues/440))
 * Full support for the Web Console API (`console.log`, etc.)
 * `GM_log` will now log to both the Web and Error consoles
+* `GM_openInTab` now respects the `browser.tabs.insertRelatedAfterCurrent` preference ([#423](/scriptish/scriptish/issues/423))
 * Cookies are now passed to the source website during user script installations and updates ([#445](/scriptish/scriptish/issues/445))
 * Improved efficiency through [lazy loading](http://en.wikipedia.org/wiki/Lazy_loading) of Scriptish internals and `GM_*` API functions
 * Improved performance by only parsing a user script's header when metadata is needed
