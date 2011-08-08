@@ -16,7 +16,7 @@ If the url provided does not pass the above criteria then a error will be thrown
 
 A single object with properties defining the request behavior.
 
-* `String` **method:** The HTTP method to utilize.  Currently only "GET" and "POST" are supported.
+* `String` **method:** _Optional._ The HTTP method to utilize.  Currently only "GET" and "POST" are supported.  Defaults to "GET".
 * `String` **url:** The URL to which the request will be sent.  This value may be relative to the page the user script is running on.
 * `Function` **onload:** _Optional._  A function called if the request finishes successfully.  Passed a Scriptish response object (see below).
 * `Function` **onerror:** _Optional._  A function called if the request fails.  Passed a Scriptish response object (see below).
