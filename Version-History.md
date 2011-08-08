@@ -1,7 +1,16 @@
 # Version History
 
-## 0.1.4 (coming soon!)
-[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.3...master)
+## 0.1.5 (coming soon!)
+
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
+
+_Nothing yet!_
+
+## 0.1.4
+
+[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.4.xpi)
+
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
 
 * Implement @contributionURL and @contributionAmount ([#221](/scriptish/scriptish/issues/221))
 * Works with AutoPager ([#281](/scriptish/scriptish/issues/281))
