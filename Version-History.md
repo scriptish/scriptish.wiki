@@ -10,7 +10,7 @@ _Nothing yet!_
 
 [Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.4.xpi)
 
-[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.3...v0.1.4)
 
 * Fixed bugs where user scripts did not appear in the Add-ons Manager ([#411](/scriptish/scriptish/issues/411), [#413](/scriptish/scriptish/issues/413))
 * Added support for install user scripts through the Add-ons Manager ([#421](/scriptish/scriptish/issues/421))
