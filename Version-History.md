@@ -12,24 +12,33 @@ _Nothing yet!_
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
 
-* Fixed a bug where user scripts did not appear in the Add-ons Manager ([#441](/scriptish/scriptish/issues/441))
+* Fixed bugs where user scripts did not appear in the Add-ons Manager ([#411](/scriptish/scriptish/issues/411), [#413](/scriptish/scriptish/issues/413))
+* Added support for install user scripts through the Add-ons Manager ([#421](/scriptish/scriptish/issues/421))
+* User scripts with updates now appear in the Add-on Manager's "Available Updates" section ([#317](/scriptish/scriptish/issues/317))
+* Added "zh-CN" (Simplified Chinese) and "zh-TW" (Traditional Chinese) translations
 * Now plays well with AutoPager ([#281](/scriptish/scriptish/issues/281))
-* Showing user scripts with updates in "Available Updates" ([#317](/scriptish/scriptish/issues/317))
+* The Scriptish icon now displays a badge showing the number of user scripts running ([#436](/scriptish/scriptish/issues/436))
 * A user script's "Automatic Updates" preference (in the Add-ons Manager) is now persisted across updates
-* Made the "no scripts" text in toolbar button menu more descriptive ([#349](/scriptish/scriptish/issues/349))
-* Implemented `@contributionURL` and `@contributionAmount` ([#221](/scriptish/scriptish/issues/221))
-* Added the preference `extensions.scriptish.optimizingRegexpMerge` to control optimization of RegExps used in Scriptish.  Refer to [[Manual: Preferences]] for more details. ([#386](/scriptish/scriptish/issues/386))
+* Made the "no scripts" text in the toolbar button menu more descriptive ([#349](/scriptish/scriptish/issues/349))
+* Implemented `@contributionURL`, `@contributionAmount`, and `@developer` ([#215](/scriptish/scriptish/issues/215), [#221](/scriptish/scriptish/issues/221))
+* Added the `extensions.scriptish.optimizingRegexpMerge` preference to control optimization of RegExps used in Scriptish.  Refer to [[Manual: Preferences]] for more details. ([#386](/scriptish/scriptish/issues/386))
+* Now only logging Scriptish messages if the "Log non-critical extension messages to the Error Console" option is enabled ([#440](/scriptish/scriptish/issues/440))
 * Full support for the Web Console API (`console.log`, etc.)
 * `GM_log` will now log to both the Web and Error consoles
+* Cookies are now passed to the source website during user script installations and updates ([#445](/scriptish/scriptish/issues/445))
 * Improved efficiency through [lazy loading](http://en.wikipedia.org/wiki/Lazy_loading) of Scriptish internals and `GM_*` API functions
-* Improved performance by only parsing a user script's header when metadata is needed.
-* Added `GM_xpath` ([#416](/scriptish/scriptish/issues/416))
+* Improved performance by only parsing a user script's header when metadata is needed
+* Improved Scriptish's method to write files
+* Added [[GM_xpath]] ([#416](/scriptish/scriptish/issues/416))
 * The `method` property of the object passed to `GM_xmlhttpRequest` is now optional, and defaults to "GET".
 * Implemented a temporary fix for cases where `alert()` does not work.  See [bug 647727](https://bugzilla.mozilla.org/show_bug.cgi?id=647727). ([#422](/scriptish/scriptish/issues/422))
 * `GM_setClipboard` now supports type `html` ([#462](/scriptish/scriptish/issues/462))
 * No longer including the test suite in builds released to [AMO](https://addons.mozilla.org) ([#443](/scriptish/scriptish/issues/443))
 * Improved popup notification behavior ([#391](/scriptish/scriptish/issues/391))
+* Consistent with other add-on types, disabled user scripts no longer display an Options button in the Add-ons Manager ([#434](/scriptish/scriptish/issues/434))
 * Various improvements to the "New User Script" window
+* Various improvements to the "Scriptish Options" windows ([#432](/scriptish/scriptish/issues/432), [#439](/scriptish/scriptish/issues/439), and more)
+* Various additions and improvements to existing localizations
 
 ## 0.1.3
 [Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.3.xpi)
