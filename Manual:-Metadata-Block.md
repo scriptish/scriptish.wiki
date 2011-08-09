@@ -1,6 +1,7 @@
 ## Syntax
 
 The metadata block of a user script must have the following format:
+
 ```javascript
 // ==UserScript==
 // @key value_1 value_2 value_etc
