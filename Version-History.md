@@ -5,8 +5,8 @@
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
 
 * Laying groundwork for [Electrolysis](http://blog.mozilla.com/products/2011/07/15/goals-for-multi-process-firefox/)
-* Added the `extensions.scriptish.config.prettyPrint.enabled` preference (#473)
-* Fixed a bug with the user includes/excludes dialog (#481)
+* Added the `extensions.scriptish.config.prettyPrint.enabled` preference ([#473](/scriptish/scriptish/issues/473)
+* Fixed a bug with the user includes/excludes dialog ([#481](/scriptish/scriptish/issues/481)
 * Now _really_ adding "zh-TW" (previously omitted from chrome.manifest)
 
 ## 0.1.4
