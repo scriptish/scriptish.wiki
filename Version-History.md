@@ -5,6 +5,7 @@
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
 
 * Laying groundwork for [Electrolysis](http://blog.mozilla.com/products/2011/07/15/goals-for-multi-process-firefox/)
+* Webdevs can no longer detect Scriptish by changing the location of a window ([#469](/scriptish/scriptish/issues/469))
 * Added the `extensions.scriptish.config.prettyPrint.enabled` preference ([#473](/scriptish/scriptish/issues/473))
 * Fixed a bug with the user includes/excludes dialog ([#481](/scriptish/scriptish/issues/481))
 * Added a GM_notification fallback for OSX when Growl is not installed ([#484](/scriptish/scriptish/issues/484))
