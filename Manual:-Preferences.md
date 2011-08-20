@@ -176,6 +176,14 @@ The default value for `extensions.scriptish.optimizingRegexpMerge` is `false`.
 
 <br/>
 
+### `Boolean` extensions.scriptish.config.prettyPrint.enabled  <small>*(new in Scriptish!)*</small>
+
+This preference determines whether Scriptish's config file ("scriptish-config.json") is written in "pretty" fashion, with proper indentation and line returns.  Although enabling this preference improves readability, it also increases the file size.
+
+The default value for `extensions.scriptish.config.prettyPrint.enabled` is `false`.
+
+<br/>
+
 ### `Boolean` extensions.scriptish.enabledSchemes.*  <small>*(new in Scriptish!)*</small>
 
 Scriptish allows users to add to the list of [URI schemes](http://en.wikipedia.org/wiki/URI_scheme) on which user scripts can run.
