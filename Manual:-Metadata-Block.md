@@ -10,7 +10,7 @@ The metadata block of a user script must have the following format:
 
 It must use line comments `//` and not block comments `/* */`.  If a key has multiple values, those values must be space-separated.  The metadata block must be within the `// ==UserScript==` starting line and the `// ==/UserScript==` ending line.
 
-**Note:** You can access your script's metadata at runtime with the [[GM_getMetadata]] api.
+**Note:** You can access your script's metadata at runtime with the [[GM_getMetadata]] API.
 
 ## Keys
 
@@ -144,13 +144,13 @@ The `@updateURL` must be secure (i.e. a `https://` URL) unless the "Require user
 
 ### @icon, @iconURL or @defaulticon <small>*(new in Scriptish!)*</small>
 
-An icon URL for the user script.  This is displayed to the user in notifications made through GM_notification and in [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
+An icon URL for the user script.  This is displayed to the user in notifications made through [[GM_notification]] and in [about:addons](about:addons).  The value can be a URL to an image, or a `data:` URL for an image.
 
 ```javascript
 // @icon http://someplace.com/img/kickass.png
 ```
 
-**Note:** a 64px version of the icon can be provided following the icon url, like so:
+**Note:** a 64px version of the icon can be provided following the icon URL, like so:
 
 ```javascript
 // @icon http://someplace.com/img/kickass.png http://someplace.com/img/kickass64.png
