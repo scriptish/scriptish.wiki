@@ -58,7 +58,7 @@ The original author of the user script, preferably with an e-mail address.
 // @author Erik Vergobbi Vold <erikvvold@gmail.com> http://erikvold.com/
 ```
 
-**Note:**  We strongly recommend you use the format below, as it allows Scriptish to provide a better experience when presenting your user script in the Firefox 4 Add-on Manager.
+**Note:**  We strongly recommend you use the format below, as it allows Scriptish to provide a better experience when presenting your user script in the Firefox Add-ons Manager.
 
 ```javascript
 // @author Fname MNames LName <email@company.com> http://website-url.com/
