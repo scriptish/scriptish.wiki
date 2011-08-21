@@ -19,7 +19,7 @@
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.3...v0.1.4)
 
 * Fixed bugs where user scripts did not appear in the Add-ons Manager ([#411](/scriptish/scriptish/issues/411), [#413](/scriptish/scriptish/issues/413))
-* Added support for install user scripts through the Add-ons Manager ([#421](/scriptish/scriptish/issues/421))
+* Added support for installing user scripts through the Add-ons Manager ([#421](/scriptish/scriptish/issues/421))
 * User scripts with updates now appear in the Add-on Manager's "Available Updates" section ([#317](/scriptish/scriptish/issues/317))
 * Added "zh-CN" (Simplified Chinese) and "zh-TW" (Traditional Chinese) translations
 * Now plays well with AutoPager ([#281](/scriptish/scriptish/issues/281))
