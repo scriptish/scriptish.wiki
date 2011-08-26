@@ -12,7 +12,7 @@
 * Added the `extensions.scriptish.config.prettyPrint.enabled` preference ([#473](/scriptish/scriptish/issues/473))
 * Fixed a bug with the user includes/excludes dialog ([#481](/scriptish/scriptish/issues/481))
 * Added a `GM_notification` fallback for OSX when Growl is not installed ([#484](/scriptish/scriptish/issues/484))
-* The [metadata key]() `@noframes` is no longer ignored if a value is set ([#484](/scriptish/scriptish/issues/496))
+* The [metadata key](/scriptish/scriptish/wiki/Manual%3A-Metadata-Block) `@noframes` is no longer ignored if a value is set ([#484](/scriptish/scriptish/issues/496))
 * Now _really_ adding "zh-TW" (previously omitted from chrome.manifest)
 
 ## 0.1.4
