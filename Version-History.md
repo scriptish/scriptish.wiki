@@ -4,7 +4,7 @@
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
 
-* Laying groundwork for [Electrolysis](http://blog.mozilla.com/products/2011/07/15/goals-for-multi-process-firefox/) ([#163](/scriptish/scriptish/issues/163))
+* Supporting Fennec
 * Web developers can no longer detect Scriptish by changing the location of a window ([#469](/scriptish/scriptish/issues/469))
 * The Scratchpad "Save As User Script" command is now compatible with the new Orion editor ([#495](/scriptish/scriptish/issues/495))
 * Scratchpad is now the default user script editor.  This can be changed through Scriptish Options ([#479](/scriptish/scriptish/issues/479))
