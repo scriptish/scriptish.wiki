@@ -8,6 +8,10 @@
 
 A string of CSS.
 
+### `HTMLElement` node
+
+A DOM node in which you want the style node that will be created to be inserted.
+
 ## Example
 
 ```javascript
