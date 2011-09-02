@@ -150,7 +150,7 @@ The default value for `extensions.scriptish.requireSecured` is `true`.
 
 If this preference is set to `true` (and secure updates are required) Scriptish will block updates where the update source's SSL certificate can't be validated by the browser.
 
-The default value for `extensions.scriptish.requireSecured` is `true`.
+The default value for `extensions.scriptish.requireBuiltInCerts` is `true`.
 
 <br/>
 
