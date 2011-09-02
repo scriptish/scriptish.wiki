@@ -10,9 +10,9 @@ A string of CSS.
 
 ### `HTMLElement` node
 
-A DOM node in which you want the style node that will be created to be inserted.
+Optional.  A DOM node to which you want the new style node to be appended.
 
-## Example
+## Examples
 
 ```javascript
 GM_addStyle("body { color: white; background-color: black; } img { border: 0; }");
@@ -24,4 +24,9 @@ GM_addStyle((<><![CDATA[
   img { border: 0 }
   .footer {width:875px;}
 ]]></>).toString());
+```
+
+```javascript
+// Append the style to the body element
+GM_addStyle("img { border: 2px solid #f00; }", document.body);
 ```
