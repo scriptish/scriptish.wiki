@@ -116,7 +116,7 @@ This function will save data to the clipboard.
 
 ## Other
 
-### [[GM_addStyle]]
+### [[GM_addStyle]]  <small>*(improved in Scriptish!)*</small>
 
 This function takes a string of CSS and adds it to the page.
 
