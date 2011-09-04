@@ -8,14 +8,13 @@
 * Web developers can no longer detect Scriptish by changing the location of a window ([#469](/scriptish/scriptish/issues/469))
 * The "Show Script Source" link will now reuse the original ".user.js" source tab, rather than creating a new one ([#494](/scriptish/scriptish/issues/494))
 * The Scratchpad "Save As User Script" command is now compatible with the new Orion editor ([#495](/scriptish/scriptish/issues/495))
-* Scratchpad is now the default user script editor.  This can be changed through Scriptish Options ([#479](/scriptish/scriptish/issues/479))
+* If it is available, users will be prompted to use Scratchpad as the default user script editor.  This can be changed through Scriptish Options ([#479](/scriptish/scriptish/issues/479), [#497](/scriptish/scriptish/issues/497))
 * Users will now be prompted for a new editor when `extensions.scriptish.editor` is invalid (previously threw an error) ([#485](/scriptish/scriptish/issues/485))
 * Added the `extensions.scriptish.config.prettyPrint.enabled` preference ([#473](/scriptish/scriptish/issues/473))
 * Fixed a bug with the user includes/excludes dialog ([#481](/scriptish/scriptish/issues/481))
 * Added a `GM_notification` fallback for OSX when Growl is not installed ([#484](/scriptish/scriptish/issues/484))
 * The [metadata key](/scriptish/scriptish/wiki/Manual%3A-Metadata-Block) `@noframes` is no longer ignored if a value is set ([#496](/scriptish/scriptish/issues/496))
 * Now _really_ adding "zh-TW" (previously omitted from chrome.manifest)
-* `extensions.scriptish.enableScriptRefreshing` default is now `false` ([#509](/scriptish/scriptish/issues/509))
 
 ## 0.1.4
 
