@@ -9,6 +9,7 @@ Some software doesn't recognize `.jsm` and the `m` is a useless extra character.
 ## Whitespace
 
 * Indent blocks with 2 spaces. No tabs. Thus, blocks should be indented as:
+
 ```javascript
 if (dlmgrWindow) {
   // focus on window
@@ -19,10 +20,14 @@ else {
   dlmgr.open(window, null);
 }
 ```
+
 * Lines should be no longer than 80 characters.
 * When breaking statements across multiple lines, continuation lines should be indented by 4 spaces (not to align with something on the previous lines). For any "block" (function arguments, object literal contents, etc) the contents should all be on the following indented line, not following the opening brace.
+
 <br/>
+
 Bad:
+
 ```javascript
 compMgr.registerFactoryLocation(CID,
                                 CLASSNAME,
@@ -31,16 +36,21 @@ compMgr.registerFactoryLocation(CID,
                                 location,
                                 type);
 ```
+
 Bad:
+
 ```javascript
 compMgr.registerFactoryLocation(CID, CLASSNAME, CONTRACTID, fileSpec,
     location, type);
 ```
+
 Good:
+
 ```javascript
 compMgr.registerFactoryLocation(
     CID, CLASSNAME, CONTRACTID, fileSpec, location, type);
 ```
+
 * Surround binary operators with single spaces.
 * Put a single space after keywords (if, for, etc).
 * Files should contain exactly one newline at the end.
@@ -52,6 +62,7 @@ compMgr.registerFactoryLocation(
 * Prefer double quotes, except when quoting double quotes.
 * Braces on if/else statements are optional, unless some part of the `if..else if..else` statement uses braces, in which case all parts must.
 * When continuing a single statement across a line, operators should be at the beginning of the continued line, including the dot (scope resolution). Examples:
+
 ```javascript
 if (stack.filename != null
     && stack.filename != gmSvcFilename
@@ -67,6 +78,7 @@ var loader = Cc["@mozilla.org/moz/jssubscript-loader;1"]
 ## Code Style
 * Always put `else if` and `else` on it's own line, as shown in the "Whitespace" section.
 * Name inline functions, this makes it easier to debug them. Just assigning a function to a property doesn't name the function, you should do something like:
+
 ```javascript
 var offlineObserver = {
   observe: function OO_observe(aSubject, aTopic, aState) {
@@ -75,6 +87,7 @@ var offlineObserver = {
   }
 };
 ```
+
 This helps with a number of editing and debugging tools.
 
 ## Function and variable naming
@@ -104,14 +117,19 @@ These guidelines are not hard and fast rules, but almost always a good idea. Ple
 
 * Use [strict mode](https://developer.mozilla.org/en/JavaScript/Strict_mode) `"use strict";`
 * Be very careful about assignments that are also used in a boolean context, e.g.
+
 ```javascript
 while (node = node.parentNode) { /* ... */ }
 ```
+
 or
+
 ```javascript
 for (var i=0, item; item=array[i]; i++) { /* ... */ }
 ```
+
 This can be a common source of subtle bugs.
+
 * When a switch statement's case contains a body, and intentionally falls through to the next (with no break), add a comment like `// nobreak` to make it clear that this is intended.
 * Don't use eval() or equivalents if there is any other possible way to accomplish the goal.
 * On `setTimeout`
