@@ -21,6 +21,11 @@
 * Added a `GM_notification` fallback for OSX when Growl is not installed ([#484](/scriptish/scriptish/issues/484))
 * The [metadata key](/scriptish/scriptish/wiki/Manual%3A-Metadata-Block) `@noframes` is no longer ignored if a value is set ([#496](/scriptish/scriptish/issues/496))
 * Now _really_ adding "zh-TW" (previously omitted from chrome.manifest)
+* Lazy-loading in more places to improve efficiency
+* Added an optional `node` argument to `GM_addStyle` to specify where the style will be injected ([#502](/scriptish/scriptish/issues/502))
+* Improved Error Console messages for script and resource downloading ([#528](/scriptish/scriptish/issues/528))
+* Fixed a bug where the New User Script dialog would remain open after creating a script ([#533](/scriptish/scriptish/issues/533))
+
 
 ## 0.1.4
 
