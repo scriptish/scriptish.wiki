@@ -6,6 +6,8 @@
 
 ## 0.1.5
 
+[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.5.xpi)
+
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...v0.1.5)
 
 * Supporting [Firefox for mobile](http://www.mozilla.org/mobile/) (a.k.a. Fennec) ([#164](/scriptish/scriptish/issues/164))
