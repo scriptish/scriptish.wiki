@@ -1,8 +1,12 @@
 # Version History
 
-## 0.1.5 (coming soon!)
+## 0.1.6 (coming soon!)
 
-[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...master)
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.5...master)
+
+## 0.1.5
+
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...v0.1.5)
 
 * Supporting [Firefox for mobile](http://www.mozilla.org/mobile/) (a.k.a. Fennec) ([#164](/scriptish/scriptish/issues/164))
 * Web developers can no longer detect Scriptish by changing the location of a window ([#469](/scriptish/scriptish/issues/469))
