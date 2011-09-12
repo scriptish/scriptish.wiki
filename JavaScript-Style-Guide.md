@@ -68,7 +68,7 @@ if (stack.filename != null
     && stack.filename != gmSvcFilename
     && stack.filename.substr(0, 6) != "chrome"
 ) {
-  // ...
+  // do something
 }
 
 var loader = Cc["@mozilla.org/moz/jssubscript-loader;1"]
