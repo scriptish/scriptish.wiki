@@ -1,4 +1,4 @@
-If you wish to submit a bug, issue, or feature request, [create an issue here](https://github.com/scriptish/scriptish/issues).  Note that there are several details which are very important to include.
+If you wish to submit a bug, issue, or feature request, [create an issue here](http://scriptish.lighthouseapp.com/projects/83146-firefox-extension/tickets/new).  Note that there are several details which are very important to include.
 
 ## Bug Reports
 
