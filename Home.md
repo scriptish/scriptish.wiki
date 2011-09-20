@@ -43,7 +43,7 @@ Scriptish is a fork of Greasemonkey, which was the first Firefox extension to al
 
 * [[Version History|Version-History]]
 
-# Links
+## Links
 
 * [Website](http://scriptish.org)
 * [Blog](http://scriptish.org/blog)
