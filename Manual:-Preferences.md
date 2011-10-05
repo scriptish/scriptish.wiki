@@ -84,7 +84,7 @@ These preferences are intended for advanced users, and might negatively impact p
 
 If this preference is set to `true` Scriptish will cache user scripts and their dependencies in memory, resulting in greatly-reduced load times on subsequent uses.  If this preference is set to `false` Scriptish will load user scripts and their dependencies from disk each time they are required.
 
-The default value for `extensions.scriptish.cache.enabled` is `true`.
+The default value for `extensions.scriptish.cache.enabled` is `false`.
 
 <br/>
 
@@ -164,7 +164,7 @@ Each time a page is loaded Scriptish checks the last-modified timestamp to deter
 
 Checking the last-modified timestamp of user scripts is typically very fast, however poor performance is possible on slow or highly-fragmented drives.  If you don't plan to modify any of your scripts, or if you are willing to flip this setting whenever you make changes, you will gain some performance benefits by setting `extensions.scriptish.enableScriptRefreshing` to `false`.
 
-The default value for `extensions.scriptish.enableScriptRefreshing` is `false`.
+The default value for `extensions.scriptish.enableScriptRefreshing` is `true`.
 
 <br/>
 
