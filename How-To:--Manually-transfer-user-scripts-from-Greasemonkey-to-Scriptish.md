@@ -1,4 +1,6 @@
-I'm not sure when I'll get to the suggested [import feature](http://github.com/scriptish/scriptish/issues/issue/44), but until then you can manually transfer your user scripts from Greasemonkey to Scriptish without too much pain.  The hardest part will be transferring settings associated with your scripts.
+Until a better solution is created, you will have to manually transfer your user scripts from Greasemonkey to Scriptish.
+
+The hardest part will be transferring settings associated with your scripts.
 
 ## Step One: Move scripts to "scriptish_scripts" folder
 
