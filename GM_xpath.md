@@ -74,3 +74,7 @@ for (var i = 0, e = activeListItems.length; i < e; ++i) {
   activeListItems[i].style.color = "#bada55";
 }
 ```
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
