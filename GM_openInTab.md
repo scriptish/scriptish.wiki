@@ -35,3 +35,8 @@ GM_openInTab("https://www.google.com/", true); // open Google in a new tab, but 
 ```javascript
 GM_openInTab("https://www.google.com/", true, true); // open Google in a new tab (or reuse if available), but do not switch to it
 ```
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
