@@ -14,3 +14,8 @@ A [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier).
 var uuid = GM_generateUUID();
 alert("I created a fancy new UUID: " + uuid);
 ```
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
