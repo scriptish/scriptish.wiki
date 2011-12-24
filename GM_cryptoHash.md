@@ -27,3 +27,9 @@ var myStr = "Yay!";
 GM_log("SHA1 hash of " + myStr + ": " + GM_cryptoHash(myStr));
 GM_log("MD5 hash of " + myStr + ": " + GM_cryptoHash(myStr, "MD5"));
 ```
+
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
