@@ -30,3 +30,7 @@ GM_addStyle((<><![CDATA[
 // Append the style to the body element
 GM_addStyle("img { border: 2px solid #f00; }", document.body);
 ```
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
