@@ -22,3 +22,9 @@ var menuID = GM_registerMenuCommand("Hello, world (simple)", sayHello);  // adds
 GM_disableMenuCommand(menuID);  // disables a menu item
 GM_enableMenuCommand(menuID);  // enables a menu item
 ```
+
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
