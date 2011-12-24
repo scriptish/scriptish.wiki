@@ -42,3 +42,8 @@ GM_setClipboard(myLink, 'text');
 // Other targets (e.g. the location bar) will receive the text "visit scriptish.org"
 GM_setClipboard(myLink, 'html');
 ```
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
