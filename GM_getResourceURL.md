@@ -26,3 +26,8 @@ var img = document.createElement("img");
 img.src = GM_getResourceURL("myImage");
 document.body.appendChild(img);
 ```
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
