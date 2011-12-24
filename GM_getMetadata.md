@@ -30,3 +30,7 @@ var headers = GM_getMetadata();
 for (var prop in headers)
   console.log("header @key name is: " + prop);
 ```
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
