@@ -21,3 +21,8 @@ function sayHello() { alert("Hello, world!"); }
 var menuID = GM_registerMenuCommand("Hello, world (simple)", sayHello);  // adds a menu item
 GM_unregisterMenuCommand(menuID);  // removes a menu item
 ```
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
