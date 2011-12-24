@@ -33,3 +33,8 @@ GM_notification("I just did some work for you automatically, you're welcome ;p")
 ```javascript
 GM_notification("Analysis complete!", "Computer", null, function() {/*do something here*/});
 ```
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
