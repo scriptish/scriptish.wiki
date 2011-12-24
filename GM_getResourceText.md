@@ -24,3 +24,8 @@ The name of the @resource to retrieve.
 
 GM_log("text contents of myDoc: " + GM_getResourceText("myDoc"));
 ```
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
