@@ -18,3 +18,8 @@ The name of the value to delete.
 GM_setValue("isCurrent", true);
 GM_deleteValue("isCurrent");
 ```
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
