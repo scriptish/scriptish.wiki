@@ -48,3 +48,9 @@ GM_registerMenuCommand("Hello, world!", sayHello, "e", "control", "h");
 function sayHello() { alert("Hello, world!"); }
 GM_registerMenuCommand("Hello, world! (again)", sayHello, "e", "shift alt", "w");
 ```
+
+
+
+## Related Pages
+
+[[Manual: API|Manual:-API]]
