@@ -1,6 +1,6 @@
 ## Description
 
-`GM_cryptoHash` takes in a string and returns a cryptographic hash.
+`GM_cryptoHash` takes in a string and returns a cryptographic hash (using [nsICryptoHash](https://developer.mozilla.org/en/nsICryptoHash)).
 
 ## Arguments
 
