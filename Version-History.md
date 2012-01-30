@@ -1,8 +1,25 @@
 # Version History
 
-## 0.1.6 (coming soon!)
+## 0.1.8 (coming soon!)
 
-[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.5...master)
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.7...master)
+
+## 0.1.7
+
+[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.7.xpi)
+
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.6...v0.1.7)
+
+* Bug fixes
+* Using sandbox names
+
+## 0.1.6
+
+[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.6.xpi)
+
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.5...v0.1.6)
+
+* Memory Leak fix for GM_registerMenuCommand
 
 ## 0.1.5
 
