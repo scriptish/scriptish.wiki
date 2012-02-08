@@ -90,6 +90,8 @@ A contributor to the user script.
 
 The user script's version.  This is displayed to the user in [about:addons](about:addons).
 
+**Note:**  User scripts should specify their versions using the [Toolkit version format](https://developer.mozilla.org/en/Toolkit_version_format).
+
 ```javascript
 // @version 2.0
 ```
@@ -132,7 +134,7 @@ An update URL for the user script.
 
 The `@updateURL` must be secure (i.e. a `https://` URL) unless the "Require user scripts to update using HTTPS" option (Scriptish Options -> Advanced -> Update Security) is set.
 
-**Note:** `@version` is required when using `@updateURL`.
+**Note:** `@version` is required when using `@updateURL`, and it must use the [Toolkit version format](https://developer.mozilla.org/en/Toolkit_version_format).
 
 **Note:**  If the `@updateURL` points to a `.meta.js` file, Scriptish will check that for updates.  If it is determined a new script version is available, Scriptish will look for a `.user.js` file with the same file name, domain, and path.  A `.meta.js` is typically used instead of the `.user.js` file to save bandwidth and improve response time.
 
