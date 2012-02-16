@@ -191,7 +191,7 @@ A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  T
 URL of a page to load if a user wishes to make a monetary contribution.  This will be displayed in the user script's "More" page, accessible from the User Scripts list in the Add-ons Manager.
 
 ```javascript
-// @contributionAmount https://m.e/donations
+// @contributionURL https://m.e/donations
 ```
 
 <br/>
