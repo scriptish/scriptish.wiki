@@ -4,7 +4,14 @@ The hardest part will be transferring settings associated with your scripts.
 
 ## Step One: Move scripts to "scriptish_scripts" folder
 
-[Find your profile folder](http://kb.mozillazine.org/Profile_folder).  If you have any user scripts installed for Greasemonkey you should see a folder named `gm_scripts`.  Create a copy of that folder and call it `scriptish_scripts`.  If you no longer wish to use Greasemonkey, simply rename the `gm_scripts` folder.  It is strongly recommended that you uninstall Greasemonkey and close Firefox before renaming the folder.
+1. [Find your profile folder](http://kb.mozillazine.org/Profile_folder). You should see a folder named `gm_scripts`, containing all the user scripts installed that you had installed for Greasemonkey. 
+2. If you have already installed Scriptish you'll also see a folder named `scriptish_scripts`. It's created automatically when you install Scriptish, containing two files (scriptish-blocklist.json & scriptish-config.json) a few bytes each. Delete the `scriptish-config.json` file and then copy the contents of the `gm_scripts` folder  into the `scriptish_scripts` folder. 
+3. Otherwise (if there isn't a `scriptish_scripts` folder already), create a copy of the `gm_scripts` folder  and call it `scriptish_scripts`, or, if you no longer wish to use Greasemonkey, simply rename the `gm_scripts` folder.  
+
+In any case, it is strongly recommended that you uninstall Greasemonkey and close Firefox before renaming the folder.
+Also, it's crucial that you delete the `scriptish-config.json` (if it exists)
+in order to be recreated for the added scripts the next time you launch Firefox,
+otherwise the User Scripts list tab will appear empty.
 
 ## (Optional) Step Two: Copy/Transfer settings
 
