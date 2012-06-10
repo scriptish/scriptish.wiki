@@ -2,7 +2,7 @@
 
 `GM_xmlhttpRequest` is a cross-origin version of [XMLHttpRequest](https://developer.mozilla.org/en/XMLHttpRequest).  The beauty of this function is that a user script can make requests that *do not* use the same-origin policy, creating opportunities for powerful mashups.
 
-Scriptish also fixed a bug of Greasemonkey `GM_xmlhttpRequest`, it will send cookie in request header, and that is crucial for log-in restricted page. see [gm issue 1521](https://github.com/greasemonkey/greasemonkey/issues/1521)
+Scriptish's also fixed a bug of Greasemonkey `GM_xmlhttpRequest`, which will send cookie in request header, and that is crucial for log-in restricted page. see [gm issue 1521](https://github.com/greasemonkey/greasemonkey/issues/1521)
 
 ## Restrictions
 
