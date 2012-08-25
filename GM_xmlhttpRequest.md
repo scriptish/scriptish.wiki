@@ -54,6 +54,12 @@ This is the response object passed to the `onload`, `onerror`, and `onreadystate
 * `String` **statusText:** The entire HTTP status response string from the server.  `null` if the request hasn't yet completed, or resulted in an error.
 * `String` **finalUrl:** The final URL used for the request.  Takes redirects into account.  `null` if the request hasn't yet completed, or resulted in an error.
 
+**For "onprogress" only:**
+* `Boolean` **lengthComputable:** Whether it is currently possible to know the total size of the response.
+* `Integer` **loaded:** The number of bytes loaded thus far.
+* `Integer` **total:** The total size of the response.
+
+
 ## Returns
 
 ### `Object` obj
