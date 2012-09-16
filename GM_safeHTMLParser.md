@@ -8,6 +8,10 @@ This function will safely parse a string of HTML and return an `XMLDocument`.  I
 
 A string of HTML.
 
+### `String` BaseURL
+
+Optional.  If specified (and valid), this value will be used to resolve partial URLs (e.g. `/images/foo.png`).  If omitted, things with partial URLs might be excluded from the returned `XMLDocument`.
+
 ## Returns
 
 ### `XMLDocument` xmlDoc
