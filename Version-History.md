@@ -15,7 +15,7 @@
 * Updates to support Firefox 16+ (`GM_xmlhttpRequest`, `GM_log`, etc.)
 * Opt-in synchronization of Scriptish preferences (via Firefox Sync)
 * Doing additional cleanup of resources (zombie compartments)
-* Scripts created via "New User Script" will now be created as UTF-8.  This fixes non-ASCII characters not showing up properly.
+* Userscripts created via "New User Script" will now be created as UTF-8.  This fixes non-ASCII characters not showing up properly in a newly-created userscript.
 * Added `onprogress` support for [GM_xmlhttpRequest](/scriptish/scriptish/wiki/GM_xmlhttpRequest)
 * Added the `BaseURL` argument to [GM_safeHTMLParser](/scriptish/scriptish/wiki/GM_safeHTMLParser)
 * Localization updates
