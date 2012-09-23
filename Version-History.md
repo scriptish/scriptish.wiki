@@ -1,8 +1,16 @@
 # Version History
 
-## 0.1.8 (coming soon!)
+## 0.1.9 (coming soon!)
 
-[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.7...master)
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.8...master)
+
+## 0.1.8
+
+[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.8.xpi)
+
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.7...v0.1.8)
+
+* _TODO_
 
 ## 0.1.7
 
