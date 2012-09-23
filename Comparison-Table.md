@@ -23,7 +23,7 @@ A feature comparison table for different user script engines.
 <td><a href="http://8-p.info/greasekit/">GreaseKit</a></td>
 <td><a href="http://www.chromium.org/developers/design-documents/user-scripts">Google Chrome</a></td>
 <td><a href="http://code.google.com/p/tampermonkey/">Tampermonkey</a></td>
-<td><a href="http://github.com/BlankCanvas/Script-Handler">Black Canvas</a></td>
+<td><a href="http://github.com/BlankCanvas/Script-Handler">Blank Canvas</a></td>
 <td><a href="https://bitbucket.org/os0x/ninjakit/src">NinjaKit</a></td>
 <td><a href="http://github.com/greasemonkey/greasemonkey">Greasemonkey</a></td>
 <td><a href="http://github.com/scriptish/scriptish">Scriptish</a></td>
@@ -519,6 +519,16 @@ A feature comparison table for different user script engines.
 <td></td>
 <td>0</td>
 <td>1</td>
+</tr>
+<tr>
+<td>GM_info</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
 </tr>
 <tr>
 <td colspan="8">&nbsp;</td>
