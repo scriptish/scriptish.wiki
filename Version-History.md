@@ -10,7 +10,15 @@
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.7...v0.1.8)
 
-* _TODO_
+* No longer supporting the old Fennec.  Native Fennec support is coming!
+* Links changed to the [Github issues tracker](https://github.com/scriptish/scriptish/issues)
+* Updates to support Firefox 16+ (`GM_xmlhttpRequest`, `GM_log`, etc.)
+* Opt-in synchronization of Scriptish preferences (via Firefox Sync)
+* Scripts created via "New User Script" will now be created as UTF-8.  This fixes non-ASCII characters not showing up properly.
+* Added `onprogress` support for [GM_xmlhttpRequest](/scriptish/scriptish/wiki/GM_xmlhttpRequest)
+* Added the `BaseURL` argument to [GM_safeHTMLParser](/scriptish/scriptish/wiki/GM_safeHTMLParser)
+* Localization updates
+* Various minor bug fixes
 
 ## 0.1.7
 
