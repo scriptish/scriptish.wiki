@@ -25,6 +25,102 @@ This step is the really painful part, especially for some scripts, so if you can
 Also you can open `prefs.js` with your favorite plain-text editor and do step 3.
 Namespace separator is `@` in scriptish and `/` in greasemonkey, thats why you need to replace it too.
 
+Here's a python 3 program to automate the conversion, put prefs.js and scriptish-config.json in the same directory as the script
+
+
+    import json
+    import re
+    from bisect import bisect_left
+    
+    def anyStartsWith(word_fragment,wordlist):
+        '''
+        assumes that wordlist is sorted
+        '''
+        try:
+            closest=wordlist[bisect_left(wordlist, word_fragment)-1]
+            if word_fragment.startswith(closest):
+                return closest
+        except IndexError:
+            #word_fragment is greater than all entries in wordlist
+            return None
+    
+    
+    class KeyConverter:
+        def __init__(self):
+            self.gmScriptInfos=self.getGMScriptInfos()
+            self.gmAddonId='extensions.greasemonkey.scriptvals'
+            self.scriptishAddonId='extensions.scriptish.scriptvals'
+    
+        def getGMScriptInfos(self):
+            '''
+            returns:
+                {scriptId: (namespace,name)}
+            '''
+            scriptInfos={}
+            scriptishConfig=json.load(open('scriptish-config.json','r'))
+            for script in scriptishConfig['scripts']:
+                namespace=script['namespace']
+                name=script['name']
+                scriptInfos[namespace+'/'+name]=(namespace,name)
+            #make sure there are no namespace ambiguity, by checking if one namespace can be the substring of another
+            #using pairs as an algorithm is incorrect, consider ['a','ab','ac']
+            startsWithList=scriptInfos.keys()
+            for scriptId in startsWithList:
+                curStartsWithList=set(startsWithList)
+                curStartsWithList.remove(scriptId)
+                curStartsWithList=sorted(curStartsWithList)
+                closest=anyStartsWith(scriptId,curStartsWithList)
+                if closest is not None:
+                    raise Exception('scriptId {!r} starts with scriptId {!r}'.format(scriptId,closest))
+            return scriptInfos
+        
+        def convertKey(self,key):
+            #urls might have more than 1 part, but this doesn't affect anything
+            fragment=key[len(self.gmAddonId)+1:]
+            
+            #greasemonkey allows '.', and '/' in GM_setValue, and also allows them in the namespace & script names, so there is no way to no where the namespace ends
+            #    without getting the script ids
+            startsWithList=sorted(self.gmScriptInfos.keys())
+            scriptId=anyStartsWith(fragment,startsWithList)
+            if scriptId is None:
+                raise ValueError('script with key {!r} does\'nt exist'.format(key))
+            scriptKey=fragment[len(scriptId)+1:]
+            namespace,name=self.gmScriptInfos[scriptId]
+            
+            #remove special chars from namespace, see extensions/modules/script/script.js > nonIdChars
+            nonIdChars=r'[^\w@\.\-_]+'
+            namespace=re.sub(nonIdChars,'',namespace)
+            name=re.sub(nonIdChars,'',name)
+            scriptId='@'.join((name,namespace))
+            
+            return '.'.join([self.scriptishAddonId,scriptId,scriptKey])
+    
+    
+    def main():
+        keyConverter=KeyConverter()
+        
+        sr=open('prefs.js','rb')
+        outSr=open('prefs.out.js','wb')
+        for line in sr.readlines():
+            line=line.decode()
+            if not line.startswith('user_pref('):
+                outSr.write(line.encode())
+            else:
+                startIndex=len('user_pref(')
+                endIndex=line.rindex(');')
+                key,value=json.loads('['+line[startIndex:endIndex]+']')
+                if key.startswith(keyConverter.gmAddonId+'.'):
+                    try:
+                        key=keyConverter.convertKey(key)
+                    except ValueError as e:
+                        print(e)
+                line=json.dumps([key,value])[1:-1]
+                outSr.write(('user_pref('+line+');\r\n').encode())
+            
+            
+    if __name__=='__main__':
+        main()
+
 <br />
 
 ***
