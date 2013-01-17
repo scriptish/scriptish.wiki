@@ -75,7 +75,6 @@ Here's a python 3 program to automate the conversion, put prefs.js and scriptish
             return scriptInfos
         
         def convertKey(self,key):
-            #urls might have more than 1 part, but this doesn't affect anything
             fragment=key[len(self.gmAddonId)+1:]
             
             #greasemonkey allows '.', and '/' in GM_setValue, and also allows them in the namespace & script names, so there is no way to no where the namespace ends
