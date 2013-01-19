@@ -1,7 +1,5 @@
 Until a better solution is created, you will have to manually transfer your user scripts from Greasemonkey to Scriptish.
 
-The hardest part will be transferring settings associated with your scripts.
-
 ## Step One: Move scripts to "scriptish_scripts" folder
 
 1. [Find your profile folder](http://kb.mozillazine.org/Profile_folder). You should see a folder named `gm_scripts`, containing all the user scripts installed that you had installed for Greasemonkey. 
@@ -27,7 +25,7 @@ Namespace separator is `@` in scriptish and `/` in greasemonkey, thats why you n
 
 Here's a python 3 program to automate the conversion, put prefs.js and scriptish-config.json in the same directory as the script
 
-
+    #by smk
     import json
     import re
     from bisect import bisect_left
