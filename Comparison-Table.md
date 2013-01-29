@@ -535,3 +535,8 @@ A feature comparison table for different user script engines.
 </tr>
 </tbody>
 </table>
+
+The information on this page can be more readily absorbed with a splash of color:
+
+    javascript: (function(){ [].forEach.call($("td"), function(td){ var txt=td.textContent; td.style.backgroundColor=(txt=="1"?"#66ff66":txt=="0"?"#ff6666":txt=="~1"?"#ffff66":"");  }); })(); (void 0);
+
