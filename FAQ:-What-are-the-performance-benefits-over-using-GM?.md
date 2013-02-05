@@ -17,11 +17,11 @@ This is a list of performance gains of Scriptish over Greasemonkey.
 2. `GM_` API resources are not created until they are needed.
 3. User scripts are not wrapped by default.
 4. The code to utilize the Firebug console has been greatly reduced.
-5. Scripts have greater control over when they load through the use of the `@run-at` and `@delay` [[metadata block|Manual:-Metadata-Block]] headers.
+5. Scripts have greater control over when they load through the use of the advanced `@run-at` and `@delay` [[metadata block|Manual:-Metadata-Block]] headers.
 
 ## Startup Performance
 1. Scriptish does not use a start-up listener.  Greasemonkey, however, utilizes a start-up listener which has to load an instance of each of its XPCOM component helpers.
 3. Conditional logic for Greasemonkey version changes has been removed.
 
 ## Add-ons Manager
-1. Greasemonkey provides a "sort by execution order" option since it does not yet support `@run-at`, which renders such a feature useless.  In order to support this sorting feature they must execute a good deal of code to add menu items, add the sort by option, and perform various other tasks which are unnecessary in Scriptish.
+1. Greasemonkey provides a "sort by execution order" option.  In order to support this sorting feature they must execute a good deal of code to add menu items, add the sort by option, and perform various other tasks which are unnecessary in Scriptish.
