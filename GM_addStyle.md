@@ -19,14 +19,6 @@ GM_addStyle("body { color: white; background-color: black; } img { border: 0; }"
 ```
 
 ```javascript
-GM_addStyle((<><![CDATA[
-  body { color: white; background-color: black }
-  img { border: 0 }
-  .footer {width:875px;}
-]]></>).toString());
-```
-
-```javascript
 // Append the style to the body element
 GM_addStyle("img { border: 2px solid #f00; }", document.body);
 ```
