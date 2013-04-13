@@ -1,561 +1,631 @@
 A feature comparison table for different user script engines.
 
 <table border="1">
-<thead>
-<tr>
-<td>Feature</td>
-<td>Safari</td>
-<td colspan="4">Google Chrome</td>
-<td colspan="2">Firefox</td>
-</tr>
-</thead>
-<tfoot>
-<tr>
-<td>Total</td>
-<td>7/49</td>
-<td>10/49</td>
-<td>31/49</td>
-<td>18/49</td>
-<td>-/49</td>
-<td>23/49</td>
-<td>47/49</td>
-</tr>
-</tfoot>
-<tbody>
-<tr>
-<td>&nbsp;</td>
-<td><a href="http://8-p.info/greasekit/">GreaseKit</a></td>
-<td><a href="http://www.chromium.org/developers/design-documents/user-scripts">Google Chrome</a></td>
-<td><a href="http://code.google.com/p/tampermonkey/">Tampermonkey</a></td>
-<td><a href="http://github.com/BlankCanvas/Script-Handler">Blank Canvas</a></td>
-<td><a href="https://bitbucket.org/os0x/ninjakit/src">NinjaKit</a></td>
-<td><a href="http://github.com/greasemonkey/greasemonkey">Greasemonkey</a></td>
-<td><a href="http://github.com/scriptish/scriptish">Scriptish</a></td>
-</tr>
-<tr>
-<td colspan="8">Metadata</td>
-</tr>
-<tr>
-<td>@id</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@name</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@namespace</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@author</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@developer</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@contributor</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@version</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@description</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@homepage(URL)?</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@website</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@updateURL</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@icon(URL)?</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@icon64(URL)?</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@screenshot</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@grant</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>0</td>
-</tr>
-<tr>
-<td>@run-at</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@priority</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@domain</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@include</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@match</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@exclude</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@delay</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@resource</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>~1</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@require</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@jsversion</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@noframes</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>@unwrap</td>
-<td>0</td>
-<td>X</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>X</td>
-</tr>
-<tr>
-<td colspan="8">GM_API</td>
-</tr>
-<tr>
-<td>GM_deleteValue</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_getValue</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_listValues</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_setValue</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_getResourceText</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_getResourceURL</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>~1</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_worker</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>0</td>
-</tr>
-<tr>
-<td>GM_log</td>
-<td>1</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_notification</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_openInTab</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_registerMenuCommand</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_enableMenuCommand</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_disableMenuCommand</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_unregisterMenuCommand</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_setClipboard</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_xmlhttpRequest</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_addStyle</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_safeHTMLParser</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_xpath</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_getMetadata</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_cryptoHash</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_generateUUID</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>&nbsp;</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>GM_info</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-</tr>
-<tr>
-<td colspan="8">Other</td>
-</tr>
-<tr>
-<td>unsafeWindow</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>1</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td colspan="8">&nbsp;</td>
-</tr>
-</tbody>
+	<thead>
+		<tr>
+			<td>Feature</td>
+			<td>Opera</td>
+			<td>Safari</td>
+			<td colspan="4">Google Chrome</td>
+			<td colspan="2">Firefox</td>
+		</tr>
+	</thead>
+	<tfoot>
+		<tr>
+			<td>Total</td>
+			<td>26/50</td>
+			<td>7/50</td>
+			<td>10/50</td>
+			<td>31/50</td>
+			<td>18/50</td>
+			<td>-/50</td>
+			<td>24/50</td>
+			<td>47/50</td>
+		</tr>
+	</tfoot>
+	<tbody>
+		<tr>
+			<td>&nbsp;</td>
+			<td>
+			<p><a href="https://github.com/gera2ld/Violentmonkey">Violent</a><a href="https://github.com/gera2ld/Violentmonkey">-monkey</a></p>
+			</td>
+			<td><a href="http://8-p.info/greasekit/">GreaseKit</a></td>
+			<td><a href="http://www.chromium.org/developers/design-documents/user-scripts">Google Chrome</a></td>
+			<td><a href="http://code.google.com/p/tampermonkey/">Tamper-monkey</a></td>
+			<td><a href="http://github.com/BlankCanvas/Script-Handler">Blank Canvas</a></td>
+			<td><a href="https://bitbucket.org/os0x/ninjakit/src">NinjaKit</a></td>
+			<td><a href="http://github.com/greasemonkey/greasemonkey">Grease-monkey</a></td>
+			<td><a href="http://github.com/scriptish/scriptish">Scriptish</a></td>
+		</tr>
+		<tr>
+			<td colspan="9">Metadata</td>
+		</tr>
+		<tr>
+			<td>@id</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@name</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@namespace</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@author</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@developer</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@contributor</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@version</td>
+			<td>1</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@description</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@homepage(URL)?</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@website</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@updateURL</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@downloadURL</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>@icon(URL)?</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@icon64(URL)?</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@screenshot</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@grant</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>@run-at</td>
+			<td>1</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@priority</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@domain</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@include</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@match</td>
+			<td>1</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@exclude</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@delay</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@resource</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>~1</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@require</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@jsversion</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@noframes</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@unwrap</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>X</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>X</td>
+		</tr>
+		<tr>
+			<td colspan="9">GM_API</td>
+		</tr>
+		<tr>
+			<td>GM_deleteValue</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_getValue</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_listValues</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_setValue</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_getResourceText</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_getResourceURL</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>~1</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_worker</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>GM_log</td>
+			<td>1</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_notification</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_openInTab</td>
+			<td>1?</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_registerMenuCommand</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_enableMenuCommand</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_disableMenuCommand</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_unregisterMenuCommand</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_setClipboard</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_xmlhttpRequest</td>
+			<td>~1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_addStyle</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_safeHTMLParser</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_xpath</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_getMetadata</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_cryptoHash</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_generateUUID</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_info</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td colspan="9">Other</td>
+		</tr>
+		<tr>
+			<td>unsafeWindow</td>
+			<td>1?</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>1</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td colspan="9">&nbsp;</td>
+		</tr>
+	</tbody>
 </table>
+
+
+
 
 
 The information on this page can be more readily absorbed with a splash of color:
