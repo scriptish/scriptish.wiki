@@ -25,6 +25,7 @@ A single object with properties defining the request behavior.
 * `String` **data:** _Optional._  Content to send as the body of the request.
 * `Object` **headers:** _Optional._  An object containing headers to be sent as part of the request.
 * `Boolean` **binary:** _Optional._  Forces the request to send `data` as binary.  Defaults to `false`.
+* `Boolean` **makePrivate:** _Optional._  Forces the request to be a private request (same as initiated from a private window). **(0.1.9+)**
 * `Boolean` **mozBackgroundRequest:** _Optional._  If `true` security dialogs will not be shown, and the request will fail.  Defaults to `true`.
 * `String` **user:** _Optional._  The user name to use for authentication purposes.  Defaults to the empty string `""`.
 * `String` **password:** _Optional._  The password to use for authentication purposes.  Defaults to the empty string `""`.
