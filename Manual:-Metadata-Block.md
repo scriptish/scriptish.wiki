@@ -351,7 +351,7 @@ GM_addStyle(GM_getResourceText('css'))
 
 <br />
 
-### @css (New is Scriptish!)
+### @css <small>*(new in Scriptish!)*</small>
 
 Each `@css` file referred to is downloaded and stored with the userscript on the hard drive and is automatically applied to pages that the userscript is applied to.  This makes writing css easier, separates css
 from javascript making both easier to read, and renders `GM_addStyle` and using [Stylish](https://addons.mozilla.org/firefox/addon/stylish/) in combination with Scriptish userscripts fairly redundant.
