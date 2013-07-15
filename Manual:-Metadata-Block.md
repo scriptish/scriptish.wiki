@@ -322,18 +322,30 @@ Specifies a delay, in milliseconds, before the user script is ran.
 
 The resourceName value (see example below) must comply with JavaScript identifier restrictions.  Each @resource must have a unique name.
 
-Each @resource is downloaded during the user script installation and stored on the user's hard drive in the same folder as the script. The @resource URL may be relative to the user script's download location.
+Each `@resource` is downloaded during the user script installation and stored on the user's hard drive in the same folder as the script. The @resource URL may be relative to the user script's download location.
 
 ```javascript
 // @resource resourceName http://www.example.com/example.png
 // @resource resourceName2 /example2.png
+// @resource css /styles.css
+```
+
+#### Example
+
+```javascript
+GM_addStyle(GM_getResourceText('css'))
 ```
 
 <br />
 
+### @css
+
+Each `@css` file referred to is downloaded and stored with the userscript on the hard drive and is automatically applied to pages that the userscript is applied to.  This makes writing css easier, separates css
+from javascript making both easier to read, and renders `GM_addStyle` and Stylish fairly redundant.
+
 ### @require
 
-Each @require is downloaded during the user script installation and stored on the user's hard drive in the same folder as the script. The @require URL may be relative to the user script's download location.
+Each `@require` is downloaded during the user script installation and stored on the hard drive in the same folder as the script. The @require URL may be relative to the user script's download location.
 
 ```javascript
 // @require http://www.someplace.com/tools.js
