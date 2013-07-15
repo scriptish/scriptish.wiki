@@ -48,6 +48,16 @@ This is used by other user script engines, in combination with @name, to create 
 // @namespace http://someplace.com
 ```
 
+### @grant
+
+This is used to grant access to `GM_` APIs, if you do not request access to an API then you will not get it.
+
+```javascript
+// @grant GM_setClipboard
+```
+
+<br/>
+
 <br />
 
 ### @author
@@ -55,7 +65,7 @@ This is used by other user script engines, in combination with @name, to create 
 The original author of the user script, preferably with an e-mail address.
 
 ```javascript
-// @author Erik Vergobbi Vold <erikvvold@gmail.com> http://erikvold.com/
+// @author Erik Vold <evold@mozilla.com> http://work.erikvold.com/
 ```
 
 **Note:**  We strongly recommend you use the format below, as it allows Scriptish to provide a better experience when presenting your user script in the Firefox Add-ons Manager.
