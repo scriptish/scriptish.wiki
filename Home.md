@@ -7,7 +7,7 @@ Scriptish is a fork of Greasemonkey, which is a Firefox extension and the first 
 * Everything [Greasemonkey](http://github.com/greasemonkey/greasemonkey) offers (which is actually useful)
 * Supports Firefox, Seamonkey, and Fennec
 * Supports the `@match` metadata specified by [Google Chrome](http://www.chromium.org/developers/design-documents/user-scripts)
-* **New [[metadata @keys|Manual: Metadata Block]]**, such as: `@delay`, `@domain`, `@homepage`, `@contributionURL`, `@jsversion`,  `@noframes`, `@priority`, `@run-at`, `@screenshot`, `@updateURL`, and many more.
+* **New [[metadata @keys|Manual: Metadata Block]]**, such as: `@delay`, `@domain`, `@homepage`, `@contributionURL`, `@jsversion`,  `@noframes`, `@priority`, `@run-at`, `@screenshot`, `@updateURL`, `@css`, and many more.
 * **Updating**: User scripts can be updated in Scriptish using `@updateURL`
 * **New [[APIs|Manual:-API]]**, such as: [[GM_xpath]], [[GM_notification]], [[GM_unregisterMenuCommand]], [[GM_enableMenuCommand]], [[GM_disableMenuCommand]], [[GM_cryptoHash]], [[GM_generateUUID]], [[GM_safeHTMLParser]], and [[GM_setClipboard]]
 * [**Performance**](/scriptish/scriptish/wiki/FAQ%3A-What-are-the-performance-benefits-over-using-GM%3F): A faster, cleaner code base which takes advantage of all that Firefox 4 has to offer
