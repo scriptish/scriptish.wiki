@@ -214,7 +214,7 @@ A feature comparison table for different user script engines.
 			<td>0</td>
 			<td>&nbsp;</td>
 			<td>1</td>
-			<td>0</td>
+			<td>1</td>
 		</tr>
 		<tr>
 			<td>@run-at</td>
@@ -235,6 +235,17 @@ A feature comparison table for different user script engines.
 			<td>0</td>
 			<td>0</td>
 			<td>&nbsp;</td>
+			<td>0</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>@css</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
 			<td>0</td>
 			<td>1</td>
 		</tr>
@@ -346,7 +357,7 @@ A feature comparison table for different user script engines.
 			<td>0</td>
 			<td>&nbsp;</td>
 			<td>1</td>
-			<td>X</td>
+			<td>1*</td>
 		</tr>
 		<tr>
 			<td colspan="9">GM_API</td>
@@ -616,7 +627,7 @@ A feature comparison table for different user script engines.
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
 			<td>1</td>
-			<td>&nbsp;</td>
+			<td>1</td>
 		</tr>
 		<tr>
 			<td colspan="9">&nbsp;</td>
