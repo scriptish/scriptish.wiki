@@ -49,5 +49,3 @@ Scriptish is a fork of Greasemonkey, which is a Firefox extension and the first 
 * [Blog](http://scriptish.org/blog)
 * [Addons.Mozilla.Org (AMO)](https://addons.mozilla.org/firefox/addon/scriptish)
 * [Userscripts](http://userscripts.org)
-* [Issues](http://scriptish.lighthouseapp.com/projects/83146-firefox-extension/)
-* [Google Group](http://groups.google.com/group/scriptish)
