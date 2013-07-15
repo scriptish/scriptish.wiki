@@ -47,6 +47,7 @@ This is used by other user script engines, in combination with @name, to create 
 ```javascript
 // @namespace http://someplace.com
 ```
+<br/>
 
 ### @grant
 
