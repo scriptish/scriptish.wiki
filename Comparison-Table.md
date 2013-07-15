@@ -13,14 +13,14 @@ A feature comparison table for different user script engines.
 	<tfoot>
 		<tr>
 			<td>Total</td>
-			<td>26/50</td>
-			<td>7/50</td>
-			<td>10/50</td>
-			<td>31/50</td>
-			<td>18/50</td>
-			<td>-/50</td>
-			<td>25/50</td>
-			<td>47/50</td>
+			<td>26/51</td>
+			<td>7/51</td>
+			<td>10/51</td>
+			<td>31/51</td>
+			<td>18/51</td>
+			<td>-/51</td>
+			<td>25/51</td>
+			<td>49/51</td>
 		</tr>
 	</tfoot>
 	<tbody>
@@ -170,7 +170,7 @@ A feature comparison table for different user script engines.
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
 			<td>1</td>
-			<td>0</td>
+			<td>1</td>
 		</tr>
 		<tr>
 			<td>@icon(URL)?</td>
