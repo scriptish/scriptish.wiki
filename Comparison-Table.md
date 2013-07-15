@@ -38,7 +38,7 @@ A feature comparison table for different user script engines.
 			<td><a href="http://github.com/scriptish/scriptish">Scriptish</a></td>
 		</tr>
 		<tr>
-			<td colspan="9">Metadata</td>
+			<td colspan="9"><b>Metadata</b></td>
 		</tr>
 		<tr>
 			<td>@id</td>
@@ -360,7 +360,7 @@ A feature comparison table for different user script engines.
 			<td>1*</td>
 		</tr>
 		<tr>
-			<td colspan="9">GM_API</td>
+			<td colspan="9"><b>GM_API</b></td>
 		</tr>
 		<tr>
 			<td>GM_deleteValue</td>
@@ -616,7 +616,7 @@ A feature comparison table for different user script engines.
 			<td>0</td>
 		</tr>
 		<tr>
-			<td colspan="9">Other</td>
+			<td colspan="9"><b>Other</b></td>
 		</tr>
 		<tr>
 			<td>unsafeWindow</td>
