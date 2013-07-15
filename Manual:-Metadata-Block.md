@@ -343,6 +343,8 @@ GM_addStyle(GM_getResourceText('css'))
 Each `@css` file referred to is downloaded and stored with the userscript on the hard drive and is automatically applied to pages that the userscript is applied to.  This makes writing css easier, separates css
 from javascript making both easier to read, and renders `GM_addStyle` and Stylish fairly redundant.
 
+<br/>
+
 ### @require
 
 Each `@require` is downloaded during the user script installation and stored on the hard drive in the same folder as the script. The @require URL may be relative to the user script's download location.
