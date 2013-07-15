@@ -1,8 +1,13 @@
 # Version History
 
-## 0.1.11 (coming soon!)
+## 0.1.12 (coming soon!)
 
-[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.10...master)
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.11...master)
+
+
+## 0.1.11
+
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.10...v0.1.11)
 
 
 ## 0.1.10
