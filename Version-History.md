@@ -9,6 +9,9 @@
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.10...v0.1.11)
 
+* Right-clicks on the Scriptish icon will no longer be blocked/handled
+* Middle-clicks on the Scriptish icon will open the User Scripts manager
+* Fixes for icon glitching
 
 ## 0.1.10
 
