@@ -14,6 +14,7 @@ Optional.  The type of data to copy to the clipboard.  The following types are s
 
 * `text`:  Only the `data` string will be copied to the clipboard.  This is the default data type for `GM_setClipboard`.
 * `html`:  Both the text and HTML representation of the data will be copied to the clipboard.  See the example below.
+* `image`:  Copies an image to the clipbard.  (TODO: update this)
 
 ## Returns
 
