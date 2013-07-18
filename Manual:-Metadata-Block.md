@@ -10,7 +10,7 @@ The metadata block of a user script must have the following format:
 
 It must use line comments `//` and not block comments `/* */`.  If a key has multiple values, those values must be space-separated.  The metadata block must be within the `// ==UserScript==` starting line and the `// ==/UserScript==` ending line.
 
-**Note:** You can access your script's metadata at runtime with the [[GM_getMetadata]] API.
+**Note:** You can access your script's metadata at runtime with the [[GM_getMetadata]] function.
 
 ## Keys
 
@@ -53,12 +53,15 @@ This is used by other user script engines, in combination with @name, to create 
 
 ### @grant
 
-This is used to grant access to `GM_` APIs, if you do not request access to an API then you will not get it.
+This is used to grant access to `GM_` functions.  If you do not request access to a specific `GM_` function (e.g. `GM_getValue`) then it will not be available to your userscript.
 
 ```javascript
 // @grant GM_setClipboard
+// @grant GM_getValue
+// @grant GM_setValue
 ```
 
+**Note:**  As in the example above, you must specify a single `GM_` function per `@grant` line.
 <br/>
 
 <br />
