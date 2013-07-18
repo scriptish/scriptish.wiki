@@ -44,7 +44,7 @@ The name of a user script.  This is displayed to users in the Scriptish toolbar 
 
 ### @namespace
 
-This is used by other user script engines, in combination with @name, to create a unique identifier.  Since Scriptish uses @id this is not currently used, but is still suggested as a possible way to group user scripts.
+This is used by other user script engines, in combination with @name, to create a unique identifier.  Since Scriptish uses `@id` this is not currently used, but is still suggested as a possible way to group user scripts.
 
 ```javascript
 // @namespace http://someplace.com
@@ -190,7 +190,7 @@ A 64px icon URL for the user script.  This is displayed to the user in a user sc
 
 ### @screenshot <small>*(new in Scriptish!)*</small>
 
-A screenshot URL for the user script.  Multiple @screenshot keys are allowed.  The image may be of any type that you could use on a website. You may also, optionally, provide a thumbnail version of the image as @screenshot's second value.
+A screenshot URL for the user script.  Multiple `@screenshot` keys are allowed.  The image may be of any type that you could use on a website. You may also, optionally, provide a thumbnail version of the image as `@screenshot`'s second value.
 
 ```javascript
 // @screenshot http://something.com/some/path/img.jpg http://something.com/some/path/thumb.jpg
@@ -224,7 +224,7 @@ A suggested contribution amount.  If `@contributionURL` is set, this will be dis
 <br/>
 ### @domain <small>*(new in Scriptish!)*</small>
 
-Describes the domain name(s) a user script is allowed to run on and access through [GM_xmlhttpRequest](http://wiki.greasespot.net/GM_xmlhttpRequest). If @domain is not defined, it is assumed the user script needs access to all domains.  Multiple @domain keys are allowed.
+Describes the domain name(s) a user script is allowed to run on and access through [GM_xmlhttpRequest](https://github.com/scriptish/scriptish/wiki/GM_xmlhttpRequest). If `@domain` is not defined, it is assumed the user script needs access to all domains.  Multiple `@domain` keys are allowed.
 
 **Note:** Explicitly stating the domain name(s) your user script needs to access is highly recommended, since it will provide your users with a better understanding of your script.
 
@@ -237,7 +237,7 @@ Describes the domain name(s) a user script is allowed to run on and access throu
 
 ### @include
 
-Describes the URL range on which the user script should run.  Multiple @include keys are allowed.
+Describes the URL range on which the user script should run.  Multiple `@include` keys are allowed.
 
 ```javascript
 // @include http://www.example.com/*
@@ -255,7 +255,7 @@ Describes the URL range on which the user script should run.  Multiple @include 
 
 ### @match
 
-This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of @include.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
+This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of `@include`.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
 
 ```javascript
 // @match http://*
@@ -267,7 +267,7 @@ This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/
 
 ### @exclude
 
-Describes the URL range to exclude (even if the page is @include'd).  The value format is the same as @include.
+Describes the URL range to exclude (even if the page is `@include`'d).  The value format is the same as @include.
 
 <br />
 
@@ -287,7 +287,7 @@ Runs a script at the start of a page's life cycle.
 
 #### DOM Ready Injection
 
-Runs a script when the `DOMContentLoaded ` event fires.
+Runs a script when the `DOMContentLoaded` event fires.
 
 ```javascript
 // @run-at document-end
@@ -336,9 +336,9 @@ Specifies a delay, in milliseconds, before the user script is ran.
 
 ### @resource
 
-The resourceName value (see example below) must comply with JavaScript identifier restrictions.  Each @resource must have a unique name.
+The resourceName value (see example below) must comply with JavaScript identifier restrictions.  Each `@resource` must have a unique name.
 
-Each `@resource` is downloaded during the user script installation and stored on the user's hard drive in the same folder as the script. The @resource URL may be relative to the user script's download location.
+Each `@resource` is downloaded during the user script installation and stored on the user's hard drive in the same folder as the script. The `@resource` URL may be relative to the user script's download location.
 
 ```javascript
 // @resource resourceName http://www.example.com/example.png
@@ -356,14 +356,14 @@ GM_addStyle(GM_getResourceText('css'))
 
 ### @css <small>*(new in Scriptish!)*</small>
 
-Each `@css` file referred to is downloaded and stored with the userscript on the hard drive and is automatically applied to pages that the userscript is applied to.  This makes writing css easier, separates css
-from javascript making both easier to read, and renders `GM_addStyle` and using [Stylish](https://addons.mozilla.org/firefox/addon/stylish/) in combination with Scriptish userscripts fairly redundant.
+Each `@css` file referenced is downloaded and stored with the userscript on the hard drive, and is automatically applied to pages the userscript executes against.  This makes writing CSS easier, separates CSS
+from JavaScript (making both easier to read), and renders `GM_addStyle` and use of [Stylish](https://addons.mozilla.org/firefox/addon/stylish/) in combination with Scriptish userscripts fairly redundant.
 
 <br/>
 
 ### @require
 
-Each `@require` is downloaded during the user script installation and stored on the hard drive in the same folder as the script. The @require URL may be relative to the user script's download location.
+Each `@require` is downloaded during the user script installation and stored on the hard drive in the same folder as the script. The `@require` URL may be relative to the user script's download location.
 
 ```javascript
 // @require http://www.someplace.com/tools.js
@@ -374,7 +374,7 @@ Each `@require` is downloaded during the user script installation and stored on 
 
 ### @jsversion <small>*(new in Scriptish!)*</small>
 
-Specifies the version of JavaScript the user script was built to work on and, if supported, will be run on.  If the @jsversion provided is not acceptable the default (the highest version supported by the user's browser) will be used.
+Specifies the version of JavaScript the user script was built to work on and, if supported, will be run on.  If the `@jsversion` provided is not acceptable the default (the highest version supported by the user's browser) will be used.
 
 ```javascript
 // @jsversion 1.8
@@ -385,7 +385,7 @@ Specifies the version of JavaScript the user script was built to work on and, if
 
 If this key exists the user script will not run in iframes.
 
-No value should be given for @noframes.  If a value is provided the line will be ignored.
+No value should be given for `@noframes`.  If a value is provided the line will be ignored.
 
 ```javascript
 // @noframes
