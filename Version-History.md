@@ -14,7 +14,9 @@
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.9...v0.1.10)
 
-
+* Properly handle redirects in script dependencies
+* Clicking the Scriptish icon will now always open the menu
+* Fixes for use of the Add-on SDK
 
 
 ## 0.1.9
