@@ -21,6 +21,14 @@
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.8...v0.1.9)
 
+* Added [[GM_watchValue]] and [[GM_unwatchValue]]
+* [[GM_setClipboard]] now supports the image type
+* Using sandboxPrototype to construct sandboxes for compatibility with new Firefox versions
+* Added `makePrivate` option for [[GM_xmlhttpRequest]]
+* Not recording download URLs in Private Browsing mode
+* Fixed about:scriptish author parsing
+* No longer supporting Firefox 14 and below
+* Localization updates
 
 
 ## 0.1.8
