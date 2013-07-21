@@ -51,7 +51,7 @@ This is used by other user script engines, in combination with @name, to create 
 ```
 <br/>
 
-### @grant
+### @grant <small>*(improved in Scriptish!)*</small>
 
 This is used to grant access to `GM_` functions.  If you do not request access to a specific `GM_` function (e.g. `GM_getValue`) then it will not be available to your userscript.
 
@@ -61,10 +61,13 @@ This is used to grant access to `GM_` functions.  If you do not request access t
 // @grant GM_setValue
 ```
 
-**Note:**  As in the example above, you must specify a single `GM_` function per `@grant` line.
-<br/>
+**Note:**  In Scriptish (currently not supported by Greasemonkey) you may specify multiple `GM_` functions per `@grant` line.  For example, you could use the following single line to replace the lines above:
 
-<br />
+```javascript
+// @grant GM_setClipboard GM_getValue GM_setValue
+```
+
+<br/>
 
 ### @author
 
