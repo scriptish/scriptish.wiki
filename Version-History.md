@@ -4,6 +4,14 @@
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.11...master)
 
+* #94 Supporting Per-Window Private Browsing
+* #13 Implementing `@grant`
+* #80 Automatically generating a new script id when creating new scripts.
+* #70 Implementing `@css`
+* #125 Implementing `@downloadURL`
+* #129 When a new script is installed the door hanger notification will take you to the userscript's detail page, instead of the userscripts management page.
+* #134 Adding the Toolbar button to the nav-bar by default now.
+* #113 Inverting the Toolbar button's menu for nav-bar placement.
 
 ## 0.1.11
 
