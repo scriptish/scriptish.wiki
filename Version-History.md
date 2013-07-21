@@ -46,8 +46,6 @@
 
 ## 0.1.8
 
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.8.xpi)
-
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.7...v0.1.8)
 
 * No longer supporting the old Fennec.  Native Fennec support is coming!
@@ -63,8 +61,6 @@
 
 ## 0.1.7
 
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.7.xpi)
-
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.6...v0.1.7)
 
 * Bug fixes
@@ -72,15 +68,11 @@
 
 ## 0.1.6
 
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.6.xpi)
-
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.5...v0.1.6)
 
 * Memory Leak fix for GM_registerMenuCommand
 
 ## 0.1.5
-
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.5.xpi)
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.4...v0.1.5)
 
@@ -103,8 +95,6 @@
 
 
 ## 0.1.4
-
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.4.xpi)
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.3...v0.1.4)
 
@@ -138,7 +128,6 @@
 * Various additions and improvements to existing localizations
 
 ## 0.1.3
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.3.xpi)
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.2...v0.1.3)
 
@@ -147,7 +136,6 @@
 * Updated the Japanese and Swedish localizations
 
 ## 0.1.2
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.2.xpi)
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.1...v0.1.2)
 
@@ -173,7 +161,6 @@
 * Added more tests to <a href="about:scriptish?test">about:scriptish?test</a> and the Mozmill suite
 
 ## 0.1.1
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.1.xpi)
 
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1...v0.1.1)
 
@@ -201,7 +188,6 @@
 * Significant improvements to config file saving... now much more reliable ([#320](http://scriptish.lighthouseapp.com/projects/83146/tickets/320))
 
 ## 0.1
-[Download](https://github.com/downloads/scriptish/scriptish/scriptish-0.1.xpi)
 
 * Use JavaScript Modules
 * Supporting Seamonkey ([#52](http://scriptish.lighthouseapp.com/projects/83146/tickets/52))
