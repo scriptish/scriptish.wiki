@@ -5,7 +5,7 @@
 
 ## Restrictions
 
-`GM_xmlhttpRequest` restricts access to the `http`, `https`, and `ftp` protocols.
+`GM_xmlhttpRequest` restricts access to the `http`, `https`, `ftp`, `data`, `blob`, and `moz-blob` protocols.
 
 If a script uses one or more `@domain`s then the `GM_xmlhttpRequest` api will be restricted to those domains.
 
