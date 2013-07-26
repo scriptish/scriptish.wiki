@@ -4,7 +4,7 @@
 
 ## Arguments
 
-### `Object` obj
+### `Object` options
 
 A single object with properties defining the behavior of `GM_xpath`.
 
@@ -21,6 +21,10 @@ A single object with properties defining the behavior of `GM_xpath`.
 
 **Note:** If `obj.node` is "falsy" (`null`, `undefined`, etc.), Scriptish will use `document` as the context node.
 
+#### Alternate Usage
+
+If you pass a `string` as the argument for `GM_xpath` then it will be used as the `option.path` with all of the defaults mentioned above.
+
 ## Returns
 
 ### `DOMNode` node
@@ -34,6 +38,17 @@ A single DOM node matching the XPath any expression, or `null` if no match was f
 An array of DOM nodes matching the XPath expression(s), or an empty array `[]` if no match was found.
 
 ## Examples
+
+```javascript
+// Gets the first anchor found in the page, and logs its `href` attribute.
+var anchor = GM_xpath("//a");
+
+if (anchor) {
+  GM_log("The first anchor's `href` attribute is: " + anchor.getAttribute("href"));
+} else {
+  GM_log("No anchors were found!");
+}
+```
 
 ```javascript
 // Gets the first anchor found in the page, and logs its `href` attribute.
