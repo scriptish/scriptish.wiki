@@ -59,7 +59,6 @@ compMgr.registerFactoryLocation(
 ## Symbols
 
 * Do not use braces or a return statement for functions, if it is not necessary.
-* Prefer double quotes, except when quoting double quotes.
 * Braces on if/else statements are optional, unless some part of the `if..else if..else` statement uses braces, in which case all parts must.
 * When continuing a single statement across a line, operators should be at the beginning of the continued line, including the dot (scope resolution). Examples:
 
