@@ -2,6 +2,10 @@ This document describes the JavaScript style for the Scriptish Firefox extension
 
 This guide was forked from the [Greasemonkey's JavaScript Style Guide](http://greasemonkey.github.com/style.html).
 
+## CommonJS
+
+[For CommoonJS modules](https://github.com/scriptish/scriptish/tree/master/extension/modules/commonjs) use the [Addon SDK Style Guide](https://github.com/mozilla/addon-sdk/wiki/Coding-style-guide).
+
 ## Use .js instead of .jsm
 
 Some software doesn't recognize `.jsm` and the `m` is a useless extra character.
