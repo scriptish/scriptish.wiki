@@ -4,11 +4,11 @@ This guide was forked from the [Greasemonkey's JavaScript Style Guide](http://gr
 
 ## CommonJS
 
-[For CommoonJS modules](https://github.com/scriptish/scriptish/tree/master/extension/modules/commonjs) use the [Addon SDK Style Guide](https://github.com/mozilla/addon-sdk/wiki/Coding-style-guide).
+[For CommonJS modules](https://github.com/scriptish/scriptish/tree/master/extension/modules/commonjs) use the [Add-on SDK Style Guide](https://github.com/mozilla/addon-sdk/wiki/Coding-style-guide).
 
 ## Use .js instead of .jsm
 
-Some software doesn't recognize `.jsm` and the `m` is a useless extra character.
+Some software doesn't recognize `.jsm`, and the `m` is a useless extra character.
 
 ## Whitespace
 
@@ -141,7 +141,7 @@ This can be a common source of subtle bugs.
 
 ### Performance
 
-* Don't use forEach unless it's really useful in your use case, it's much slower than a normal `for(;;)` loop.
-* Use `Array.slice` when copying an array it's the quickest way.
+* Don't use `forEach` unless it is really useful in your use case, as it is much slower than a normal `for(;;)` loop.
+* Use `Array.slice` when copying an array as it's the quickest way.
 
 
