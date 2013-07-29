@@ -4,7 +4,7 @@ This guide was forked from the [Greasemonkey's JavaScript Style Guide](http://gr
 
 ## CommonJS
 
-[For CommonJS modules](https://github.com/scriptish/scriptish/tree/master/extension/modules/commonjs) use the [Add-on SDK Style Guide](https://github.com/mozilla/addon-sdk/wiki/Coding-style-guide).
+For [CommonJS modules](https://github.com/scriptish/scriptish/tree/master/extension/modules/commonjs) use the [Add-on SDK Style Guide](https://github.com/mozilla/addon-sdk/wiki/Coding-style-guide).
 
 ## Use .js instead of .jsm
 
@@ -30,7 +30,7 @@ else {
 
 <br/>
 
-Bad:
+**Bad:**
 
 ```javascript
 compMgr.registerFactoryLocation(CID,
@@ -41,14 +41,14 @@ compMgr.registerFactoryLocation(CID,
                                 type);
 ```
 
-Bad:
+**Bad:**
 
 ```javascript
 compMgr.registerFactoryLocation(CID, CLASSNAME, CONTRACTID, fileSpec,
     location, type);
 ```
 
-Good:
+**Good:**
 
 ```javascript
 compMgr.registerFactoryLocation(
@@ -143,5 +143,3 @@ This can be a common source of subtle bugs.
 
 * Don't use `forEach` unless it is really useful in your use case, as it is much slower than a normal `for(;;)` loop.
 * Use `Array.slice` when copying an array as it's the quickest way.
-
-
