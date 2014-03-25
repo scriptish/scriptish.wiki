@@ -258,7 +258,7 @@ Describes the URL range on which the user script should run.  Multiple `@include
 
 ### @match
 
-This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of `@include`.  See [Google Chrome's documentation on Match Patterns](http://code.google.com/chrome/extensions/match_patterns.html) for further details.
+This comes from [Google Chrome user scripts](http://dev.chromium.org/developers/design-documents/user-scripts), and is a stricter version of `@include`.  See [Google Chrome's documentation on Match Patterns](https://developer.chrome.com/extensions/match_patterns) for further details.
 
 ```javascript
 // @match http://*
