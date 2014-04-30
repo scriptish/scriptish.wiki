@@ -7,13 +7,22 @@
 [Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.11...v0.1.12)
 
 * #94 Supporting Per-Window Private Browsing
-* #13 Implementing `@grant`
+* #13 Support `@grant`
 * #80 Automatically generating a new script id when creating new scripts.
 * #70 Implementing `@css`
 * #125 Implementing `@downloadURL`
 * #129 When a new script is installed the door hanger notification will take you to the userscript's detail page, instead of the userscripts management page.
 * #134 Adding the Toolbar button to the nav-bar by default now.
 * #113 Inverting the Toolbar button's menu for nav-bar placement.
+* #129 Open the add-on details page when clicking 'Open Manager' in install door hanger
+* #23 Implementing @run-at document-complete
+* #16 window.document.documentElement DNE with @run-at document-start
+* #33 use the browser.tabs.loadInBackground pref as the default in GM_openInTab
+* #152 Adding "Report An Issue" menuitem to the toolbar button
+* #155 supporting string input for GM_xpath
+* #161 Force use of HTTPS on userscripts.org
+* #153 Making document-end the new default for new scripts created by Scriptish
+
 
 ## 0.1.11
 
