@@ -1,8 +1,10 @@
 # Version History
 
-## 0.1.12 (coming soon!)
+## 0.1.13 (coming soon!)
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.12...master)
 
-[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.11...master)
+## 0.1.12
+[Compare to previous version](https://github.com/scriptish/scriptish/compare/v0.1.11...v0.1.12)
 
 * #94 Supporting Per-Window Private Browsing
 * #13 Implementing `@grant`
