@@ -16,7 +16,7 @@ A feature comparison table for different user script engines.
 			<td>26/51</td>
 			<td>7/51</td>
 			<td>10/51</td>
-			<td>31/51</td>
+			<td>32/51</td>
 			<td>18/51</td>
 			<td>-/51</td>
 			<td>25/51</td>
@@ -455,7 +455,7 @@ A feature comparison table for different user script engines.
 			<td>&nbsp;</td>
 			<td>0</td>
 			<td>0</td>
-			<td>0</td>
+			<td>1</td>
 			<td>0</td>
 			<td>&nbsp;</td>
 			<td>0</td>
