@@ -13,25 +13,23 @@ A feature comparison table for different user script engines.
 	<tfoot>
 		<tr>
 			<td>Total</td>
-			<td>26/51</td>
-			<td>7/51</td>
-			<td>10/51</td>
-			<td>32/51</td>
-			<td>18/51</td>
-			<td>-/51</td>
-			<td>25/51</td>
-			<td>49/51</td>
+			<td>26/56</td>
+			<td>7/56</td>
+			<td>10/56</td>
+			<td>40/56</td>
+			<td>18/56</td>
+			<td>-/56</td>
+			<td>25/56</td>
+			<td>51/56</td>
 		</tr>
 	</tfoot>
 	<tbody>
 		<tr>
 			<td>&nbsp;</td>
-			<td>
-			<p><a href="https://github.com/gera2ld/Violentmonkey">Violent</a><a href="https://github.com/gera2ld/Violentmonkey">-monkey</a></p>
-			</td>
+			<td><a href="https://github.com/gera2ld/Violentmonkey">Violentmonkey</a></td>
 			<td><a href="http://8-p.info/greasekit/">GreaseKit</a></td>
 			<td><a href="http://www.chromium.org/developers/design-documents/user-scripts">Google Chrome</a></td>
-			<td><a href="http://code.google.com/p/tampermonkey/">Tamper-monkey</a></td>
+			<td><a href="http://tampermonkey.net/documentation.php">Tampermonkey</a></td>
 			<td><a href="http://github.com/BlankCanvas/Script-Handler">Blank Canvas</a></td>
 			<td><a href="https://bitbucket.org/os0x/ninjakit/src">NinjaKit</a></td>
 			<td><a href="http://github.com/greasemonkey/greasemonkey">Grease-monkey</a></td>
@@ -155,7 +153,7 @@ A feature comparison table for different user script engines.
 			<td>1</td>
 			<td>0</td>
 			<td>0</td>
-			<td>0</td>
+			<td>1</td>
 			<td>0</td>
 			<td>&nbsp;</td>
 			<td>0</td>
@@ -166,7 +164,7 @@ A feature comparison table for different user script engines.
 			<td>1</td>
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
-			<td>0</td>
+			<td>1</td>
 			<td>&nbsp;</td>
 			<td>&nbsp;</td>
 			<td>1</td>
@@ -210,7 +208,7 @@ A feature comparison table for different user script engines.
 			<td>&nbsp;</td>
 			<td>0</td>
 			<td>0</td>
-			<td>0</td>
+			<td>1</td>
 			<td>0</td>
 			<td>&nbsp;</td>
 			<td>1</td>
@@ -407,6 +405,28 @@ A feature comparison table for different user script engines.
 			<td>1</td>
 		</tr>
 		<tr>
+			<td>GM_addValueChangeListener</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>GM_removeValueChangeListener</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+		</tr>
+		<tr>
 			<td>GM_getResourceText</td>
 			<td>1</td>
 			<td>0</td>
@@ -510,7 +530,7 @@ A feature comparison table for different user script engines.
 			<td>&nbsp;</td>
 			<td>0</td>
 			<td>0</td>
-			<td>0</td>
+			<td>1</td>
 			<td>0</td>
 			<td>&nbsp;</td>
 			<td>0</td>
@@ -521,7 +541,7 @@ A feature comparison table for different user script engines.
 			<td>&nbsp;</td>
 			<td>0</td>
 			<td>0</td>
-			<td>0</td>
+			<td>1</td>
 			<td>0</td>
 			<td>&nbsp;</td>
 			<td>1</td>
@@ -581,6 +601,17 @@ A feature comparison table for different user script engines.
 			<td>&nbsp;</td>
 			<td>0</td>
 			<td>1</td>
+		</tr>
+		<tr>
+			<td>GM_download</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>1</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
+			<td>0</td>
 		</tr>
 		<tr>
 			<td>GM_cryptoHash</td>
