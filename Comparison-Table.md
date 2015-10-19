@@ -26,13 +26,13 @@ A feature comparison table for different user script engines.
 	<tbody>
 		<tr>
 			<td>&nbsp;</td>
-			<td><a href="https://github.com/gera2ld/Violentmonkey">Violentmonkey</a></td>
-			<td><a href="http://8-p.info/greasekit/">GreaseKit</a></td>
+			<td><a href="https://github.com/gera2ld/Violentmonkey">Violent&shy;monkey</a></td>
+			<td><a href="http://8-p.info/greasekit/">Grease&shy;Kit</a></td>
 			<td><a href="http://www.chromium.org/developers/design-documents/user-scripts">Google Chrome</a></td>
-			<td><a href="http://tampermonkey.net/documentation.php">Tampermonkey</a></td>
+			<td><a href="http://tampermonkey.net/documentation.php">Tamper&shy;monkey</a></td>
 			<td><a href="http://github.com/BlankCanvas/Script-Handler">Blank Canvas</a></td>
-			<td><a href="https://bitbucket.org/os0x/ninjakit/src">NinjaKit</a></td>
-			<td><a href="http://github.com/greasemonkey/greasemonkey">Grease-monkey</a></td>
+			<td><a href="https://bitbucket.org/os0x/ninjakit/src">Ninja&shy;Kit</a></td>
+			<td><a href="http://github.com/greasemonkey/greasemonkey">Grease&shy;monkey</a></td>
 			<td><a href="http://github.com/scriptish/scriptish">Scriptish</a></td>
 		</tr>
 		<tr>
@@ -672,4 +672,6 @@ A feature comparison table for different user script engines.
 
 The information on this page can be more readily absorbed with a splash of color:
 
-    javascript: [].forEach.call(document.getElementsByTagName("td"), function(td){ var txt=td.textContent; td.style.backgroundColor=(txt=="1"?"#66ff66":txt=="0"?"#ff6666":txt=="~1"?"#ffff66":""); }); (void 0);
+```js
+javascript: [].forEach.call(document.getElementsByTagName("td"), function(td){ var txt=td.textContent; td.style.backgroundColor=(txt=="1"?"#66ff66":txt=="0"?"#ff6666":txt=="~1"?"#ffff66":""); }); (void 0);
+```
